@@ -4,9 +4,9 @@
 
 **Goal:** Scaffold and build the core portfolio site — Home (hero, status line, project teasers), case study pages, About, Footer (with easter egg), responsive/accessibility polish, and a verified production deploy. Excludes the Visitor Gallery (see the companion plan `2026-08-19-portfolio-visitor-gallery.md`, built on top of this).
 
-**Architecture:** Next.js 15 (App Router) + TypeScript + Tailwind CSS v4 + shadcn/ui for interactive primitives + Framer Motion for scroll/hover animation. Single-page hybrid layout for Home/About (`app/page.tsx`), with case studies broken out into deep-linkable `app/work/[slug]/page.tsx` routes driven by a typed content array in `lib/case-studies.ts`. Shared visual/motion tokens live in `lib/constants.ts` and `lib/motion.ts` so every section reads as one hand-built system.
+**Architecture:** Next.js 16 (App Router) + TypeScript + Tailwind CSS v4 + shadcn/ui for interactive primitives + Framer Motion for scroll/hover animation. Single-page hybrid layout for Home/About (`app/page.tsx`), with case studies broken out into deep-linkable `app/work/[slug]/page.tsx` routes driven by a typed content array in `lib/case-studies.ts`. Shared visual/motion tokens live in `lib/constants.ts` and `lib/motion.ts` so every section reads as one hand-built system.
 
-**Tech Stack:** Next.js 15, React 19, TypeScript, Tailwind CSS v4, shadcn/ui, Framer Motion, deployed on Vercel.
+**Tech Stack:** Next.js 16, React 19, TypeScript, Tailwind CSS v4, shadcn/ui, Framer Motion, deployed on Vercel.
 
 ---
 

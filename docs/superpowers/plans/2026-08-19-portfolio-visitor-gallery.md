@@ -261,6 +261,7 @@ npx shadcn@latest add input textarea
 import { useRef, useState, useTransition } from "react";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { Button } from "@/components/ui/button";
 import { submitMessage } from "@/app/actions/gallery";
 import { GALLERY_MESSAGE_MAX_LENGTH, GALLERY_MOODS } from "@/lib/constants";
 
@@ -311,28 +312,29 @@ export function GalleryForm({ onPosted }: { onPosted?: () => void }) {
       />
       <div className="flex gap-2">
         {GALLERY_MOODS.map((mood) => (
-          <button
+          <Button
             key={mood}
             type="button"
+            variant="outline"
+            size="icon"
             onClick={() => setSelectedMood(mood === selectedMood ? "" : mood)}
             aria-pressed={mood === selectedMood}
-            className={`text-xl px-2 py-1 rounded border ${
-              mood === selectedMood
-                ? "border-warm-accent"
-                : "border-transparent"
+            className={`text-xl h-auto py-1 ${
+              mood === selectedMood ? "border-warm-accent" : "border-transparent"
             }`}
           >
             {mood}
-          </button>
+          </Button>
         ))}
       </div>
-      <button
+      <Button
         type="submit"
+        variant="outline"
         disabled={isPending}
-        className="font-terminal text-sm w-fit px-4 py-2 border border-warm-ink/30 rounded hover:border-warm-accent disabled:opacity-50"
+        className="font-terminal text-sm w-fit border-warm-ink/30 hover:border-warm-accent"
       >
         {isPending ? "posting..." : "sign the wall"}
-      </button>
+      </Button>
       {feedback && (
         <p role="status" className="font-terminal text-sm opacity-70">
           {feedback}

@@ -121,7 +121,7 @@ git commit -m "chore: scaffold Next.js app with Tailwind, shadcn/ui, Framer Moti
 
 - [ ] **Step 1: Add Google Fonts in `app/layout.tsx`**
 
-Replace the default font setup with a monospace + warm serif pairing:
+Task 1's scaffold generated `app/layout.tsx` using the default Geist/Geist Mono fonts and Next.js 16's `LayoutProps<"/">` global type helper (auto-generated, no import needed — do not replace it with a manual `{ children: React.ReactNode }` type). Swap the fonts and metadata only, keeping the existing `html`/`body` class structure (`h-full`, `flex flex-col`) intact:
 
 ```typescript
 import type { Metadata } from "next";
@@ -146,32 +146,29 @@ export const metadata: Metadata = {
   description: SITE_TAGLINE,
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en">
-      <body className={`${mono.variable} ${display.variable} antialiased`}>
-        {children}
-      </body>
+    <html
+      lang="en"
+      className={`${mono.variable} ${display.variable} h-full antialiased`}
+    >
+      <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
 }
 ```
 
-- [ ] **Step 2: Add theme tokens to `app/globals.css`**
+- [ ] **Step 2: Edit theme tokens in `app/globals.css`**
 
-Append below the existing shadcn-generated `@theme` block (keep the shadcn variables shadcn init already added; add these alongside them):
+`shadcn init` already generated a `@theme inline { ... }` block containing a line `--font-mono: var(--font-geist-mono);` (left over from the default template — this project doesn't load Geist Mono). Edit that existing block — do not add a second `@theme` block:
+
+1. Replace the line `--font-mono: var(--font-geist-mono);` with `--font-mono: var(--font-mono);`
+2. Add a new line `--font-display: var(--font-display);` anywhere inside the same block
+3. Add three new lines inside the same block: `--color-warm-bg: #faf6f0;`, `--color-warm-ink: #241f1a;`, `--color-warm-accent: #c96f4a;`
+
+Then, below the `@theme inline { ... }` block (outside of it, and outside the existing `@layer base { ... }` block — these are separate, unlayered rules that intentionally take precedence over the `@layer base` rules), append:
 
 ```css
-@theme inline {
-  --font-display: var(--font-display);
-  --font-mono: var(--font-mono);
-  --color-warm-bg: #faf6f0;
-  --color-warm-ink: #241f1a;
-  --color-warm-accent: #c96f4a;
-}
-
 body {
   background-color: var(--color-warm-bg);
   color: var(--color-warm-ink);
@@ -575,22 +572,24 @@ export function generateStaticParams() {
   return caseStudies.map((cs) => ({ slug: cs.slug }));
 }
 
-export function generateMetadata({
+export async function generateMetadata({
   params,
 }: {
-  params: { slug: string };
-}): Metadata {
-  const caseStudy = getCaseStudy(params.slug);
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const caseStudy = getCaseStudy(slug);
   if (!caseStudy) return {};
   return { title: caseStudy.title, description: caseStudy.oneLiner };
 }
 
-export default function CaseStudyPage({
+export default async function CaseStudyPage({
   params,
 }: {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
 }) {
-  const caseStudy = getCaseStudy(params.slug);
+  const { slug } = await params;
+  const caseStudy = getCaseStudy(slug);
   if (!caseStudy) notFound();
 
   return (
@@ -840,7 +839,7 @@ import { Footer } from "@/components/footer";
 ```
 
 ```typescript
-      <body className={`${mono.variable} ${display.variable} antialiased`}>
+      <body className="min-h-full flex flex-col">
         {children}
         <Footer />
       </body>
@@ -879,6 +878,7 @@ Add a click-to-reveal prompt to the footer:
 
 import { useState } from "react";
 import { LocalClock } from "@/components/local-clock";
+import { Button } from "@/components/ui/button";
 import { SOCIAL_LINKS } from "@/lib/constants";
 
 export function Footer() {
@@ -906,17 +906,18 @@ export function Footer() {
         </a>
       </div>
       <LocalClock />
-      <button
+      <Button
         type="button"
+        variant="ghost"
         onClick={() => setRevealed((r) => !r)}
-        className="font-terminal text-sm text-left opacity-50 hover:opacity-100 w-fit"
+        className="font-terminal text-sm justify-start px-0 h-auto opacity-50 hover:opacity-100 hover:bg-transparent w-fit"
         aria-expanded={revealed}
       >
         {revealed
           ? "> thanks for scrolling all the way down. go build something."
           : "> "}
         <span className="inline-block w-2 h-4 bg-current animate-pulse align-middle ml-1" />
-      </button>
+      </Button>
     </footer>
   );
 }

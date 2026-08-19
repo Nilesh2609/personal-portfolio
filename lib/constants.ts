@@ -1,0 +1,13 @@
+export const SITE_NAME = "Nilesh Suvarna";
+export const SITE_TAGLINE = "Product designer who ships the whole thing.";
+
+export const SOCIAL_LINKS = {
+  email: "nileshsuvarna4@gmail.com",
+  linkedin: "https://www.linkedin.com/in/nileshsuvarna",
+  resume: "/resume.pdf",
+} as const;
+
+export const TIMEZONE = "Europe/Berlin";
+export const LOCATION_LABEL = "Göttingen, DE";
+
+export const CURRENTLY_BUILDING = "a personal site that renders its own visitor log";

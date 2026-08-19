@@ -2,7 +2,7 @@
 
 ## Who this is for
 
-Nilesh — Product Designer (3+ years), based in Göttingen, Germany. Background spans hospitality tech, e-commerce, and B2B SaaS. Also builds AI-powered side projects (Vibecoding series) and has intermediate vibe-coding skills (Lovable, Replit, Cursor). Currently job searching in the European market.
+Nilesh — Product Designer (4+ years), based in Göttingen, Germany. Background spans hospitality tech, e-commerce, and B2B SaaS. Also builds AI-powered side projects (Vibecoding series) and has intermediate vibe-coding skills (Claude code,Lovable, Replit, Cursor). Currently job searching in the European market.
 
 ## Goal
 

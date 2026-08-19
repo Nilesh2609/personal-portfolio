@@ -53,8 +53,8 @@
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
+  --background: var(--color-warm-bg);
+  --foreground: var(--color-warm-ink);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
@@ -127,18 +127,13 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: var(--font-display), serif;
   }
   html {
     @apply font-sans;
   }
 }
 
-body {
-  background-color: var(--color-warm-bg);
-  color: var(--color-warm-ink);
-  font-family: var(--font-display), serif;
-}
-
-.font-terminal {
+@utility font-terminal {
   font-family: var(--font-mono), monospace;
 }

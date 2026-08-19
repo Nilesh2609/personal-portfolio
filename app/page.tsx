@@ -1,5 +1,6 @@
 import { Hero } from "@/components/hero";
 import { ProjectTeaserCard } from "@/components/project-teaser-card";
+import { AboutSection } from "@/components/about-section";
 import { caseStudies } from "@/lib/case-studies";
 
 export default function Home() {
@@ -16,6 +17,7 @@ export default function Home() {
           ))}
         </div>
       </section>
+      <AboutSection />
     </main>
   );
 }

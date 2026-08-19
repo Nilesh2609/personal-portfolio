@@ -4,7 +4,7 @@ export function AboutSection() {
   return (
     <section id="about" className="px-6 md:px-12 max-w-3xl mx-auto py-16">
       <ScrollReveal>
-        <h2 className="font-terminal text-sm uppercase tracking-wide opacity-60 mb-6">
+        <h2 className="font-terminal text-sm uppercase tracking-wide opacity-70 mb-6">
           about
         </h2>
       </ScrollReveal>

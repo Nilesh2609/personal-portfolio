@@ -34,7 +34,7 @@ export function Footer() {
         type="button"
         variant="ghost"
         onClick={() => setRevealed((r) => !r)}
-        className="font-terminal text-sm justify-start px-0 h-auto opacity-50 hover:opacity-100 hover:bg-transparent w-fit"
+        className="font-terminal text-sm justify-start px-0 h-auto opacity-70 hover:opacity-100 hover:bg-transparent w-fit"
         aria-expanded={revealed}
       >
         {revealed

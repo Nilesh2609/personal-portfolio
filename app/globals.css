@@ -7,10 +7,10 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-sans);
+  --font-sans: var(--font-display);
   --font-mono: var(--font-mono);
   --font-display: var(--font-display);
-  --font-heading: var(--font-sans);
+  --font-heading: var(--font-display);
   --color-warm-bg: #faf6f0;
   --color-warm-ink: #241f1a;
   --color-warm-accent: #a8552f;

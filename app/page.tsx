@@ -8,7 +8,7 @@ export default function Home() {
     <main>
       <Hero />
       <section id="work" className="px-6 md:px-12 max-w-4xl mx-auto py-16">
-        <h2 className="font-terminal text-sm uppercase tracking-wide opacity-60 mb-8">
+        <h2 className="font-terminal text-sm uppercase tracking-wide opacity-70 mb-8">
           selected work
         </h2>
         <div className="grid gap-6 md:grid-cols-2">

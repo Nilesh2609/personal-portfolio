@@ -31,11 +31,11 @@ export default async function CaseStudyPage({
     <main className="px-6 md:px-12 max-w-3xl mx-auto py-16">
       <Link
         href="/#work"
-        className="font-terminal text-sm opacity-60 hover:text-warm-accent"
+        className="font-terminal text-sm opacity-70 hover:text-warm-accent"
       >
         {"< back to work"}
       </Link>
-      <p className="font-terminal text-xs uppercase tracking-wide opacity-60 mt-8">
+      <p className="font-terminal text-xs uppercase tracking-wide opacity-70 mt-8">
         {caseStudy.tags.join(" · ")}
       </p>
       <h1 className="text-3xl md:text-5xl font-medium mt-2 mb-4">
@@ -46,21 +46,21 @@ export default async function CaseStudyPage({
       </p>
 
       <section className="mb-8">
-        <h2 className="font-terminal text-sm uppercase tracking-wide opacity-60 mb-2">
+        <h2 className="font-terminal text-sm uppercase tracking-wide opacity-70 mb-2">
           problem
         </h2>
         <p className="text-lg opacity-90">{caseStudy.problem}</p>
       </section>
 
       <section className="mb-8">
-        <h2 className="font-terminal text-sm uppercase tracking-wide opacity-60 mb-2">
+        <h2 className="font-terminal text-sm uppercase tracking-wide opacity-70 mb-2">
           approach
         </h2>
         <p className="text-lg opacity-90">{caseStudy.approach}</p>
       </section>
 
       <section>
-        <h2 className="font-terminal text-sm uppercase tracking-wide opacity-60 mb-2">
+        <h2 className="font-terminal text-sm uppercase tracking-wide opacity-70 mb-2">
           outcome
         </h2>
         <p className="text-lg opacity-90">{caseStudy.outcome}</p>

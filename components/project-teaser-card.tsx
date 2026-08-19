@@ -22,7 +22,7 @@ export function ProjectTeaserCard({
         whileHover={{ y: -4, rotate: -0.5 }}
         transition={{ duration: 0.2 }}
       >
-        <p className="font-terminal text-xs uppercase tracking-wide opacity-60 mb-2">
+        <p className="font-terminal text-xs uppercase tracking-wide opacity-70 mb-2">
           {caseStudy.tags.join(" · ")}
         </p>
         <h3 className="text-xl font-medium mb-2 group-hover:text-warm-accent">

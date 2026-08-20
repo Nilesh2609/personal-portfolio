@@ -1,6 +1,10 @@
 import { v } from "convex/values";
 import { mutation, query } from "./_generated/server";
-import { GALLERY_MESSAGE_MAX_LENGTH } from "../lib/constants";
+import {
+  GALLERY_MESSAGE_MAX_LENGTH,
+  GALLERY_NAME_MAX_LENGTH,
+  GALLERY_MOODS,
+} from "../lib/constants";
 
 export const submitMessage = mutation({
   args: {
@@ -14,7 +18,13 @@ export const submitMessage = mutation({
       throw new Error("Message must be between 1 and 280 characters.");
     }
     const name = args.name?.trim();
+    if (name && name.length > GALLERY_NAME_MAX_LENGTH) {
+      throw new Error(`Name must be ${GALLERY_NAME_MAX_LENGTH} characters or fewer.`);
+    }
     const mood = args.mood?.trim();
+    if (mood && !(GALLERY_MOODS as readonly string[]).includes(mood)) {
+      throw new Error("Invalid mood.");
+    }
     await ctx.db.insert("galleryMessages", {
       name: name && name.length > 0 ? name : undefined,
       message,

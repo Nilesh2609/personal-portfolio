@@ -5,7 +5,11 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { submitMessage } from "@/app/actions/gallery";
-import { GALLERY_MESSAGE_MAX_LENGTH, GALLERY_MOODS } from "@/lib/constants";
+import {
+  GALLERY_MESSAGE_MAX_LENGTH,
+  GALLERY_NAME_MAX_LENGTH,
+  GALLERY_MOODS,
+} from "@/lib/constants";
 
 export function GalleryForm({ onPosted }: { onPosted?: () => void }) {
   const formRef = useRef<HTMLFormElement>(null);
@@ -41,7 +45,11 @@ export function GalleryForm({ onPosted }: { onPosted?: () => void }) {
         />
       </div>
 
-      <Input name="name" placeholder="name (optional)" maxLength={60} />
+      <Input
+        name="name"
+        placeholder="name (optional)"
+        maxLength={GALLERY_NAME_MAX_LENGTH}
+      />
       <Textarea
         name="message"
         placeholder="leave a note..."

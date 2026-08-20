@@ -1,8 +1,7 @@
 import { getConvexClient } from "@/lib/convex/client";
 import { api } from "@/convex/_generated/api";
 import { GalleryCard } from "@/components/gallery/gallery-card";
-
-export const revalidate = 60;
+import { ScrollReveal } from "@/components/scroll-reveal";
 
 export async function GalleryWall() {
   const convex = getConvexClient();
@@ -18,8 +17,10 @@ export async function GalleryWall() {
 
   return (
     <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
-      {entries.map((entry) => (
-        <GalleryCard key={entry._id} entry={entry} />
+      {entries.map((entry, i) => (
+        <ScrollReveal key={entry._id} delay={Math.min(i, 6) * 0.05}>
+          <GalleryCard entry={entry} />
+        </ScrollReveal>
       ))}
     </div>
   );

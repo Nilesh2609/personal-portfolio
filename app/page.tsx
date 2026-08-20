@@ -6,6 +6,8 @@ import { GalleryWall } from "@/components/gallery/gallery-wall";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import { caseStudies } from "@/lib/case-studies";
 
+export const revalidate = 60;
+
 export default function Home() {
   return (
     <main>

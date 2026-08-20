@@ -5,6 +5,7 @@ import { getConvexClient } from "@/lib/convex/client";
 import { api } from "@/convex/_generated/api";
 import {
   GALLERY_MESSAGE_MAX_LENGTH,
+  GALLERY_NAME_MAX_LENGTH,
   GALLERY_RATE_LIMIT_COOKIE,
   GALLERY_RATE_LIMIT_WINDOW_MS,
 } from "@/lib/constants";
@@ -33,7 +34,9 @@ export async function submitMessage(
     }
   }
 
-  const name = String(formData.get("name") ?? "").trim().slice(0, 60);
+  const name = String(formData.get("name") ?? "")
+    .trim()
+    .slice(0, GALLERY_NAME_MAX_LENGTH);
   const message = String(formData.get("message") ?? "").trim();
   const mood = String(formData.get("mood") ?? "").trim().slice(0, 8);
 

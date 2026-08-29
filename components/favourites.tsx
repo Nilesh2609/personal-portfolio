@@ -1,0 +1,106 @@
+"use client";
+
+import { useState } from "react";
+import { BrushHeading } from "@/components/ink/brush-heading";
+import { BrushUnderline } from "@/components/ink/brush-underline";
+import type { Favourite } from "@/lib/favourites";
+import type { BrushText } from "@/lib/i18n";
+
+export function Favourites({
+  heading,
+  ariaLabel,
+  categories,
+  groups,
+  imageLabel,
+}: {
+  heading: BrushText;
+  ariaLabel: string;
+  categories: string[];
+  groups: Favourite[][];
+  imageLabel: string;
+}) {
+  const [selected, setSelected] = useState(0);
+  const [hot, setHot] = useState(-1);
+  const [plate, setPlate] = useState(-1);
+
+  return (
+    <section className="flex flex-col gap-[34px]">
+      <div className="flex flex-col items-center gap-[22px]">
+        <BrushHeading
+          text={heading.text}
+          width={heading.width}
+          viewBoxWidth={heading.viewBoxWidth}
+        />
+        <div
+          role="tablist"
+          aria-label={ariaLabel}
+          className="flex w-full flex-wrap justify-center gap-7"
+        >
+          {categories.map((label, i) => {
+            const sel = selected === i;
+            const warm = hot === i;
+            return (
+              <button
+                key={label}
+                type="button"
+                role="tab"
+                aria-selected={sel}
+                onClick={() => setSelected(i)}
+                onMouseEnter={() => setHot(i)}
+                onMouseLeave={() => setHot((v) => (v === i ? -1 : v))}
+                className="relative -mb-px px-px pb-3 text-sm tracking-[.02em] transition-colors"
+                style={{
+                  fontWeight: sel ? 600 : 400,
+                  color: sel
+                    ? "var(--color-ink)"
+                    : warm
+                      ? "var(--color-ink-soft)"
+                      : "var(--color-taupe-text)",
+                }}
+              >
+                {label}
+                <BrushUnderline
+                  active={sel || warm}
+                  color={sel ? "var(--color-seal)" : "var(--color-ink)"}
+                />
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      <div className="grid grid-cols-2 gap-[26px] md:grid-cols-4">
+        {groups[selected].map((fav, i) => (
+          <div
+            key={fav.title}
+            onMouseEnter={() => setPlate(i)}
+            onMouseLeave={() => setPlate((v) => (v === i ? -1 : v))}
+            className="flex flex-col gap-3.5"
+          >
+            <div
+              className="flex aspect-square items-center justify-center transition-colors"
+              style={{
+                backgroundColor:
+                  plate === i ? "var(--color-slot)" : "var(--color-plate)",
+                backgroundImage:
+                  "repeating-linear-gradient(135deg, rgba(28,25,23,.06) 0 1px, transparent 1px 9px)",
+              }}
+            >
+              <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
+                {imageLabel}
+              </span>
+            </div>
+            <div className="flex flex-col gap-[5px]">
+              <span className="text-ink text-[15px] font-semibold tracking-[.01em]">
+                {fav.title}
+              </span>
+              <span className="text-taupe-text text-[13px] leading-[1.55] text-pretty">
+                {fav.caption}
+              </span>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}

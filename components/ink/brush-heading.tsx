@@ -1,0 +1,43 @@
+export function BrushHeading({
+  text,
+  width,
+  viewBoxWidth,
+  viewBoxHeight = 48,
+  viewBoxY = 0,
+  fontSize = 36,
+  baseline = 36,
+  centered = false,
+  className = "block leading-none",
+}: {
+  text: string;
+  width: number | string;
+  viewBoxWidth: number;
+  viewBoxHeight?: number;
+  viewBoxY?: number;
+  fontSize?: number;
+  baseline?: number;
+  centered?: boolean;
+  className?: string;
+}) {
+  return (
+    <span className={className}>
+      <span className="sr-only">{text}</span>
+      <svg
+        viewBox={`0 ${viewBoxY} ${viewBoxWidth} ${viewBoxHeight}`}
+        aria-hidden="true"
+        style={{ display: "block", width, height: "auto", overflow: "visible" }}
+      >
+        <text
+          x={centered ? viewBoxWidth / 2 : 2}
+          y={baseline}
+          textAnchor={centered ? "middle" : undefined}
+          filter="url(#brktRoughText)"
+          fill="var(--color-seal)"
+          style={{ fontFamily: "var(--font-brush), cursive", fontSize }}
+        >
+          {text}
+        </text>
+      </svg>
+    </span>
+  );
+}

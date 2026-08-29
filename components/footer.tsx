@@ -26,10 +26,10 @@ export async function Footer() {
   ];
 
   return (
-    <footer className="mx-auto mt-24 w-full max-w-(--page-max) px-8 pb-[72px]">
-      <div className="bg-paper-deep flex flex-col gap-14 px-14 pt-[72px] pb-10">
-        <div className="flex flex-wrap items-start justify-between gap-14">
-          <h2 className="m-0 max-w-[560px] flex-1 basis-[380px] leading-none">
+    <footer className="mx-auto mt-16 w-full max-w-(--page-max) px-4 pb-10 sm:mt-24 sm:px-8 sm:pb-[72px]">
+      <div className="bg-paper-deep flex flex-col gap-10 px-6 pt-12 pb-8 sm:gap-14 sm:px-14 sm:pt-[72px] sm:pb-10">
+        <div className="flex flex-wrap items-start justify-between gap-10 sm:gap-14">
+          <h2 className="m-0 w-full max-w-[560px] flex-1 basis-[380px] leading-none">
             <span className="sr-only">{dict.footer.quote.join(" ")}</span>
             <svg
               viewBox="0 0 800 196"
@@ -54,9 +54,9 @@ export async function Footer() {
               </g>
             </svg>
           </h2>
-          <div className="flex flex-wrap gap-14">
+          <div className="flex w-full flex-col gap-8 sm:w-auto sm:flex-row sm:flex-wrap sm:gap-14">
             {columns.map((col) => (
-              <div key={col.head} className="flex min-w-[118px] flex-col gap-3">
+              <div key={col.head} className="flex flex-col gap-3 sm:min-w-[118px]">
                 <span className="text-ink font-mono text-[10px] tracking-[.16em] uppercase">
                   {col.head}
                 </span>
@@ -72,7 +72,7 @@ export async function Footer() {
                 ))}
               </div>
             ))}
-            <div className="flex min-w-[118px] flex-col gap-3">
+            <div className="flex flex-col gap-3 sm:min-w-[118px]">
               <span className="text-ink font-mono text-[10px] tracking-[.16em] uppercase">
                 {dict.footer.time}
               </span>
@@ -87,11 +87,11 @@ export async function Footer() {
             </div>
           </div>
         </div>
-        <div className="text-ink -mb-[52px] leading-none">
+        <div className="text-ink -mb-[36px] leading-none sm:-mb-[52px]">
           <BrushRule weight="heavy" />
         </div>
         <div className="flex items-end justify-center pt-6">
-          <span className="text-taupe-text font-mono text-[10px] tracking-[.1em] text-pretty">
+          <span className="text-taupe-text font-mono text-[11px] tracking-[.1em] text-pretty text-center sm:text-[10px]">
             {dict.footer.copyright}
           </span>
         </div>

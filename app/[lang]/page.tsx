@@ -1,0 +1,41 @@
+import { SplashScreen } from "@/components/splash-screen";
+import { SiteShell } from "@/components/site-shell";
+import { CaseCard } from "@/components/case-card";
+import { LanguageSwitch } from "@/components/language-switch";
+import { LocalClock } from "@/components/local-clock";
+import { caseStudies } from "@/lib/case-studies";
+import { CLOCKS } from "@/lib/constants";
+import { getDictionary, getLocale } from "./dictionaries";
+
+export default async function Home() {
+  const [dict, locale] = await Promise.all([getDictionary(), getLocale()]);
+
+  return (
+    <>
+      <SplashScreen />
+      <SiteShell currentIndex={0}>
+        <div className="flex items-baseline justify-between gap-6 px-0.5 pt-1.5">
+          <LocalClock
+            label={CLOCKS[0].label}
+            timeZone={CLOCKS[0].timeZone}
+            className="text-taupe-text font-mono text-[11px] tracking-[.16em] uppercase"
+          />
+          <LanguageSwitch />
+        </div>
+
+        <div
+          id="work"
+          className="grid scroll-mt-8 grid-cols-1 gap-x-10 gap-y-16 md:grid-cols-2"
+        >
+          {caseStudies[locale].map((caseStudy) => (
+            <CaseCard
+              key={caseStudy.slug}
+              caseStudy={caseStudy}
+              imageLabel={dict.home.caseImage}
+            />
+          ))}
+        </div>
+      </SiteShell>
+    </>
+  );
+}

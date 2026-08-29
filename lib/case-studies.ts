@@ -1,69 +1,157 @@
+import type { Locale } from "@/lib/i18n";
+
 export interface CaseStudy {
   slug: string;
+  meta: string;
   title: string;
   oneLiner: string;
   tags: string[];
+  viewed: boolean;
   problem: string;
   approach: string;
   outcome: string;
   metric: string;
 }
 
-export const caseStudies: CaseStudy[] = [
-  {
-    slug: "checkin-flow-redesign",
-    title: "How I Cut Front-Desk Check-In Time by 40%",
-    oneLiner: "Redesigned a hotel check-in flow used by 200+ properties.",
-    tags: ["hospitality tech"],
-    problem:
-      "[PLACEHOLDER] Front-desk staff needed 6+ taps to check in a walk-in guest, causing lobby queues during peak hours.",
-    approach:
-      "[PLACEHOLDER] Ran shadowing sessions with front-desk staff, mapped the flow against real shift patterns, and cut the process to a single guided screen with smart defaults.",
-    outcome:
-      "[PLACEHOLDER] Rolled out to a pilot group of properties with measurable time savings and fewer training tickets.",
-    metric: "40% faster check-in (placeholder metric)",
-  },
-  {
-    slug: "checkout-abandonment",
-    title: "How I Reduced Checkout Abandonment by 18%",
-    oneLiner: "Simplified a cluttered multi-step checkout into one page.",
-    tags: ["e-commerce"],
-    problem:
-      "[PLACEHOLDER] Checkout spanned 4 separate steps with duplicate form fields, and analytics showed steep drop-off at step 2.",
-    approach:
-      "[PLACEHOLDER] Consolidated the flow into a single-page checkout with inline validation and persistent order summary, validated with a moderated usability round.",
-    outcome:
-      "[PLACEHOLDER] Shipped as an A/B test against the existing flow before full rollout.",
-    metric: "18% fewer abandoned carts (placeholder metric)",
-  },
-  {
-    slug: "onboarding-activation",
-    title: "How I Raised Trial-to-Paid Activation by 25%",
-    oneLiner: "Rebuilt B2B SaaS onboarding around a single first win.",
-    tags: ["B2B SaaS"],
-    problem:
-      "[PLACEHOLDER] New trial users landed on an empty dashboard with no clear first action, and most churned before finding value.",
-    approach:
-      "[PLACEHOLDER] Designed a guided setup wizard anchored on one concrete outcome in the first session, backed by a lightweight design system for consistency across the app.",
-    outcome:
-      "[PLACEHOLDER] Measured activation before and after across two full trial cohorts.",
-    metric: "25% activation lift (placeholder metric)",
-  },
-  {
-    slug: "nilesh-ai",
-    title: "How I Built and Shipped nilesh.ai in a Weekend",
-    oneLiner: "An AI side project designed, vibe-coded, and deployed solo.",
-    tags: ["AI", "vibecoding"],
-    problem:
-      "[PLACEHOLDER] Wanted to test how far design + AI-assisted coding tools (Cursor, Claude Code) could go without a dedicated engineer.",
-    approach:
-      "[PLACEHOLDER] Designed the product end to end in Figma, then built and shipped it solo using AI pair-programming tools, iterating live based on real user feedback.",
-    outcome:
-      "[PLACEHOLDER] Live, in use, and iterated on since launch.",
-    metric: "Shipped solo in one weekend (placeholder metric)",
-  },
-];
+export const caseStudySlugs = [
+  "hotel-rennshuh",
+  "nexsales-pipeline",
+  "nexsales-reporting",
+  "ai-vibe-coded-project",
+] as const;
 
-export function getCaseStudy(slug: string): CaseStudy | undefined {
-  return caseStudies.find((cs) => cs.slug === slug);
+export const caseStudies: Record<Locale, CaseStudy[]> = {
+  en: [
+    {
+      slug: "hotel-rennshuh",
+      meta: "Internship",
+      title: "Hotel Rennshuh",
+      oneLiner: "A booking flow rebuilt around the front desk, not the funnel.",
+      tags: ["0→1", "Booking flow", "Shipped"],
+      viewed: true,
+      problem:
+        "[PLACEHOLDER] The booking flow was designed for conversion metrics, while the people living in it every day were front-desk staff handling exceptions.",
+      approach:
+        "[PLACEHOLDER] Shadowed front-desk shifts, mapped the real sequence of interruptions, and rebuilt the flow around recovery rather than the happy path.",
+      outcome:
+        "[PLACEHOLDER] Shipped to the property and used daily, with fewer abandoned bookings handed to staff to finish manually.",
+      metric: "placeholder metric",
+    },
+    {
+      slug: "nexsales-pipeline",
+      meta: "Product",
+      title: "Nexsales, case one",
+      oneLiner: "Pipeline tooling for teams who live in one table all day.",
+      tags: ["Pipeline tooling", "Design system", "Shipped"],
+      viewed: false,
+      problem:
+        "[PLACEHOLDER] Sales teams spent their entire day inside a single dense table that had grown one column at a time.",
+      approach:
+        "[PLACEHOLDER] Rebuilt the table as a system — density modes, consistent row actions, and a component set the team could extend without me.",
+      outcome:
+        "[PLACEHOLDER] Adopted across the product, with the design system absorbing later features instead of forking.",
+      metric: "placeholder metric",
+    },
+    {
+      slug: "nexsales-reporting",
+      meta: "Product",
+      title: "Nexsales, case two",
+      oneLiner: "A second pass at reporting — fewer numbers, better ones.",
+      tags: ["Reporting", "Research", "In progress"],
+      viewed: false,
+      problem:
+        "[PLACEHOLDER] Reporting showed everything it could measure, which meant nobody could tell what mattered.",
+      approach:
+        "[PLACEHOLDER] Interviewed the people who actually acted on the reports and cut the surface down to the decisions they were making.",
+      outcome:
+        "[PLACEHOLDER] In progress — first cut in testing with a pilot group.",
+      metric: "placeholder metric",
+    },
+    {
+      slug: "ai-vibe-coded-project",
+      meta: "Side project",
+      title: "AI vibe coded project",
+      oneLiner: "Two weekends, one prompt loop, a surprisingly usable app.",
+      tags: ["0→1", "Prototype", "2 weekends"],
+      viewed: false,
+      problem:
+        "[PLACEHOLDER] I wanted to find out how far design intent survives when the build happens at prompt speed.",
+      approach:
+        "[PLACEHOLDER] Designed and built in the same loop, treating each prompt as a spec and each render as a critique.",
+      outcome:
+        "[PLACEHOLDER] A working app in two weekends, and a much clearer sense of where AI tooling helps and where it flattens the work.",
+      metric: "placeholder metric",
+    },
+  ],
+  de: [
+    {
+      slug: "hotel-rennshuh",
+      meta: "Praktikum",
+      title: "Hotel Rennshuh",
+      oneLiner:
+        "Eine Buchungsstrecke, neu gedacht von der Rezeption aus — nicht vom Funnel.",
+      tags: ["0→1", "Buchungsstrecke", "Veröffentlicht"],
+      viewed: true,
+      problem:
+        "[PLATZHALTER] Die Buchungsstrecke war auf Conversion-Kennzahlen ausgelegt, während die Menschen, die täglich damit arbeiteten, Ausnahmen an der Rezeption abfingen.",
+      approach:
+        "[PLATZHALTER] Schichten an der Rezeption begleitet, die tatsächliche Abfolge der Unterbrechungen kartiert und den Ablauf um die Fehlerfälle herum neu gebaut.",
+      outcome:
+        "[PLATZHALTER] Im Hotel ausgerollt und täglich im Einsatz, mit weniger abgebrochenen Buchungen, die das Team manuell nacharbeiten musste.",
+      metric: "Platzhalter-Kennzahl",
+    },
+    {
+      slug: "nexsales-pipeline",
+      meta: "Produkt",
+      title: "Nexsales, Fall eins",
+      oneLiner: "Pipeline-Tools für Teams, die den ganzen Tag in einer Tabelle leben.",
+      tags: ["Pipeline-Tools", "Designsystem", "Veröffentlicht"],
+      viewed: false,
+      problem:
+        "[PLATZHALTER] Vertriebsteams verbrachten den ganzen Tag in einer einzigen dichten Tabelle, die Spalte für Spalte gewachsen war.",
+      approach:
+        "[PLATZHALTER] Die Tabelle als System neu gebaut — Dichte-Modi, einheitliche Zeilenaktionen und ein Komponentenset, das das Team ohne mich erweitern kann.",
+      outcome:
+        "[PLATZHALTER] Im ganzen Produkt übernommen; das Designsystem trägt spätere Features mit, statt zu zerfasern.",
+      metric: "Platzhalter-Kennzahl",
+    },
+    {
+      slug: "nexsales-reporting",
+      meta: "Produkt",
+      title: "Nexsales, Fall zwei",
+      oneLiner: "Ein zweiter Anlauf beim Reporting — weniger Zahlen, dafür bessere.",
+      tags: ["Reporting", "Nutzerforschung", "In Arbeit"],
+      viewed: false,
+      problem:
+        "[PLATZHALTER] Das Reporting zeigte alles, was messbar war — und damit konnte niemand mehr erkennen, worauf es ankam.",
+      approach:
+        "[PLATZHALTER] Mit den Menschen gesprochen, die tatsächlich auf Basis der Berichte handeln, und die Oberfläche auf ihre Entscheidungen zusammengestrichen.",
+      outcome:
+        "[PLATZHALTER] In Arbeit — die erste Fassung wird gerade mit einer Pilotgruppe getestet.",
+      metric: "Platzhalter-Kennzahl",
+    },
+    {
+      slug: "ai-vibe-coded-project",
+      meta: "Nebenprojekt",
+      title: "KI-Projekt, vibe-coded",
+      oneLiner:
+        "Zwei Wochenenden, eine Prompt-Schleife, eine überraschend brauchbare App.",
+      tags: ["0→1", "Prototyp", "2 Wochenenden"],
+      viewed: false,
+      problem:
+        "[PLATZHALTER] Ich wollte herausfinden, wie viel gestalterische Absicht überlebt, wenn im Prompt-Tempo gebaut wird.",
+      approach:
+        "[PLATZHALTER] Gestaltet und gebaut in derselben Schleife — jeder Prompt eine Spezifikation, jedes Rendering eine Kritik.",
+      outcome:
+        "[PLATZHALTER] Eine funktionierende App in zwei Wochenenden und ein deutlich klareres Gefühl dafür, wo KI-Werkzeuge helfen und wo sie die Arbeit einebnen.",
+      metric: "Platzhalter-Kennzahl",
+    },
+  ],
+};
+
+export function getCaseStudy(
+  locale: Locale,
+  slug: string,
+): CaseStudy | undefined {
+  return caseStudies[locale].find((cs) => cs.slug === slug);
 }

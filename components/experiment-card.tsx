@@ -1,0 +1,53 @@
+"use client";
+
+import { useState } from "react";
+import { BrushUnderline } from "@/components/ink/brush-underline";
+import type { Experiment } from "@/lib/experiments";
+
+export function ExperimentCard({
+  experiment,
+  imageLabel,
+}: {
+  experiment: Experiment;
+  imageLabel: string;
+}) {
+  const [hot, setHot] = useState(false);
+
+  return (
+    <div
+      onMouseEnter={() => setHot(true)}
+      onMouseLeave={() => setHot(false)}
+      className="flex flex-col gap-4"
+    >
+      <div
+        className="flex aspect-4/3 items-center justify-center transition-colors"
+        style={{
+          backgroundColor: hot ? "var(--color-slot)" : "var(--color-plate)",
+          backgroundImage:
+            "repeating-linear-gradient(135deg, rgba(28,25,23,.06) 0 1px, transparent 1px 9px)",
+        }}
+      >
+        <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
+          {imageLabel}
+        </span>
+      </div>
+      <div className="flex flex-col gap-2">
+        <span className="text-ink relative inline-block self-start pb-1.5 text-base font-semibold tracking-[.01em]">
+          {experiment.title}
+          <BrushUnderline active={hot} />
+        </span>
+        <span className="text-ink-soft text-sm leading-[1.6] text-pretty">
+          {experiment.caption}
+        </span>
+        <div className="text-taupe-text mt-0.5 flex flex-wrap items-center gap-2.5 font-mono text-[10px] tracking-[.12em] uppercase">
+          {experiment.tags.map((tag, i) => (
+            <span key={tag} className="inline-flex items-center gap-2.5">
+              {i > 0 && <span aria-hidden="true">∙</span>}
+              <span>{tag}</span>
+            </span>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}

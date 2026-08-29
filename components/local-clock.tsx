@@ -1,14 +1,21 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { TIMEZONE, LOCATION_LABEL } from "@/lib/constants";
 
-export function LocalClock() {
-  const [time, setTime] = useState<string>("");
+export function LocalClock({
+  label,
+  timeZone,
+  className,
+}: {
+  label: string;
+  timeZone: string;
+  className?: string;
+}) {
+  const [time, setTime] = useState("");
 
   useEffect(() => {
     const formatter = new Intl.DateTimeFormat("en-GB", {
-      timeZone: TIMEZONE,
+      timeZone,
       hour: "2-digit",
       minute: "2-digit",
     });
@@ -16,13 +23,12 @@ export function LocalClock() {
     tick();
     const interval = setInterval(tick, 1000 * 30);
     return () => clearInterval(interval);
-  }, []);
-
-  if (!time) return null;
+  }, [timeZone]);
 
   return (
-    <span className="font-terminal text-sm opacity-70">
-      {LOCATION_LABEL} · {time} local
+    <span className={className}>
+      {label}
+      {time && ` · ${time}`}
     </span>
   );
 }

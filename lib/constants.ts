@@ -1,5 +1,4 @@
 export const SITE_NAME = "Nilesh Suvarna";
-export const SITE_TAGLINE = "Product designer who ships the whole thing.";
 
 export const SOCIAL_LINKS = {
   email: "nileshsuvarna4@gmail.com",
@@ -7,13 +6,21 @@ export const SOCIAL_LINKS = {
   resume: "/resume.pdf",
 } as const;
 
-export const TIMEZONE = "Europe/Berlin";
-export const LOCATION_LABEL = "Göttingen, DE";
+export const EXPLORE_PATHS = [
+  "/#work",
+  "/about",
+  "/experiments",
+  "/playground",
+  "/journal",
+  "/chat",
+] as const;
 
-export const CURRENTLY_BUILDING = "a personal site that renders its own visitor log";
+export const CLOCKS = [
+  { label: "Berlin", timeZone: "Europe/Berlin" },
+  { label: "Mumbai", timeZone: "Asia/Kolkata" },
+  { label: "New York", timeZone: "America/New_York" },
+] as const;
 
-export const GALLERY_MESSAGE_MAX_LENGTH = 280;
-export const GALLERY_NAME_MAX_LENGTH = 60;
-export const GALLERY_RATE_LIMIT_COOKIE = "gallery_last_submit";
-export const GALLERY_RATE_LIMIT_WINDOW_MS = 2 * 60 * 1000;
-export const GALLERY_MOODS = ["👋", "✨", "🔥", "🌱", "☕"] as const;
+export const SPLASH_SEEN_KEY = "splash_seen";
+export const SPLASH_HOLD_MS = 1150;
+export const SPLASH_LIFT_MS = 500;

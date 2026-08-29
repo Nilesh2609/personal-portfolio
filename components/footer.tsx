@@ -1,47 +1,101 @@
-"use client";
-
-import { useState } from "react";
+import { BrushRule } from "@/components/ink/brush-rule";
+import { BracketLink } from "@/components/ink/bracket-link";
 import { LocalClock } from "@/components/local-clock";
-import { Button } from "@/components/ui/button";
-import { SOCIAL_LINKS } from "@/lib/constants";
+import { SOCIAL_LINKS, CLOCKS } from "@/lib/constants";
+import { localePath } from "@/lib/i18n";
+import { getDictionary, getLocale } from "@/app/[lang]/dictionaries";
 
-export function Footer() {
-  const [revealed, setRevealed] = useState(false);
+export async function Footer() {
+  const [dict, locale] = await Promise.all([getDictionary(), getLocale()]);
+  const columns = [
+    {
+      head: dict.footer.work,
+      links: [
+        { label: dict.contact.resume, href: SOCIAL_LINKS.resume },
+        { label: dict.footer.caseStudies, href: localePath(locale, "/#work") },
+        { label: dict.nav.items[3], href: localePath(locale, "/playground") },
+      ],
+    },
+    {
+      head: dict.footer.elsewhere,
+      links: [
+        { label: dict.contact.email, href: `mailto:${SOCIAL_LINKS.email}` },
+        { label: dict.contact.linkedin, href: SOCIAL_LINKS.linkedin },
+      ],
+    },
+  ];
 
   return (
-    <footer className="px-6 md:px-12 max-w-4xl mx-auto py-16 border-t border-warm-ink/10 flex flex-col gap-6">
-      <div className="flex flex-wrap gap-6 font-terminal text-sm">
-        <a
-          href={`mailto:${SOCIAL_LINKS.email}`}
-          className="hover:text-warm-accent"
-        >
-          email
-        </a>
-        <a
-          href={SOCIAL_LINKS.linkedin}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hover:text-warm-accent"
-        >
-          linkedin
-        </a>
-        <a href={SOCIAL_LINKS.resume} className="hover:text-warm-accent">
-          resume
-        </a>
+    <footer className="mx-auto mt-24 w-full max-w-(--page-max) px-8 pb-[72px]">
+      <div className="bg-paper-deep flex flex-col gap-14 px-14 pt-[72px] pb-10">
+        <div className="flex flex-wrap items-start justify-between gap-14">
+          <h2 className="m-0 max-w-[560px] flex-1 basis-[380px] leading-none">
+            <span className="sr-only">{dict.footer.quote.join(" ")}</span>
+            <svg
+              viewBox="0 0 800 196"
+              aria-hidden="true"
+              style={{ display: "block", width: "100%", height: "auto", overflow: "visible" }}
+            >
+              <g
+                fill="var(--color-seal)"
+                stroke="var(--color-seal)"
+                strokeWidth="1.6"
+                strokeLinejoin="round"
+                paintOrder="stroke"
+                filter="url(#quoteInkRough)"
+                style={{ fontFamily: "var(--font-brush), cursive", fontSize: 78 }}
+              >
+                <text x="4" y="76">
+                  {dict.footer.quote[0]}
+                </text>
+                <text x="14" y="168">
+                  {dict.footer.quote[1]}
+                </text>
+              </g>
+            </svg>
+          </h2>
+          <div className="flex flex-wrap gap-14">
+            {columns.map((col) => (
+              <div key={col.head} className="flex min-w-[118px] flex-col gap-3">
+                <span className="text-ink font-mono text-[10px] tracking-[.16em] uppercase">
+                  {col.head}
+                </span>
+                {col.links.map((link) => (
+                  <span key={link.label} className="self-start">
+                    <BracketLink
+                      href={link.href}
+                      label={link.label}
+                      labelClassName="font-mono text-[12.5px] tracking-[.1em]"
+                      shift={4}
+                    />
+                  </span>
+                ))}
+              </div>
+            ))}
+            <div className="flex min-w-[118px] flex-col gap-3">
+              <span className="text-ink font-mono text-[10px] tracking-[.16em] uppercase">
+                {dict.footer.time}
+              </span>
+              {CLOCKS.map((clock) => (
+                <LocalClock
+                  key={clock.timeZone}
+                  label={clock.label}
+                  timeZone={clock.timeZone}
+                  className="text-taupe-text self-start py-0.5 font-mono text-[12.5px] tracking-[.1em]"
+                />
+              ))}
+            </div>
+          </div>
+        </div>
+        <div className="text-ink -mb-[52px] leading-none">
+          <BrushRule weight="heavy" />
+        </div>
+        <div className="flex items-end justify-center pt-6">
+          <span className="text-taupe-text font-mono text-[10px] tracking-[.1em] text-pretty">
+            {dict.footer.copyright}
+          </span>
+        </div>
       </div>
-      <LocalClock />
-      <Button
-        type="button"
-        variant="ghost"
-        onClick={() => setRevealed((r) => !r)}
-        className="font-terminal text-sm justify-start px-0 h-auto opacity-70 hover:opacity-100 hover:bg-transparent w-fit"
-        aria-expanded={revealed}
-      >
-        {revealed
-          ? "> thanks for scrolling all the way down. go build something."
-          : "> "}
-        <span className="inline-block w-2 h-4 bg-current animate-pulse align-middle ml-1" />
-      </Button>
     </footer>
   );
 }

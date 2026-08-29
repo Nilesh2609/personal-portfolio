@@ -1,0 +1,49 @@
+import Link from "next/link";
+import { SignatureMark } from "@/components/ink/signature-mark";
+import { NameMark } from "@/components/ink/name-mark";
+import { BrushRule } from "@/components/ink/brush-rule";
+import { BracketLink } from "@/components/ink/bracket-link";
+import { SITE_NAME, SOCIAL_LINKS } from "@/lib/constants";
+import { localePath } from "@/lib/i18n";
+import { getDictionary, getLocale } from "@/app/[lang]/dictionaries";
+
+export async function ProfilePanel() {
+  const [dict, locale] = await Promise.all([getDictionary(), getLocale()]);
+  const contacts = [
+    { label: dict.contact.email, href: `mailto:${SOCIAL_LINKS.email}` },
+    { label: dict.contact.resume, href: SOCIAL_LINKS.resume },
+    { label: dict.contact.linkedin, href: SOCIAL_LINKS.linkedin },
+  ];
+
+  return (
+    <div className="flex flex-col gap-4 px-1 pt-0.5">
+      <div className="flex flex-col gap-[5px]">
+        <Link
+          href={localePath(locale, "/")}
+          className="flex items-center gap-2.5"
+          aria-label={`${SITE_NAME} — ${dict.nav.homeLabel}`}
+        >
+          <SignatureMark id="side" height={26} />
+          <NameMark width={188} />
+        </Link>
+        <span className="text-taupe-text font-mono text-[11px] tracking-[.16em] uppercase">
+          {dict.profile.role}
+        </span>
+      </div>
+      <p className="text-ink-soft m-0 text-[15px] leading-[1.58] text-pretty">
+        {dict.profile.intro}
+      </p>
+      <span className="text-[14px] italic" style={{ color: "#6f6459" }}>
+        {dict.profile.previously}
+      </span>
+      <div className="text-ink -my-1 leading-none">
+        <BrushRule weight="heavy" />
+      </div>
+      <div className="flex flex-wrap gap-4">
+        {contacts.map((link) => (
+          <BracketLink key={link.label} href={link.href} label={link.label} />
+        ))}
+      </div>
+    </div>
+  );
+}

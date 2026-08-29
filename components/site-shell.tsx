@@ -5,7 +5,10 @@ import { ExploreNav } from "@/components/explore-nav";
 import { LatestLogs } from "@/components/latest-logs";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { VerticalRule } from "@/components/ink/vertical-rule";
-import { EXPLORE_PATHS } from "@/lib/constants";
+import { MobileHeader } from "@/components/mobile-header";
+import { LanguageSwitch } from "@/components/language-switch";
+import { LocalClock } from "@/components/local-clock";
+import { EXPLORE_PATHS, SITE_NAME, CLOCKS } from "@/lib/constants";
 import { localePath } from "@/lib/i18n";
 import { getDictionary, getLocale } from "@/app/[lang]/dictionaries";
 
@@ -24,23 +27,45 @@ export async function SiteShell({
     href: localePath(locale, EXPLORE_PATHS[i]),
   }));
 
+  const panels = (
+    <>
+      <ProfilePanel />
+      <ExploreNav
+        heading={dict.nav.explore}
+        items={items}
+        currentIndex={currentIndex}
+      />
+      <LatestLogs
+        heading={dict.nav.latestLogs}
+        logs={dict.nav.logs}
+        viewAll={dict.nav.viewAll}
+        viewAllHref={localePath(locale, "/journal")}
+      />
+    </>
+  );
+
   return (
     <>
+      <MobileHeader
+        homeHref={localePath(locale, "/")}
+        homeLabel={`${SITE_NAME} — ${dict.nav.homeLabel}`}
+        menuLabel={dict.nav.menu}
+      >
+        {panels}
+        <div className="flex items-baseline justify-between gap-6 px-1">
+          <LocalClock
+            label={CLOCKS[0].label}
+            timeZone={CLOCKS[0].timeZone}
+            className="text-taupe-text font-mono text-[11px] tracking-[.16em] uppercase"
+          />
+          <LanguageSwitch />
+        </div>
+      </MobileHeader>
+
       <main className="mx-auto w-full max-w-(--page-max) px-8">
-        <div className="grid grid-cols-1 items-start gap-11 pt-8 pb-26 lg:grid-cols-[340px_15px_1fr]">
-          <div className="flex flex-col gap-[46px] lg:sticky lg:top-8">
-            <ProfilePanel />
-            <ExploreNav
-              heading={dict.nav.explore}
-              items={items}
-              currentIndex={currentIndex}
-            />
-            <LatestLogs
-              heading={dict.nav.latestLogs}
-              logs={dict.nav.logs}
-              viewAll={dict.nav.viewAll}
-              viewAllHref={localePath(locale, "/journal")}
-            />
+        <div className="grid grid-cols-1 items-start gap-11 pt-6 pb-26 md:pt-8 lg:grid-cols-[340px_15px_1fr]">
+          <div className="hidden flex-col gap-[46px] md:flex lg:sticky lg:top-8">
+            {panels}
           </div>
 
           <VerticalRule className="hidden lg:block" />

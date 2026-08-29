@@ -34,6 +34,7 @@ export const dictionary = {
     ],
     viewAll: "View all",
     homeLabel: "home",
+    menu: "Menu",
   },
 
   footer: {

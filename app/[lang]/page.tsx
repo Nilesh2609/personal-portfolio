@@ -14,7 +14,7 @@ export default async function Home() {
     <>
       <SplashScreen />
       <SiteShell currentIndex={0}>
-        <div className="flex items-baseline justify-between gap-6 px-0.5 pt-1.5">
+        <div className="hidden items-baseline justify-between gap-6 px-0.5 pt-1.5 md:flex">
           <LocalClock
             label={CLOCKS[0].label}
             timeZone={CLOCKS[0].timeZone}
@@ -25,7 +25,7 @@ export default async function Home() {
 
         <div
           id="work"
-          className="grid scroll-mt-8 grid-cols-1 gap-x-10 gap-y-16 md:grid-cols-2"
+          className="grid scroll-mt-24 grid-cols-1 gap-x-10 gap-y-16 md:scroll-mt-8 md:grid-cols-2"
         >
           {caseStudies[locale].map((caseStudy) => (
             <CaseCard

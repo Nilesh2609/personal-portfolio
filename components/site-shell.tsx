@@ -39,6 +39,7 @@ export async function SiteShell({
         heading={dict.nav.latestLogs}
         logs={dict.nav.logs}
         viewAll={dict.nav.viewAll}
+        viewAllMark={dict.nav.viewAllMark}
         viewAllHref={localePath(locale, "/journal")}
       />
     </>

@@ -40,6 +40,7 @@ export const dictionary: Dictionary = {
       { kind: "News", label: "Neuer Job" },
     ],
     viewAll: "Alle ansehen",
+    viewAllMark: { text: "Alle ansehen", width: 106, viewBoxWidth: 152 } as BrushText,
     homeLabel: "Startseite",
     menu: "Menü",
     close: "Schließen",
@@ -49,6 +50,8 @@ export const dictionary: Dictionary = {
     quote: ["Mit Leidenschaft für eine", "bessere Zukunft gestalten."],
     work: "Arbeit",
     caseStudies: "Fallstudien",
+    caseStudiesMark: { text: "Fallstudien", width: 94, viewBoxWidth: 134 } as BrushText,
+    playgroundMark: { text: "Spielwiese", width: 88, viewBoxWidth: 127 } as BrushText,
     elsewhere: "Anderswo",
     time: "Zeit",
     copyright:

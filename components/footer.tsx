@@ -11,16 +11,16 @@ export async function Footer() {
     {
       head: dict.footer.work,
       links: [
-        { label: dict.contact.resume, href: SOCIAL_LINKS.resume },
-        { label: dict.footer.caseStudies, href: localePath(locale, "/#work") },
-        { label: dict.nav.items[3], href: localePath(locale, "/playground") },
+        { label: dict.contact.resume, mark: dict.contactMarks.resume, href: SOCIAL_LINKS.resume },
+        { label: dict.footer.caseStudies, mark: dict.footer.caseStudiesMark, href: localePath(locale, "/#work") },
+        { label: dict.nav.items[3], mark: dict.footer.playgroundMark, href: localePath(locale, "/playground") },
       ],
     },
     {
       head: dict.footer.elsewhere,
       links: [
-        { label: dict.contact.email, href: `mailto:${SOCIAL_LINKS.email}` },
-        { label: dict.contact.linkedin, href: SOCIAL_LINKS.linkedin },
+        { label: dict.contact.email, mark: dict.contactMarks.email, href: `mailto:${SOCIAL_LINKS.email}` },
+        { label: dict.contact.linkedin, mark: dict.contactMarks.linkedin, href: SOCIAL_LINKS.linkedin },
       ],
     },
   ];
@@ -65,7 +65,8 @@ export async function Footer() {
                     <BracketLink
                       href={link.href}
                       label={link.label}
-                      labelClassName="font-mono text-[12.5px] tracking-[.1em]"
+                      labelMark={link.mark}
+                      markScale={0.9}
                       shift={4}
                     />
                   </span>

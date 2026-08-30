@@ -53,6 +53,7 @@ export function BracketLink({
   href,
   label,
   labelMark,
+  markScale = 1,
   labelClassName = "text-[14px] leading-[1.2]",
   armWidth = 17,
   armHeight = 28,
@@ -62,6 +63,7 @@ export function BracketLink({
   href: string;
   label: string;
   labelMark?: BrushText;
+  markScale?: number;
   labelClassName?: string;
   armWidth?: number;
   armHeight?: number;
@@ -85,7 +87,11 @@ export function BracketLink({
       {labelMark ? (
         <BrushHeading
           text={label}
-          width={labelMark.width}
+          width={
+            typeof labelMark.width === "number"
+              ? labelMark.width * markScale
+              : labelMark.width
+          }
           viewBoxWidth={labelMark.viewBoxWidth}
           viewBoxY={12}
           viewBoxHeight={40}

@@ -10,11 +10,13 @@ export function LatestLogs({
   heading,
   logs,
   viewAll,
+  viewAllMark,
   viewAllHref,
 }: {
   heading: BrushText;
   logs: { kind: string; label: string }[];
   viewAll: string;
+  viewAllMark: BrushText;
   viewAllHref: string;
 }) {
   const [hot, setHot] = useState(-1);
@@ -77,7 +79,8 @@ export function LatestLogs({
         <BracketLink
           href={viewAllHref}
           label={viewAll}
-          labelClassName="font-mono text-[11px] tracking-[.18em] uppercase"
+          labelMark={viewAllMark}
+          markScale={0.85}
           armWidth={16}
           armHeight={26}
           shift={6}

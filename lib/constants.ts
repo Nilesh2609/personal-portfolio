@@ -2,7 +2,7 @@ export const SITE_NAME = "Nilesh Suvarna";
 
 export const SOCIAL_LINKS = {
   email: "nileshsuvarna4@gmail.com",
-  linkedin: "https://www.linkedin.com/in/nileshsuvarna",
+  linkedin: "https://www.linkedin.com/in/nilesh-suvarna/",
   resume: "/resume.pdf",
 } as const;
 

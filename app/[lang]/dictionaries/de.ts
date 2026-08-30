@@ -139,5 +139,13 @@ export const dictionary: Dictionary = {
     back: "← zurück zur Startseite",
   },
 
-  language: { label: "Sprache", en: "ENG", de: "DE" },
+  language: {
+    label: "Sprache",
+    en: "ENG",
+    de: "DE",
+    marks: {
+      en: { text: "ENG", width: 35, viewBoxWidth: 62 } as BrushText,
+      de: { text: "DE", width: 21, viewBoxWidth: 38 } as BrushText,
+    },
+  },
 };

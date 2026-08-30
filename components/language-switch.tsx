@@ -7,6 +7,7 @@ export async function LanguageSwitch({ compact = false }: { compact?: boolean })
     <LanguageToggle
       locale={locale}
       labels={{ en: dict.language.en, de: dict.language.de }}
+      marks={dict.language.marks}
       ariaLabel={dict.language.label}
       compact={compact}
     />

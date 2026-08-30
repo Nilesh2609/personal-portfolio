@@ -141,7 +141,15 @@ export const dictionary = {
     back: "← back home",
   },
 
-  language: { label: "Language", en: "ENG", de: "DE" },
+  language: {
+    label: "Language",
+    en: "ENG",
+    de: "DE",
+    marks: {
+      en: { text: "ENG", width: 35, viewBoxWidth: 62 } as BrushText,
+      de: { text: "DE", width: 21, viewBoxWidth: 38 } as BrushText,
+    },
+  },
 };
 
 export type Dictionary = typeof dictionary;

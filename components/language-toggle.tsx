@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { DEFAULT_LOCALE, LOCALES, type Locale } from "@/lib/i18n";
+import { DEFAULT_LOCALE, LOCALES, type BrushText, type Locale } from "@/lib/i18n";
+import { BrushHeading } from "@/components/ink/brush-heading";
 import { cn } from "@/lib/utils";
 
 const ARM =
@@ -50,11 +51,13 @@ function stripLocale(pathname: string): string {
 export function LanguageToggle({
   locale,
   labels,
+  marks,
   ariaLabel,
   compact = false,
 }: {
   locale: Locale;
   labels: Record<Locale, string>;
+  marks: Record<Locale, BrushText>;
   ariaLabel: string;
   compact?: boolean;
 }) {
@@ -99,7 +102,18 @@ export function LanguageToggle({
               style={{ opacity: selected ? 1 : 0.6 }}
             >
               <Arm shift={hot === code} flip={false} compact={compact} />
-              <span>{labels[code]}</span>
+              <BrushHeading
+                text={labels[code]}
+                width={
+                  typeof marks[code].width === "number"
+                    ? marks[code].width * (compact ? 0.85 : 1)
+                    : marks[code].width
+                }
+                viewBoxWidth={marks[code].viewBoxWidth}
+                viewBoxY={12}
+                viewBoxHeight={40}
+                className="inline-block overflow-visible leading-none"
+              />
               <Arm shift={hot === code} flip={true} compact={compact} />
             </Link>
           </span>

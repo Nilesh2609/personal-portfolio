@@ -36,7 +36,6 @@ export const dictionary: Dictionary = {
     viewAll: "Alle ansehen",
     homeLabel: "Startseite",
     menu: "Menü",
-    close: "Schließen",
   },
 
   footer: {

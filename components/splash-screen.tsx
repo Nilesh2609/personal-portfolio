@@ -71,7 +71,7 @@ export function SplashScreen({ tagline }: { tagline: string }) {
           <div
             className="absolute inset-y-[4vh] right-[4vw] left-0"
             style={{
-              backgroundImage: "url('/bamboo-ink.png')",
+              backgroundImage: "url('/bamboo-ink.webp')",
               backgroundSize: "contain",
               backgroundPosition: "center right",
               backgroundRepeat: "no-repeat",

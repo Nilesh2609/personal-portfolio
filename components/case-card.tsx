@@ -42,10 +42,7 @@ export function CaseCard({
         )}
       </div>
       <div className="flex flex-col gap-[11px] px-7 pt-7 pb-8">
-        <span className="self-start">
-          <SealStamp label={caseStudy.meta} />
-        </span>
-        <div className="flex items-baseline justify-between gap-4">
+        <div className="flex items-center justify-between gap-4">
           <span
             className="font-serif relative inline-block pb-1.5 text-2xl leading-[1.2] transition-transform"
             style={{ transform: hot ? "translateX(4px)" : "none" }}
@@ -53,12 +50,15 @@ export function CaseCard({
             {caseStudy.title}
             <BrushUnderline active={hot} color="var(--color-seal)" />
           </span>
-          <span
-            aria-hidden="true"
-            className="text-taupe-text font-mono text-[13px] transition-transform"
-            style={{ transform: hot ? "translate(3px, -3px)" : "none" }}
-          >
-            ↗
+          <span className="flex flex-none items-center gap-3">
+            <SealStamp label={caseStudy.meta} />
+            <span
+              aria-hidden="true"
+              className="text-taupe-text font-mono text-[13px] transition-transform"
+              style={{ transform: hot ? "translate(3px, -3px)" : "none" }}
+            >
+              ↗
+            </span>
           </span>
         </div>
         <span className="text-ink-soft text-[15px] leading-[1.6] text-pretty">

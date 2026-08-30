@@ -50,7 +50,7 @@ export function CaseCard({
             style={{ transform: hot ? "translateX(4px)" : "none" }}
           >
             {caseStudy.title}
-            <BrushUnderline active={hot} />
+            <BrushUnderline active={hot} color="var(--color-seal)" />
           </span>
           <span
             aria-hidden="true"

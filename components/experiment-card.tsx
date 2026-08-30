@@ -34,7 +34,7 @@ export function ExperimentCard({
       <div className="flex flex-col gap-2">
         <span className="text-ink relative inline-block self-start pb-1.5 text-base font-semibold tracking-[.01em]">
           {experiment.title}
-          <BrushUnderline active={hot} />
+          <BrushUnderline active={hot} color="var(--color-seal)" />
         </span>
         <span className="text-ink-soft text-sm leading-[1.6] text-pretty">
           {experiment.caption}

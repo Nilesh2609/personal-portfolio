@@ -44,7 +44,7 @@ export function SplashScreen({ tagline }: { tagline: string }) {
   return (
     <div
       aria-hidden="true"
-      className="bg-canvas fixed inset-0 z-50 overflow-hidden"
+      className="bg-splash fixed inset-0 z-50 overflow-hidden"
       style={{
         animation: `sp-lift ${SPLASH_LIFT_MS}ms cubic-bezier(.4,0,.2,1) ${SPLASH_HOLD_MS}ms forwards`,
       }}

@@ -51,7 +51,9 @@ export default async function CaseStudyPage({
         >
           {dict.work.back}
         </Link>
-        <LanguageSwitch />
+        <span className="hidden md:block">
+          <LanguageSwitch />
+        </span>
       </div>
 
       <div className="flex flex-col gap-3">

@@ -35,7 +35,9 @@ export default async function About() {
           <span className="text-ink flex-1 leading-none">
             <BrushRule weight="heavy" />
           </span>
-          <LanguageSwitch />
+          <span className="hidden md:block">
+            <LanguageSwitch />
+          </span>
         </div>
 
         <div className="grid grid-cols-1 items-center gap-11 md:grid-cols-2">

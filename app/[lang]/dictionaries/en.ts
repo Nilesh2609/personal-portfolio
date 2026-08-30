@@ -6,7 +6,7 @@ export const dictionary = {
   profile: {
     role: "Product designer & design engineer",
     intro:
-      "I'm a designer who loves to build and design for a better future — mostly 0→1 products and the systems that keep them coherent as they grow.",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
     previously: "Previously @Rennschuh GmbH — looking for my next job",
   },
 
@@ -34,9 +34,9 @@ export const dictionary = {
       viewBoxWidth: 232,
     } as BrushText,
     logs: [
-      { kind: "Event", label: "Attended Everit" },
-      { kind: "Wrote", label: "Article — on restraint" },
-      { kind: "News", label: "New job" },
+      { kind: "Event", label: "Lorem ipsum dolor" },
+      { kind: "Wrote", label: "Consectetur adipiscing elit" },
+      { kind: "News", label: "Sed do eiusmod" },
     ],
     viewAll: "View all",
     viewAllMark: { text: "View all", width: 67, viewBoxWidth: 96 } as BrushText,
@@ -61,10 +61,10 @@ export const dictionary = {
 
   about: {
     hello: { text: "Hello there", width: 108, viewBoxWidth: 176 } as BrushText,
-    headline: "Build slowly, ship deliberately.",
-    lead: "I started in graphic design, moved into product, and stayed for the part where a rough idea turns into something people actually use every day.",
+    headline: "Lorem ipsum dolor sit.",
+    lead: "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
     close:
-      "These days I split my time between design systems, front-end craft, and long walks where most of the thinking actually happens.",
+      "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
     portraitLabel: "Portrait · 5:4",
     portraitCaption: {
       text: "Studio, late afternoon — replace with real photography",

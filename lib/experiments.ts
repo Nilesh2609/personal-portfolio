@@ -9,29 +9,29 @@ export interface Experiment {
 export const experiments: Record<Locale, Experiment[]> = {
   en: [
     {
-      title: "[PLACEHOLDER] Experiment 01",
+      title: "Lorem ipsum 01",
       caption:
-        "[PLACEHOLDER] One-line description of what this was and why it existed.",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed.",
       tags: ["Claude Code", "Live"],
     },
     {
-      title: "[PLACEHOLDER] Experiment 02",
+      title: "Lorem ipsum 02",
       caption:
-        "[PLACEHOLDER] One-line description of what this was and why it existed.",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed.",
       tags: ["Lovable", "Prototype"],
     },
   ],
   de: [
     {
-      title: "[PLATZHALTER] Experiment 01",
+      title: "Lorem ipsum 01",
       caption:
-        "[PLATZHALTER] Ein Satz dazu, was das war und warum es entstanden ist.",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed.",
       tags: ["Claude Code", "Live"],
     },
     {
-      title: "[PLATZHALTER] Experiment 02",
+      title: "Lorem ipsum 02",
       caption:
-        "[PLATZHALTER] Ein Satz dazu, was das war und warum es entstanden ist.",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed.",
       tags: ["Lovable", "Prototyp"],
     },
   ],

@@ -26,7 +26,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       slug: "hotel-rennshuh",
       meta: "Internship",
       title: "Hotel Rennshuh",
-      oneLiner: "A booking flow rebuilt around the front desk, not the funnel.",
+      oneLiner: "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed.",
       tags: ["0→1", "Booking flow", "Shipped"],
       viewed: true,
       problem:
@@ -41,7 +41,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       slug: "nexsales-pipeline",
       meta: "Product",
       title: "Nexsales, case one",
-      oneLiner: "Pipeline tooling for teams who live in one table all day.",
+      oneLiner: "Sed do eiusmod tempor incididunt ut labore et dolore magna.",
       tags: ["Pipeline tooling", "Design system", "Shipped"],
       viewed: false,
       problem:
@@ -56,7 +56,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       slug: "nexsales-reporting",
       meta: "Product",
       title: "Nexsales, case two",
-      oneLiner: "A second pass at reporting — fewer numbers, better ones.",
+      oneLiner: "Ut enim ad minim veniam, quis nostrud exercitation ullamco.",
       tags: ["Reporting", "Research", "In progress"],
       viewed: false,
       problem:
@@ -71,7 +71,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       slug: "ai-vibe-coded-project",
       meta: "Side project",
       title: "AI vibe coded project",
-      oneLiner: "Two weekends, one prompt loop, a surprisingly usable app.",
+      oneLiner: "Duis aute irure dolor in reprehenderit in voluptate velit.",
       tags: ["0→1", "Prototype", "2 weekends"],
       viewed: false,
       problem:
@@ -89,7 +89,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "Praktikum",
       title: "Hotel Rennshuh",
       oneLiner:
-        "Eine Buchungsstrecke, neu gedacht von der Rezeption aus — nicht vom Funnel.",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed.",
       tags: ["0→1", "Buchungsstrecke", "Veröffentlicht"],
       viewed: true,
       problem:
@@ -104,7 +104,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       slug: "nexsales-pipeline",
       meta: "Produkt",
       title: "Nexsales, Fall eins",
-      oneLiner: "Pipeline-Tools für Teams, die den ganzen Tag in einer Tabelle leben.",
+      oneLiner: "Sed do eiusmod tempor incididunt ut labore et dolore magna.",
       tags: ["Pipeline-Tools", "Designsystem", "Veröffentlicht"],
       viewed: false,
       problem:
@@ -119,7 +119,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       slug: "nexsales-reporting",
       meta: "Produkt",
       title: "Nexsales, Fall zwei",
-      oneLiner: "Ein zweiter Anlauf beim Reporting — weniger Zahlen, dafür bessere.",
+      oneLiner: "Ut enim ad minim veniam, quis nostrud exercitation ullamco.",
       tags: ["Reporting", "Nutzerforschung", "In Arbeit"],
       viewed: false,
       problem:
@@ -135,7 +135,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "Nebenprojekt",
       title: "KI-Projekt, vibe-coded",
       oneLiner:
-        "Zwei Wochenenden, eine Prompt-Schleife, eine überraschend brauchbare App.",
+        "Duis aute irure dolor in reprehenderit in voluptate velit.",
       tags: ["0→1", "Prototyp", "2 Wochenenden"],
       viewed: false,
       problem:

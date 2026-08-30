@@ -7,7 +7,7 @@ export const dictionary: Dictionary = {
   profile: {
     role: "Produktdesigner & Design Engineer",
     intro:
-      "Ich bin Designer und baue am liebsten selbst — meist 0→1-Produkte und die Systeme, die sie beim Wachsen zusammenhalten.",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
     previously: "Zuletzt @Rennschuh GmbH — auf der Suche nach dem Nächsten",
   },
 
@@ -35,9 +35,9 @@ export const dictionary: Dictionary = {
       viewBoxWidth: 232,
     } as BrushText,
     logs: [
-      { kind: "Event", label: "Everit besucht" },
-      { kind: "Text", label: "Artikel — über Zurückhaltung" },
-      { kind: "News", label: "Neuer Job" },
+      { kind: "Event", label: "Lorem ipsum dolor" },
+      { kind: "Text", label: "Consectetur adipiscing elit" },
+      { kind: "News", label: "Sed do eiusmod" },
     ],
     viewAll: "Alle ansehen",
     viewAllMark: { text: "Alle ansehen", width: 106, viewBoxWidth: 152 } as BrushText,
@@ -62,10 +62,10 @@ export const dictionary: Dictionary = {
 
   about: {
     hello: { text: "Hallo", width: 66, viewBoxWidth: 107 } as BrushText,
-    headline: "Langsam bauen, bewusst veröffentlichen.",
-    lead: "Angefangen habe ich im Grafikdesign, dann kam Produkt — geblieben bin ich wegen des Moments, in dem aus einer groben Idee etwas wird, das Menschen täglich benutzen.",
+    headline: "Lorem ipsum dolor sit.",
+    lead: "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
     close:
-      "Heute teile ich meine Zeit zwischen Designsystemen, Frontend-Handwerk und langen Spaziergängen, bei denen das eigentliche Denken passiert.",
+      "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
     portraitLabel: "Porträt · 5:4",
     portraitCaption: {
       text: "Studio, später Nachmittag — durch echte Fotos ersetzen",

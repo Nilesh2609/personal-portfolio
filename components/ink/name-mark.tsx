@@ -4,7 +4,7 @@ export function NameMark({
   width = 188,
   reveal = true,
 }: {
-  width?: number;
+  width?: number | string;
   reveal?: boolean;
 }) {
   return (

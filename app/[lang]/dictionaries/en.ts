@@ -12,6 +12,12 @@ export const dictionary = {
 
   contact: { email: "Email", resume: "Résumé", linkedin: "LinkedIn" },
 
+  contactMarks: {
+    email: { text: "Email", width: 48, viewBoxWidth: 69 } as BrushText,
+    resume: { text: "Résumé", width: 74, viewBoxWidth: 106 } as BrushText,
+    linkedin: { text: "LinkedIn", width: 74, viewBoxWidth: 106 } as BrushText,
+  },
+
   nav: {
     explore: { text: "Explore", width: 92, viewBoxWidth: 150 } as BrushText,
     items: [

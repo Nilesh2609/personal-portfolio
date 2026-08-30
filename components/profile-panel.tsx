@@ -10,9 +10,21 @@ import { getDictionary, getLocale } from "@/app/[lang]/dictionaries";
 export async function ProfilePanel() {
   const [dict, locale] = await Promise.all([getDictionary(), getLocale()]);
   const contacts = [
-    { label: dict.contact.email, href: `mailto:${SOCIAL_LINKS.email}` },
-    { label: dict.contact.resume, href: SOCIAL_LINKS.resume },
-    { label: dict.contact.linkedin, href: SOCIAL_LINKS.linkedin },
+    {
+      label: dict.contact.email,
+      mark: dict.contactMarks.email,
+      href: `mailto:${SOCIAL_LINKS.email}`,
+    },
+    {
+      label: dict.contact.resume,
+      mark: dict.contactMarks.resume,
+      href: SOCIAL_LINKS.resume,
+    },
+    {
+      label: dict.contact.linkedin,
+      mark: dict.contactMarks.linkedin,
+      href: SOCIAL_LINKS.linkedin,
+    },
   ];
 
   return (
@@ -41,7 +53,12 @@ export async function ProfilePanel() {
       </div>
       <div className="flex flex-wrap gap-4">
         {contacts.map((link) => (
-          <BracketLink key={link.label} href={link.href} label={link.label} />
+          <BracketLink
+            key={link.label}
+            href={link.href}
+            label={link.label}
+            labelMark={link.mark}
+          />
         ))}
       </div>
     </div>

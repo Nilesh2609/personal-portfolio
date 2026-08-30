@@ -12,7 +12,7 @@ export default async function Home() {
 
   return (
     <>
-      <SplashScreen />
+      <SplashScreen tagline={dict.profile.role} />
       <SiteShell currentIndex={0}>
         <div className="hidden items-baseline justify-between gap-6 px-0.5 pt-1.5 md:flex">
           <LocalClock

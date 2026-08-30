@@ -1,6 +1,12 @@
 import { SITE_NAME } from "@/lib/constants";
 
-export function NameMark({ width = 188 }: { width?: number }) {
+export function NameMark({
+  width = 188,
+  reveal = true,
+}: {
+  width?: number;
+  reveal?: boolean;
+}) {
   return (
     <span className="inline-block leading-none">
       <span className="sr-only">{SITE_NAME}</span>
@@ -9,7 +15,7 @@ export function NameMark({ width = 188 }: { width?: number }) {
         aria-hidden="true"
         style={{ display: "block", width, height: "auto", overflow: "visible" }}
       >
-        <g clipPath="url(#sgReveal)">
+        <g clipPath={reveal ? "url(#sgReveal)" : undefined}>
           <text
             x="4"
             y="60"

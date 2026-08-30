@@ -40,7 +40,7 @@ export function ExperimentCard({
           {experiment.caption}
         </span>
         <div
-          className="text-taupe-text font-brush mt-0.5 flex flex-wrap items-center gap-2.5 text-[15px] leading-none"
+          className="text-seal font-brush mt-0.5 flex flex-wrap items-center gap-2.5 text-[15px] leading-none"
           style={{ filter: "url(#brktRoughSmall)" }}
         >
           {experiment.tags.map((tag, i) => (

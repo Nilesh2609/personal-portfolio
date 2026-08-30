@@ -50,22 +50,15 @@ export function CaseCard({
             {caseStudy.title}
             <BrushUnderline active={hot} color="var(--color-seal)" />
           </span>
-          <span className="flex flex-none items-center gap-3">
+          <span className="mb-1.5 flex-none">
             <SealStamp label={caseStudy.meta} />
-            <span
-              aria-hidden="true"
-              className="text-taupe-text font-mono text-[13px] transition-transform"
-              style={{ transform: hot ? "translate(3px, -3px)" : "none" }}
-            >
-              ↗
-            </span>
           </span>
         </div>
         <span className="text-ink-soft text-[15px] leading-[1.6] text-pretty">
           {caseStudy.oneLiner}
         </span>
         <div
-          className="text-taupe-text font-brush -mt-0.5 flex flex-wrap items-center gap-2.5 text-[15px] leading-none"
+          className="text-seal font-brush -mt-0.5 flex flex-wrap items-center gap-2.5 text-[15px] leading-none"
           style={{ filter: "url(#brktRoughSmall)" }}
         >
           {caseStudy.tags.map((tag, i) => (

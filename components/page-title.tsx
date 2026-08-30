@@ -16,7 +16,9 @@ export function PageTitle({ title }: { title: BrushText }) {
       <span className="text-ink flex-1 leading-none">
         <BrushRule weight="heavy" />
       </span>
-      <LanguageSwitch />
+      <span className="hidden md:block">
+        <LanguageSwitch />
+      </span>
     </div>
   );
 }

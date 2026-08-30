@@ -18,7 +18,7 @@ export default async function Chat() {
 
   return (
     <SiteShell currentIndex={5} contentClassName="gap-[30px] pt-[22px]">
-      <div className="flex justify-end">
+      <div className="hidden justify-end md:flex">
         <LanguageSwitch />
       </div>
 

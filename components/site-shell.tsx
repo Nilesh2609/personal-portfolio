@@ -51,7 +51,7 @@ export async function SiteShell({
         homeLabel={`${SITE_NAME} — ${dict.nav.homeLabel}`}
         menuLabel={dict.nav.menu}
         closeLabel={dict.nav.close}
-        languageSwitch={<LanguageSwitch />}
+        languageSwitch={<LanguageSwitch compact />}
       >
         {panels}
         <LocalClock

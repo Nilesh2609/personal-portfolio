@@ -51,7 +51,7 @@ export async function ProfilePanel() {
       <div className="text-ink -my-1 leading-none">
         <BrushRule weight="heavy" />
       </div>
-      <div className="flex flex-wrap gap-4">
+      <div className="flex flex-wrap gap-3 [--bl-scale:.8] md:gap-4 md:[--bl-scale:1]">
         {contacts.map((link) => (
           <BracketLink
             key={link.label}

@@ -32,8 +32,8 @@ function Arm({
       aria-hidden="true"
       style={{
         display: "block",
-        width,
-        height,
+        width: `calc(${width}px * var(--bl-scale, 1))`,
+        height: `calc(${height}px * var(--bl-scale, 1))`,
         flex: "none",
         overflow: "visible",
         transform: hot ? moved : base,
@@ -89,7 +89,7 @@ export function BracketLink({
           text={label}
           width={
             typeof labelMark.width === "number"
-              ? labelMark.width * markScale
+              ? `calc(${labelMark.width * markScale}px * var(--bl-scale, 1))`
               : labelMark.width
           }
           viewBoxWidth={labelMark.viewBoxWidth}

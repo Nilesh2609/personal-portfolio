@@ -51,7 +51,24 @@ export function SplashScreen({ tagline }: { tagline: string }) {
     >
       <div className="grid h-full grid-cols-[1fr_1fr]">
         <div
-          className="flex flex-col justify-center gap-4 pr-4 pl-[7vw]"
+          className="relative"
+          style={{
+            animation: `sp-fade ${SPLASH_ART_MS}ms cubic-bezier(.2,.7,.2,1) both`,
+          }}
+        >
+          <div
+            className="absolute inset-y-[4vh] right-0 left-[4vw]"
+            style={{
+              backgroundImage: "url('/bamboo-ink.webp')",
+              backgroundSize: "contain",
+              backgroundPosition: "center left",
+              backgroundRepeat: "no-repeat",
+            }}
+          />
+        </div>
+
+        <div
+          className="flex flex-col items-end justify-center gap-4 pr-[7vw] pl-4 text-right"
           style={{
             animation: `sp-fade ${SPLASH_MARK_MS}ms cubic-bezier(.2,.7,.2,1) ${SPLASH_MARK_DELAY_MS}ms both`,
           }}
@@ -60,23 +77,6 @@ export function SplashScreen({ tagline }: { tagline: string }) {
           <span className="text-taupe-text font-mono text-[11px] tracking-[.16em] uppercase">
             {tagline}
           </span>
-        </div>
-
-        <div
-          className="relative"
-          style={{
-            animation: `sp-fade ${SPLASH_ART_MS}ms cubic-bezier(.2,.7,.2,1) both`,
-          }}
-        >
-          <div
-            className="absolute inset-y-[4vh] right-[4vw] left-0"
-            style={{
-              backgroundImage: "url('/bamboo-ink.webp')",
-              backgroundSize: "contain",
-              backgroundPosition: "center right",
-              backgroundRepeat: "no-repeat",
-            }}
-          />
         </div>
       </div>
     </div>

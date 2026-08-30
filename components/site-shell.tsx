@@ -52,13 +52,15 @@ export async function SiteShell({
         menuLabel={dict.nav.menu}
         closeLabel={dict.nav.close}
         languageSwitch={<LanguageSwitch compact />}
+        clock={
+          <LocalClock
+            label={CLOCKS[0].label}
+            timeZone={CLOCKS[0].timeZone}
+            className="text-taupe-text font-mono text-[10px] tracking-[.14em] whitespace-nowrap uppercase"
+          />
+        }
       >
         {panels}
-        <LocalClock
-          label={CLOCKS[0].label}
-          timeZone={CLOCKS[0].timeZone}
-          className="text-taupe-text px-1 font-mono text-[11px] tracking-[.16em] uppercase"
-        />
       </MobileHeader>
 
       <main className="mx-auto w-full max-w-(--page-max) px-4 md:px-8">

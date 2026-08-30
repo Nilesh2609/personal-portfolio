@@ -19,6 +19,7 @@ export function MobileHeader({
   menuLabel,
   closeLabel,
   languageSwitch,
+  clock,
   children,
 }: {
   homeHref: string;
@@ -26,6 +27,7 @@ export function MobileHeader({
   menuLabel: string;
   closeLabel: string;
   languageSwitch: ReactNode;
+  clock: ReactNode;
   children: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
@@ -62,6 +64,7 @@ export function MobileHeader({
 
             <div className="flex h-full flex-col overflow-y-auto">
               <div className="flex h-14 flex-none items-center justify-end gap-3 px-4">
+                {clock}
                 {languageSwitch}
                 <SheetClose
                   aria-label={closeLabel}

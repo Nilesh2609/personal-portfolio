@@ -4,7 +4,12 @@
     {
       "name": "portfolio-dev",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeArgs": [
+        "--prefix",
+        "C:/Users/niles/personal-portfolio/.worktrees/portfolio-foundation",
+        "run",
+        "dev"
+      ],
       "port": 3000
     }
   ]

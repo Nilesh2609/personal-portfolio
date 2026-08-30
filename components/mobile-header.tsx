@@ -12,11 +12,13 @@ export function MobileHeader({
   homeHref,
   homeLabel,
   menuLabel,
+  languageSwitch,
   children,
 }: {
   homeHref: string;
   homeLabel: string;
   menuLabel: string;
+  languageSwitch: ReactNode;
   children: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
@@ -46,11 +48,13 @@ export function MobileHeader({
             className="bg-canvas w-[88%] max-w-[380px] gap-0 overflow-y-auto p-0"
           >
             <SheetTitle className="sr-only">{menuLabel}</SheetTitle>
-            <div
-              onClick={closeOnLink}
-              className="flex flex-col gap-[38px] px-5 pt-14 pb-12"
-            >
-              {children}
+            <div onClick={closeOnLink} className="flex flex-col">
+              <div className="flex items-center pt-4 pr-14 pl-5">
+                {languageSwitch}
+              </div>
+              <div className="flex flex-col gap-[38px] px-5 pt-9 pb-12">
+                {children}
+              </div>
             </div>
           </SheetContent>
         </Sheet>

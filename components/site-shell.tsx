@@ -50,16 +50,14 @@ export async function SiteShell({
         homeHref={localePath(locale, "/")}
         homeLabel={`${SITE_NAME} — ${dict.nav.homeLabel}`}
         menuLabel={dict.nav.menu}
+        languageSwitch={<LanguageSwitch />}
       >
         {panels}
-        <div className="flex items-baseline justify-between gap-6 px-1">
-          <LocalClock
-            label={CLOCKS[0].label}
-            timeZone={CLOCKS[0].timeZone}
-            className="text-taupe-text font-mono text-[11px] tracking-[.16em] uppercase"
-          />
-          <LanguageSwitch />
-        </div>
+        <LocalClock
+          label={CLOCKS[0].label}
+          timeZone={CLOCKS[0].timeZone}
+          className="text-taupe-text px-1 font-mono text-[11px] tracking-[.16em] uppercase"
+        />
       </MobileHeader>
 
       <main className="mx-auto w-full max-w-(--page-max) px-8">

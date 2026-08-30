@@ -205,6 +205,22 @@ export function InkFilters() {
             }}
           />
         </clipPath>
+        <filter id="brktRoughSmall" x="-40%" y="-40%" width="180%" height="180%">
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency="0.08 0.7"
+            numOctaves="3"
+            seed="19"
+            result="tn"
+          />
+          <feDisplacementMap
+            in="SourceGraphic"
+            in2="tn"
+            scale="1"
+            xChannelSelector="R"
+            yChannelSelector="G"
+          />
+        </filter>
         <filter id="quoteInkRough" x="-12%" y="-20%" width="126%" height="142%">
           <feTurbulence
             type="fractalNoise"

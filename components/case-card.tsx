@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import { Seal } from "@/components/ink/seal";
+import { SealStamp } from "@/components/ink/seal-stamp";
 import type { CaseStudy } from "@/lib/case-studies";
 
 export function CaseCard({
@@ -41,8 +42,8 @@ export function CaseCard({
         )}
       </div>
       <div className="flex flex-col gap-[11px] px-7 pt-7 pb-8">
-        <span className="text-taupe-text font-mono text-[11px] tracking-[.1em]">
-          {caseStudy.meta}
+        <span className="self-start">
+          <SealStamp label={caseStudy.meta} />
         </span>
         <div className="flex items-baseline justify-between gap-4">
           <span
@@ -63,7 +64,10 @@ export function CaseCard({
         <span className="text-ink-soft text-[15px] leading-[1.6] text-pretty">
           {caseStudy.oneLiner}
         </span>
-        <div className="text-taupe-text -mt-0.5 flex flex-wrap items-center gap-2.5 font-mono text-[10px] tracking-[.12em] uppercase">
+        <div
+          className="text-taupe-text font-brush -mt-0.5 flex flex-wrap items-center gap-2.5 text-[15px] leading-none"
+          style={{ filter: "url(#brktRoughSmall)" }}
+        >
           {caseStudy.tags.map((tag, i) => (
             <span key={tag} className="inline-flex items-center gap-2.5">
               {i > 0 && <span aria-hidden="true">∙</span>}

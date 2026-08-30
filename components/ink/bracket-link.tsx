@@ -3,6 +3,8 @@
 import { useState } from "react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
+import { BrushHeading } from "@/components/ink/brush-heading";
+import type { BrushText } from "@/lib/i18n";
 
 const ARM =
   "M25 1 C 11.4 4.6, 1.2 16, 1.2 30 C 1.2 44, 11.4 55.4, 25 59 L 22.6 54.2 C 11.6 50, 8.4 41.4, 8.4 30 C 8.4 18.6, 11.6 10, 22.6 5.8 Z";
@@ -50,6 +52,7 @@ function Arm({
 export function BracketLink({
   href,
   label,
+  labelMark,
   labelClassName = "text-[14px] leading-[1.2]",
   armWidth = 17,
   armHeight = 28,
@@ -58,6 +61,7 @@ export function BracketLink({
 }: {
   href: string;
   label: string;
+  labelMark?: BrushText;
   labelClassName?: string;
   armWidth?: number;
   armHeight?: number;
@@ -78,7 +82,18 @@ export function BracketLink({
       )}
     >
       <Arm hot={hot} flip={false} width={armWidth} height={armHeight} shift={shift} />
-      <span className={labelClassName}>{label}</span>
+      {labelMark ? (
+        <BrushHeading
+          text={label}
+          width={labelMark.width}
+          viewBoxWidth={labelMark.viewBoxWidth}
+          viewBoxY={12}
+          viewBoxHeight={40}
+          className="inline-block overflow-visible leading-none"
+        />
+      ) : (
+        <span className={labelClassName}>{label}</span>
+      )}
       <Arm hot={hot} flip={true} width={armWidth} height={armHeight} shift={shift} />
     </Link>
   );

@@ -63,15 +63,17 @@ export function MobileHeader({
             <SheetTitle className="sr-only">{menuLabel}</SheetTitle>
 
             <div className="flex h-full flex-col overflow-y-auto">
-              <div className="flex h-14 flex-none items-center justify-end gap-3 px-4">
+              <div className="flex h-14 flex-none items-center justify-between gap-3 px-4">
                 {clock}
-                {languageSwitch}
-                <SheetClose
-                  aria-label={closeLabel}
-                  className="text-ink -mr-2.5 inline-flex size-11 items-center justify-center"
-                >
-                  <MenuMark open />
-                </SheetClose>
+                <div className="flex items-center gap-3">
+                  {languageSwitch}
+                  <SheetClose
+                    aria-label={closeLabel}
+                    className="text-ink -mr-2.5 inline-flex size-11 items-center justify-center"
+                  >
+                    <MenuMark open />
+                  </SheetClose>
+                </div>
               </div>
 
               <div

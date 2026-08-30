@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { BrushHeading } from "@/components/ink/brush-heading";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import type { Favourite } from "@/lib/favourites";
@@ -34,36 +34,40 @@ export function Favourites({
         <div
           role="tablist"
           aria-label={ariaLabel}
-          className="flex w-full flex-wrap justify-center gap-7"
+          className="flex w-full flex-wrap justify-center gap-x-7 gap-y-[14px] md:gap-y-7"
         >
           {categories.map((label, i) => {
             const sel = selected === i;
             const warm = hot === i;
             return (
-              <button
-                key={label}
-                type="button"
-                role="tab"
-                aria-selected={sel}
-                onClick={() => setSelected(i)}
-                onMouseEnter={() => setHot(i)}
-                onMouseLeave={() => setHot((v) => (v === i ? -1 : v))}
-                className="relative -mb-px px-px pb-3 text-sm tracking-[.02em] transition-colors"
-                style={{
-                  fontWeight: sel ? 600 : 400,
-                  color: sel
-                    ? "var(--color-ink)"
-                    : warm
-                      ? "var(--color-ink-soft)"
-                      : "var(--color-taupe-text)",
-                }}
-              >
-                {label}
-                <BrushUnderline
-                  active={sel || warm}
-                  color={sel ? "var(--color-seal)" : "var(--color-ink)"}
-                />
-              </button>
+              <Fragment key={label}>
+                {i === categories.length - 2 && (
+                  <span aria-hidden className="basis-full md:hidden" />
+                )}
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={sel}
+                  onClick={() => setSelected(i)}
+                  onMouseEnter={() => setHot(i)}
+                  onMouseLeave={() => setHot((v) => (v === i ? -1 : v))}
+                  className="relative -mb-px px-px pb-3 text-sm tracking-[.02em] transition-colors"
+                  style={{
+                    fontWeight: sel ? 600 : 400,
+                    color: sel
+                      ? "var(--color-ink)"
+                      : warm
+                        ? "var(--color-ink-soft)"
+                        : "var(--color-taupe-text)",
+                  }}
+                >
+                  {label}
+                  <BrushUnderline
+                    active={sel || warm}
+                    color={sel ? "var(--color-seal)" : "var(--color-ink)"}
+                  />
+                </button>
+              </Fragment>
             );
           })}
         </div>

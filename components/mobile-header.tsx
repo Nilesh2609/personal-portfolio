@@ -9,7 +9,6 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
-import { SignatureMark } from "@/components/ink/signature-mark";
 import { NameMark } from "@/components/ink/name-mark";
 import { MenuMark } from "@/components/ink/menu-mark";
 import { BrushRule } from "@/components/ink/brush-rule";
@@ -37,9 +36,8 @@ export function MobileHeader({
 
   return (
     <header className="bg-canvas/95 supports-backdrop-filter:backdrop-blur-sm sticky top-0 z-40 md:hidden">
-      <div className="flex h-14 items-center justify-between gap-3 px-8">
-        <Link href={homeHref} aria-label={homeLabel} className="flex items-center gap-2">
-          <SignatureMark id="header" height={20} />
+      <div className="flex h-14 items-center justify-between gap-3 px-4">
+        <Link href={homeHref} aria-label={homeLabel} className="flex items-center">
           <NameMark width={100} />
         </Link>
 
@@ -63,7 +61,7 @@ export function MobileHeader({
             <SheetTitle className="sr-only">{menuLabel}</SheetTitle>
 
             <div className="flex h-full flex-col overflow-y-auto">
-              <div className="flex h-14 flex-none items-center justify-end gap-3 px-8">
+              <div className="flex h-14 flex-none items-center justify-end gap-3 px-4">
                 {languageSwitch}
                 <SheetClose
                   aria-label={closeLabel}
@@ -75,7 +73,7 @@ export function MobileHeader({
 
               <div
                 onClick={closeOnLink}
-                className="flex flex-col gap-[38px] px-8 pt-6 pb-14"
+                className="flex flex-col gap-[38px] px-4 pt-6 pb-14"
               >
                 {children}
               </div>
@@ -84,7 +82,7 @@ export function MobileHeader({
         </Sheet>
       </div>
 
-      <div className="text-ink px-8 leading-none">
+      <div className="text-ink px-4 leading-none">
         <BrushRule weight="hairline" />
       </div>
     </header>

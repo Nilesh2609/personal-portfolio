@@ -31,7 +31,7 @@ function SendMark({ active }: { active: boolean }) {
         height: 38,
         transform: "rotate(-2deg)",
         transition: "opacity 200ms",
-        opacity: active ? 1 : 0.5,
+        opacity: active ? 1 : 0.35,
       }}
     >
       <g filter="url(#frayFine)">
@@ -41,7 +41,7 @@ function SendMark({ active }: { active: boolean }) {
           width="40"
           height="40"
           rx="4"
-          fill={active ? "var(--color-seal)" : "var(--color-taupe)"}
+          fill={active ? "var(--color-terracotta)" : "var(--color-taupe)"}
         />
       </g>
       <g fill="var(--color-paper)">
@@ -83,68 +83,76 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
   }
 
   return (
-    <div className="bg-slot flex h-[460px] w-full flex-col rounded-[14px] md:h-[560px] shadow-[inset_0_0_0_1px_rgba(28,25,23,.16)]">
+    <div className="bg-ink flex h-[460px] w-full flex-col rounded-[14px] md:h-[560px] shadow-[inset_0_0_0_1px_rgba(246,241,232,.14)]">
       <div
         ref={logRef}
         aria-live="polite"
-        className="flex min-h-0 flex-1 flex-col gap-5 overflow-y-auto px-5 pt-6 pb-2 md:px-8 md:pt-8"
+        className="flex min-h-0 flex-1 flex-col overflow-y-auto px-5 pt-6 pb-2 md:px-8 md:pt-8"
       >
-        {messages.map((message, i) => {
-          const mine = message.role === "you";
-          return (
-            <div
-              key={i}
-              className={cn(
-                "flex max-w-[86%] flex-col gap-1.5",
-                mine && "items-end self-end",
-              )}
-            >
-              <span className="text-taupe-text flex items-center gap-1.5 font-mono text-[10px] tracking-[.14em] uppercase">
-                {!mine && <Seal size={9} rotate={-7} />}
-                {mine ? copy.you : copy.bot}
-              </span>
-              <p
+        <div className="mt-auto flex flex-col gap-5">
+          {messages.map((message, i) => {
+            const mine = message.role === "you";
+            return (
+              <div
+                key={i}
                 className={cn(
-                  "m-0 text-[15px] leading-[1.6] text-pretty",
-                  mine
-                    ? "bg-paper text-ink rounded-[10px] px-4 py-2.5 shadow-[inset_0_0_0_1px_rgba(28,25,23,.08)]"
-                    : "text-ink",
+                  "flex max-w-[86%] flex-col gap-1.5",
+                  mine && "items-end self-end",
                 )}
               >
-                {message.text}
-              </p>
-            </div>
-          );
-        })}
+                <span className="text-taupe flex items-center gap-1.5 font-mono text-[10px] tracking-[.14em] uppercase">
+                  {!mine && (
+                    <Seal
+                      size={9}
+                      rotate={-7}
+                      color="var(--color-terracotta)"
+                    />
+                  )}
+                  {mine ? copy.you : copy.bot}
+                </span>
+                <p
+                  className={cn(
+                    "m-0 text-[15px] leading-[1.6] text-pretty",
+                    mine
+                      ? "bg-paper text-ink rounded-[10px] px-4 py-2.5"
+                      : "text-paper",
+                  )}
+                >
+                  {message.text}
+                </p>
+              </div>
+            );
+          })}
 
-        {thinking && (
-          <div className="flex flex-col gap-1.5">
-            <span className="text-taupe-text flex items-center gap-1.5 font-mono text-[10px] tracking-[.14em] uppercase">
-              <Seal size={9} rotate={-7} />
-              {copy.bot}
-            </span>
-            <span
-              role="status"
-              aria-label={copy.thinking}
-              className="flex items-center gap-1.5 py-1.5"
-            >
-              {[0, 1, 2].map((i) => (
-                <span
-                  key={i}
-                  className="bg-taupe size-[5px] rounded-full"
-                  style={{
-                    animation: `chat-dot 1.1s ease-in-out ${i * 0.16}s infinite`,
-                  }}
-                />
-              ))}
-            </span>
-          </div>
-        )}
+          {thinking && (
+            <div className="flex flex-col gap-1.5">
+              <span className="text-taupe flex items-center gap-1.5 font-mono text-[10px] tracking-[.14em] uppercase">
+                <Seal size={9} rotate={-7} color="var(--color-terracotta)" />
+                {copy.bot}
+              </span>
+              <span
+                role="status"
+                aria-label={copy.thinking}
+                className="flex items-center gap-1.5 py-1.5"
+              >
+                {[0, 1, 2].map((i) => (
+                  <span
+                    key={i}
+                    className="bg-taupe size-[5px] rounded-full"
+                    style={{
+                      animation: `chat-dot 1.1s ease-in-out ${i * 0.16}s infinite`,
+                    }}
+                  />
+                ))}
+              </span>
+            </div>
+          )}
+        </div>
       </div>
 
       {!started && (
         <div className="flex flex-col gap-2.5 px-5 pt-3 md:px-8">
-          <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
+          <span className="text-taupe font-mono text-[10px] tracking-[.14em] uppercase">
             {copy.promptsLabel}
           </span>
           <div className="flex flex-col items-start gap-2">
@@ -155,15 +163,15 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
                 onClick={() => ask(prompt)}
                 onMouseEnter={() => setHot(i)}
                 onMouseLeave={() => setHot((v) => (v === i ? -1 : v))}
-                className="bg-paper rounded-[10px] px-3.5 py-2 text-left text-[15px] leading-[1.35] transition-transform"
+                className="focus-visible:outline-paper rounded-[10px] px-3.5 py-2 text-left text-[15px] leading-[1.35] transition-transform"
                 style={{
                   transform: hot === i ? "translateX(3px)" : "none",
                   color:
-                    hot === i ? "var(--color-ink)" : "var(--color-ink-soft)",
+                    hot === i ? "var(--color-paper)" : "var(--color-taupe)",
                   boxShadow:
                     hot === i
-                      ? "inset 0 0 0 1px rgba(158,59,46,.45)"
-                      : "inset 0 0 0 1px rgba(28,25,23,.14)",
+                      ? "inset 0 0 0 1px rgba(246,241,232,.55)"
+                      : "inset 0 0 0 1px rgba(246,241,232,.22)",
                 }}
               >
                 {prompt}
@@ -188,12 +196,12 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
             onBlur={() => setFocused(false)}
             placeholder={copy.placeholder}
             aria-label={copy.placeholder}
-            className="text-ink placeholder:text-taupe-text w-full bg-transparent py-1 text-[15px] leading-[1.4] outline-none"
+            className="text-paper placeholder:text-taupe w-full bg-transparent py-1 text-[15px] leading-[1.4] outline-none"
           />
           <span
             className="leading-none transition-colors"
             style={{
-              color: focused ? "var(--color-seal)" : "var(--color-taupe)",
+              color: focused ? "var(--color-paper)" : "var(--color-taupe)",
             }}
           >
             <BrushRule weight="medium" />
@@ -203,7 +211,7 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
           type="submit"
           aria-label={copy.send}
           disabled={!ready}
-          className="mb-1.5 flex-none"
+          className="focus-visible:outline-paper mb-1.5 flex-none rounded-[6px]"
         >
           <SendMark active={ready} />
         </button>

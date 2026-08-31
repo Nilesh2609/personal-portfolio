@@ -2,11 +2,13 @@ export function Seal({
   size = 11,
   rotate = -7,
   label,
+  color = "var(--color-seal)",
   className,
 }: {
   size?: number;
   rotate?: number;
   label?: string;
+  color?: string;
   className?: string;
 }) {
   return (
@@ -23,7 +25,7 @@ export function Seal({
       }}
     >
       <g filter="url(#frayFine)">
-        <rect x="4" y="4" width="36" height="36" rx="3" fill="var(--color-seal)" />
+        <rect x="4" y="4" width="36" height="36" rx="3" fill={color} />
       </g>
       {label && (
         <text
@@ -31,7 +33,10 @@ export function Seal({
           y="28"
           textAnchor="middle"
           fill="var(--color-paper)"
-          style={{ fontFamily: "var(--font-newsreader), Georgia, serif", fontSize: 17 }}
+          style={{
+            fontFamily: "var(--font-newsreader), Georgia, serif",
+            fontSize: 17,
+          }}
         >
           {label}
         </text>

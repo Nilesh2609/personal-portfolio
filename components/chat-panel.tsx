@@ -176,12 +176,12 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
                 style={{
                   transform: hot === i ? "translateX(3px)" : "none",
                   color:
-                    hot === i ? "var(--color-paper)" : "var(--color-taupe)",
+                    hot === i ? "var(--color-paper)" : "var(--color-slot)",
                 }}
               >
                 <TornEdge
                   stroke="var(--color-paper)"
-                  strokeOpacity={hot === i ? 0.55 : 0.22}
+                  strokeOpacity={hot === i ? 0.75 : 0.42}
                   filter="sheetEdgeSmall"
                 />
                 <span className="relative">{prompt}</span>

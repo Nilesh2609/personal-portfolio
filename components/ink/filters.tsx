@@ -87,6 +87,44 @@ export function InkFilters() {
             yChannelSelector="G"
           />
         </filter>
+        <filter id="sheetEdge" x="-6%" y="-6%" width="112%" height="112%">
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency="0.013"
+            numOctaves="4"
+            seed="23"
+            result="se"
+          />
+          <feDisplacementMap
+            in="SourceGraphic"
+            in2="se"
+            scale="11"
+            xChannelSelector="R"
+            yChannelSelector="G"
+          />
+        </filter>
+        <filter
+          id="sheetEdgeSmall"
+          x="-10%"
+          y="-14%"
+          width="120%"
+          height="128%"
+        >
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency="0.055"
+            numOctaves="3"
+            seed="37"
+            result="ses"
+          />
+          <feDisplacementMap
+            in="SourceGraphic"
+            in2="ses"
+            scale="3.2"
+            xChannelSelector="R"
+            yChannelSelector="G"
+          />
+        </filter>
         <filter id="brktRough" x="-60%" y="-40%" width="220%" height="180%">
           <feTurbulence
             type="fractalNoise"
@@ -205,7 +243,13 @@ export function InkFilters() {
             }}
           />
         </clipPath>
-        <filter id="brktRoughSmall" x="-40%" y="-40%" width="180%" height="180%">
+        <filter
+          id="brktRoughSmall"
+          x="-40%"
+          y="-40%"
+          width="180%"
+          height="180%"
+        >
           <feTurbulence
             type="fractalNoise"
             baseFrequency="0.08 0.7"

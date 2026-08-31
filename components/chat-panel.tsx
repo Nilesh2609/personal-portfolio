@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { Seal } from "@/components/ink/seal";
+import { TornEdge } from "@/components/ink/torn-edge";
 import { CHAT_REPLY_MS } from "@/lib/constants";
 
 type Message = { role: "bot" | "you"; text: string };
@@ -40,7 +41,7 @@ function SendMark({ active }: { active: boolean }) {
           y="2"
           width="40"
           height="40"
-          rx="4"
+          rx="2"
           fill={active ? "var(--color-terracotta)" : "var(--color-taupe)"}
         />
       </g>
@@ -83,11 +84,12 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
   }
 
   return (
-    <div className="bg-ink flex h-[460px] w-full flex-col rounded-[14px] md:h-[560px] shadow-[inset_0_0_0_1px_rgba(246,241,232,.14)]">
+    <div className="relative flex h-[460px] w-full flex-col md:h-[560px]">
+      <TornEdge fill="var(--color-ink)" />
       <div
         ref={logRef}
         aria-live="polite"
-        className="flex min-h-0 flex-1 flex-col overflow-y-auto px-5 pt-6 pb-2 md:px-8 md:pt-8"
+        className="relative flex min-h-0 flex-1 flex-col overflow-y-auto px-6 pt-7 pb-2 md:px-9 md:pt-9"
       >
         <div className="mt-auto flex flex-col gap-5">
           {messages.map((message, i) => {
@@ -110,16 +112,21 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
                   )}
                   {mine ? copy.you : copy.bot}
                 </span>
-                <p
-                  className={cn(
-                    "m-0 text-[15px] leading-[1.6] text-pretty",
-                    mine
-                      ? "bg-paper text-ink rounded-[10px] px-4 py-2.5"
-                      : "text-paper",
-                  )}
-                >
-                  {message.text}
-                </p>
+                {mine ? (
+                  <span className="relative block px-4 py-2.5">
+                    <TornEdge
+                      fill="var(--color-paper)"
+                      filter="sheetEdgeSmall"
+                    />
+                    <span className="text-ink relative block text-[15px] leading-[1.6] text-pretty">
+                      {message.text}
+                    </span>
+                  </span>
+                ) : (
+                  <p className="text-paper m-0 text-[15px] leading-[1.6] text-pretty">
+                    {message.text}
+                  </p>
+                )}
               </div>
             );
           })}
@@ -151,7 +158,7 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
       </div>
 
       {!started && (
-        <div className="flex flex-col gap-2.5 px-5 pt-3 md:px-8">
+        <div className="relative flex flex-col gap-2.5 px-6 pt-3 md:px-9">
           <span className="text-taupe font-mono text-[10px] tracking-[.14em] uppercase">
             {copy.promptsLabel}
           </span>
@@ -163,18 +170,19 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
                 onClick={() => ask(prompt)}
                 onMouseEnter={() => setHot(i)}
                 onMouseLeave={() => setHot((v) => (v === i ? -1 : v))}
-                className="focus-visible:outline-paper rounded-[10px] px-3.5 py-2 text-left text-[15px] leading-[1.35] transition-transform"
+                className="focus-visible:outline-paper relative px-4 py-2 text-left text-[15px] leading-[1.35] transition-transform"
                 style={{
                   transform: hot === i ? "translateX(3px)" : "none",
                   color:
                     hot === i ? "var(--color-paper)" : "var(--color-taupe)",
-                  boxShadow:
-                    hot === i
-                      ? "inset 0 0 0 1px rgba(246,241,232,.55)"
-                      : "inset 0 0 0 1px rgba(246,241,232,.22)",
                 }}
               >
-                {prompt}
+                <TornEdge
+                  stroke="var(--color-paper)"
+                  strokeOpacity={hot === i ? 0.55 : 0.22}
+                  filter="sheetEdgeSmall"
+                />
+                <span className="relative">{prompt}</span>
               </button>
             ))}
           </div>
@@ -186,7 +194,7 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
           e.preventDefault();
           ask(draft);
         }}
-        className="flex items-end gap-3 px-5 pt-4 pb-5 md:px-8 md:pb-6"
+        className="relative flex items-end gap-3 px-6 pt-4 pb-6 md:px-9 md:pb-7"
       >
         <div className="flex flex-1 flex-col gap-1.5">
           <input

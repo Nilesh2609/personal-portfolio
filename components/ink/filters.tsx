@@ -87,40 +87,70 @@ export function InkFilters() {
             yChannelSelector="G"
           />
         </filter>
-        <filter id="sheetEdge" x="-6%" y="-6%" width="112%" height="112%">
+        <filter id="sheetEdge" x="-8%" y="-8%" width="116%" height="116%">
           <feTurbulence
             type="fractalNoise"
-            baseFrequency="0.013"
-            numOctaves="4"
+            baseFrequency="0.015"
+            numOctaves="3"
             seed="23"
-            result="se"
+            result="seWave"
           />
           <feDisplacementMap
             in="SourceGraphic"
-            in2="se"
-            scale="11"
+            in2="seWave"
+            scale="8"
+            xChannelSelector="R"
+            yChannelSelector="G"
+            result="seTorn"
+          />
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency="0.11"
+            numOctaves="4"
+            seed="9"
+            result="seGrain"
+          />
+          <feDisplacementMap
+            in="seTorn"
+            in2="seGrain"
+            scale="4.5"
             xChannelSelector="R"
             yChannelSelector="G"
           />
         </filter>
         <filter
           id="sheetEdgeSmall"
-          x="-10%"
-          y="-14%"
-          width="120%"
-          height="128%"
+          x="-12%"
+          y="-18%"
+          width="124%"
+          height="136%"
         >
           <feTurbulence
             type="fractalNoise"
-            baseFrequency="0.055"
+            baseFrequency="0.06"
             numOctaves="3"
             seed="37"
-            result="ses"
+            result="sesWave"
           />
           <feDisplacementMap
             in="SourceGraphic"
-            in2="ses"
-            scale="3.2"
+            in2="sesWave"
+            scale="2.6"
+            xChannelSelector="R"
+            yChannelSelector="G"
+            result="sesTorn"
+          />
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency="0.24"
+            numOctaves="4"
+            seed="15"
+            result="sesGrain"
+          />
+          <feDisplacementMap
+            in="sesTorn"
+            in2="sesGrain"
+            scale="2.2"
             xChannelSelector="R"
             yChannelSelector="G"
           />

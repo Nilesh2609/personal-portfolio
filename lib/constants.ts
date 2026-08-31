@@ -19,6 +19,7 @@ export const CLOCKS = [
   { label: "Berlin", timeZone: "Europe/Berlin" },
   { label: "Mumbai", timeZone: "Asia/Kolkata" },
   { label: "New York", timeZone: "America/New_York" },
+  { label: "Houston", timeZone: "America/Chicago" },
 ] as const;
 
 export const SPLASH_SEEN_KEY = "splash_seen";

@@ -85,7 +85,7 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
 
   return (
     <div className="relative flex h-[460px] w-full flex-col md:h-[560px]">
-      <TornEdge fill="var(--color-ink)" />
+      <TornEdge fill="var(--color-ink)" brush tip />
       <div
         ref={logRef}
         aria-live="polite"
@@ -117,6 +117,8 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
                     <TornEdge
                       fill="var(--color-paper)"
                       filter="sheetEdgeSmall"
+                      brush
+                      brushWidth={2.4}
                     />
                     <span className="text-ink relative block text-[15px] leading-[1.6] text-pretty">
                       {message.text}

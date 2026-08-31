@@ -135,7 +135,7 @@ export const dictionary: Dictionary = {
       "Was hast du bei Nexsales bewirkt?",
     ],
     you: "Du",
-    bot: "Bot",
+    bot: "Nilesh",
     placeholder: "Frag mich alles",
     send: "Senden",
     thinking: "Denkt nach",

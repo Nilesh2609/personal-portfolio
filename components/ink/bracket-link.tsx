@@ -51,6 +51,7 @@ function Arm({
 
 export function BracketLink({
   href,
+  onClick,
   label,
   labelMark,
   markScale = 1,
@@ -60,7 +61,8 @@ export function BracketLink({
   shift = 5,
   gap = "gap-2",
 }: {
-  href: string;
+  href?: string;
+  onClick?: () => void;
   label: string;
   labelMark?: BrushText;
   markScale?: number;
@@ -71,19 +73,25 @@ export function BracketLink({
   gap?: string;
 }) {
   const [hot, setHot] = useState(false);
-  return (
-    <Link
-      href={href}
-      onMouseEnter={() => setHot(true)}
-      onMouseLeave={() => setHot(false)}
-      onFocus={() => setHot(true)}
-      onBlur={() => setHot(false)}
-      className={cn(
-        "text-seal inline-flex items-center py-1 whitespace-nowrap",
-        gap,
-      )}
-    >
-      <Arm hot={hot} flip={false} width={armWidth} height={armHeight} shift={shift} />
+  const shared = {
+    onMouseEnter: () => setHot(true),
+    onMouseLeave: () => setHot(false),
+    onFocus: () => setHot(true),
+    onBlur: () => setHot(false),
+    className: cn(
+      "text-seal inline-flex items-center py-1 whitespace-nowrap",
+      gap,
+    ),
+  };
+  const inner = (
+    <>
+      <Arm
+        hot={hot}
+        flip={false}
+        width={armWidth}
+        height={armHeight}
+        shift={shift}
+      />
       {labelMark ? (
         <BrushHeading
           text={label}
@@ -100,7 +108,22 @@ export function BracketLink({
       ) : (
         <span className={labelClassName}>{label}</span>
       )}
-      <Arm hot={hot} flip={true} width={armWidth} height={armHeight} shift={shift} />
+      <Arm
+        hot={hot}
+        flip={true}
+        width={armWidth}
+        height={armHeight}
+        shift={shift}
+      />
+    </>
+  );
+  return href ? (
+    <Link href={href} {...shared}>
+      {inner}
     </Link>
+  ) : (
+    <button type="button" onClick={onClick} {...shared}>
+      {inner}
+    </button>
   );
 }

@@ -1,47 +1,33 @@
 import { BrushRule } from "@/components/ink/brush-rule";
 import { BracketLink } from "@/components/ink/bracket-link";
 import { LocalClock } from "@/components/local-clock";
-import { SOCIAL_LINKS, CLOCKS } from "@/lib/constants";
+import { CopyLink } from "@/components/copy-link";
+import { SOCIAL_LINKS, CLOCKS, EXPLORE_PATHS } from "@/lib/constants";
 import { localePath } from "@/lib/i18n";
 import { getDictionary, getLocale } from "@/app/[lang]/dictionaries";
 
 export async function Footer() {
   const [dict, locale] = await Promise.all([getDictionary(), getLocale()]);
-  const columns = [
+  const pages = dict.nav.items.map((label, i) => ({
+    label,
+    mark: dict.footer.pages[i],
+    href: localePath(locale, EXPLORE_PATHS[i]),
+  }));
+  const elsewhere = [
     {
-      head: dict.footer.work,
-      links: [
-        {
-          label: dict.contact.resume,
-          mark: dict.contactMarks.resume,
-          href: SOCIAL_LINKS.resume,
-        },
-        {
-          label: dict.footer.caseStudies,
-          mark: dict.footer.caseStudiesMark,
-          href: localePath(locale, "/#work"),
-        },
-        {
-          label: dict.nav.items[3],
-          mark: dict.footer.playgroundMark,
-          href: localePath(locale, "/playground"),
-        },
-      ],
+      label: dict.contact.email,
+      mark: dict.contactMarks.email,
+      href: `mailto:${SOCIAL_LINKS.email}`,
     },
     {
-      head: dict.footer.elsewhere,
-      links: [
-        {
-          label: dict.contact.email,
-          mark: dict.contactMarks.email,
-          href: `mailto:${SOCIAL_LINKS.email}`,
-        },
-        {
-          label: dict.contact.linkedin,
-          mark: dict.contactMarks.linkedin,
-          href: SOCIAL_LINKS.linkedin,
-        },
-      ],
+      label: dict.contact.linkedin,
+      mark: dict.contactMarks.linkedin,
+      href: SOCIAL_LINKS.linkedin,
+    },
+    {
+      label: dict.contact.resume,
+      mark: dict.contactMarks.resume,
+      href: SOCIAL_LINKS.resume,
     },
   ];
 
@@ -83,27 +69,48 @@ export async function Footer() {
             </svg>
           </h2>
           <div className="flex w-full flex-col gap-8 sm:w-auto sm:flex-row sm:flex-wrap sm:gap-14">
-            {columns.map((col) => (
-              <div
-                key={col.head}
-                className="flex flex-col gap-3 sm:min-w-[118px]"
-              >
-                <span className="text-ink font-mono text-[10px] tracking-[.16em] uppercase">
-                  {col.head}
-                </span>
-                {col.links.map((link) => (
-                  <span key={link.label} className="self-start">
+            <div className="flex flex-col gap-3">
+              <span className="text-ink font-mono text-[10px] tracking-[.16em] uppercase">
+                {dict.nav.explore.text}
+              </span>
+              <div className="grid gap-3 sm:grid-flow-col sm:grid-rows-3 sm:gap-x-12">
+                {pages.map((page) => (
+                  <span key={page.label} className="self-start">
                     <BracketLink
-                      href={link.href}
-                      label={link.label}
-                      labelMark={link.mark}
+                      href={page.href}
+                      label={page.label}
+                      labelMark={page.mark}
                       markScale={0.9}
                       shift={4}
                     />
                   </span>
                 ))}
               </div>
-            ))}
+            </div>
+            <div className="flex flex-col gap-3 sm:min-w-[118px]">
+              <span className="text-ink font-mono text-[10px] tracking-[.16em] uppercase">
+                {dict.footer.elsewhere}
+              </span>
+              {elsewhere.map((link) => (
+                <span key={link.label} className="self-start">
+                  <BracketLink
+                    href={link.href}
+                    label={link.label}
+                    labelMark={link.mark}
+                    markScale={0.9}
+                    shift={4}
+                  />
+                </span>
+              ))}
+              <span className="self-start">
+                <CopyLink
+                  label={dict.footer.copyLink}
+                  mark={dict.footer.copyLinkMark}
+                  doneLabel={dict.footer.copied}
+                  doneMark={dict.footer.copiedMark}
+                />
+              </span>
+            </div>
             <div className="flex flex-col gap-3 sm:min-w-[118px]">
               <span className="text-ink font-mono text-[10px] tracking-[.16em] uppercase">
                 {dict.footer.time}
@@ -119,6 +126,7 @@ export async function Footer() {
             </div>
           </div>
         </div>
+
         <div className="text-ink -mb-[36px] leading-none sm:-mb-[52px]">
           <BrushRule weight="heavy" />
         </div>

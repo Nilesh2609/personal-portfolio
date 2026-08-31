@@ -48,18 +48,22 @@ export const dictionary = {
   footer: {
     quote: ["Driven by passion for", "designing a better future"],
     quoteViewBox: 672,
-    work: "Work",
-    caseStudies: "Case studies",
-    caseStudiesMark: {
-      text: "Case studies",
-      width: 105,
-      viewBoxWidth: 151,
+    pages: [
+      { text: "My work", width: 73, viewBoxWidth: 105 },
+      { text: "About me", width: 80, viewBoxWidth: 115 },
+      { text: "Experiments", width: 108, viewBoxWidth: 155 },
+      { text: "Playground", width: 90, viewBoxWidth: 129 },
+      { text: "Journal", width: 63, viewBoxWidth: 91 },
+      { text: "Chat with bot", width: 122, viewBoxWidth: 175 },
+    ] as BrushText[],
+    copyLink: "Copy link",
+    copyLinkMark: {
+      text: "Copy link",
+      width: 77,
+      viewBoxWidth: 110,
     } as BrushText,
-    playgroundMark: {
-      text: "Playground",
-      width: 90,
-      viewBoxWidth: 129,
-    } as BrushText,
+    copied: "Copied",
+    copiedMark: { text: "Copied", width: 51, viewBoxWidth: 73 } as BrushText,
     elsewhere: "Elsewhere",
     time: "Time",
     copyright:

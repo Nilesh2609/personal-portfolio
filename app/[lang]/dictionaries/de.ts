@@ -53,18 +53,22 @@ export const dictionary: Dictionary = {
   footer: {
     quote: ["Mit Leidenschaft für eine", "bessere Zukunft gestalten."],
     quoteViewBox: 724,
-    work: "Arbeit",
-    caseStudies: "Fallstudien",
-    caseStudiesMark: {
-      text: "Fallstudien",
-      width: 94,
-      viewBoxWidth: 134,
+    pages: [
+      { text: "Meine Arbeit", width: 112, viewBoxWidth: 161 },
+      { text: "Über mich", width: 89, viewBoxWidth: 128 },
+      { text: "Experimente", width: 109, viewBoxWidth: 156 },
+      { text: "Spielwiese", width: 88, viewBoxWidth: 127 },
+      { text: "Journal", width: 63, viewBoxWidth: 91 },
+      { text: "Mit Bot chatten", width: 144, viewBoxWidth: 206 },
+    ] as BrushText[],
+    copyLink: "Link kopieren",
+    copyLinkMark: {
+      text: "Link kopieren",
+      width: 117,
+      viewBoxWidth: 168,
     } as BrushText,
-    playgroundMark: {
-      text: "Spielwiese",
-      width: 88,
-      viewBoxWidth: 127,
-    } as BrushText,
+    copied: "Kopiert",
+    copiedMark: { text: "Kopiert", width: 66, viewBoxWidth: 95 } as BrushText,
     elsewhere: "Anderswo",
     time: "Zeit",
     copyright:

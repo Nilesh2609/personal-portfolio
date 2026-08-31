@@ -120,7 +120,7 @@ export async function Footer() {
                   key={clock.timeZone}
                   label={clock.label}
                   timeZone={clock.timeZone}
-                  className="text-taupe-text self-start py-0.5 font-mono text-[12.5px] tracking-[.1em]"
+                  className="text-seal font-brush self-start py-0.5 text-[22px] leading-none [filter:url(#brktRoughSmall)]"
                 />
               ))}
             </div>

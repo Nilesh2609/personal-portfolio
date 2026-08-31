@@ -126,8 +126,6 @@ export const dictionary: Dictionary = {
     headlineAfter: ".",
     intro:
       "Frag mich zur Arbeit, zum Prozess oder danach, was als Nächstes kommt.",
-    greeting:
-      "Hi — ich bin Nileshs Bot. Frag zur Arbeit, zum Prozess oder danach, was als Nächstes kommt.",
     promptsLabel: "Frag zum Beispiel",
     prompts: [
       "Erzähl mir von dir",

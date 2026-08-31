@@ -120,8 +120,6 @@ export const dictionary = {
     } as BrushText,
     headlineAfter: ".",
     intro: "Ask about the work, the process, or what I'm looking for next.",
-    greeting:
-      "Hi — I'm Nilesh's bot. Ask about the work, the process, or what he's looking for next.",
     promptsLabel: "Try asking",
     prompts: [
       "Tell me about yourself",

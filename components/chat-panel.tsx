@@ -10,7 +10,6 @@ import { CHAT_REPLY_MS } from "@/lib/constants";
 type Message = { role: "bot" | "you"; text: string };
 
 export type ChatCopy = {
-  greeting: string;
   promptsLabel: string;
   prompts: string[];
   you: string;
@@ -54,16 +53,14 @@ function SendMark({ active }: { active: boolean }) {
 }
 
 export function ChatPanel({ copy }: { copy: ChatCopy }) {
-  const [messages, setMessages] = useState<Message[]>([
-    { role: "bot", text: copy.greeting },
-  ]);
+  const [messages, setMessages] = useState<Message[]>([]);
   const [draft, setDraft] = useState("");
   const [thinking, setThinking] = useState(false);
   const [focused, setFocused] = useState(false);
   const [hot, setHot] = useState(-1);
   const logRef = useRef<HTMLDivElement>(null);
 
-  const started = messages.length > 1;
+  const started = messages.length > 0;
   const ready = draft.trim().length > 0 && !thinking;
 
   useEffect(() => {

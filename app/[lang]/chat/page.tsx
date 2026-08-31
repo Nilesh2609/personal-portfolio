@@ -22,12 +22,12 @@ export default async function Chat() {
         <LanguageSwitch />
       </div>
 
-      <h1 className="font-serif m-0 max-w-[22ch] self-center text-center text-[44px] leading-[1.1] font-light tracking-[-.015em] text-pretty">
+      <h1 className="font-serif m-0 max-w-[22ch] self-center text-center text-[calc(44px*var(--hl-scale))] leading-[1.1] font-light tracking-[-.015em] text-pretty [--hl-scale:.68] md:[--hl-scale:1]">
         {c.headlineBefore}
         <span className="whitespace-nowrap">
           <BrushHeading
             text={c.headlineBrush.text}
-            width={c.headlineBrush.width}
+            width={`calc(${c.headlineBrush.width}px * var(--hl-scale, 1))`}
             viewBoxWidth={c.headlineBrush.viewBoxWidth}
             viewBoxY={12}
             viewBoxHeight={40}

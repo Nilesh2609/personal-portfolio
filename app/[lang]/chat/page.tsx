@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SiteShell } from "@/components/site-shell";
+import { ChatPanel } from "@/components/chat-panel";
 import { BrushHeading } from "@/components/ink/brush-heading";
 import { LanguageSwitch } from "@/components/language-switch";
 import { getDictionary } from "../dictionaries";
@@ -38,18 +39,7 @@ export default async function Chat() {
       </h1>
 
       <div className="mx-auto flex w-full max-w-[760px] flex-col gap-3">
-        <div
-          className="bg-slot flex aspect-4/3 flex-col items-center justify-center gap-2.5 rounded-[14px] shadow-[inset_0_0_0_1px_rgba(246,241,232,.55)]"
-          style={{
-            backgroundImage:
-              "repeating-linear-gradient(135deg, rgba(28,25,23,.055) 0 1px, transparent 1px 10px)",
-          }}
-        >
-          <span className="text-taupe-text font-mono text-[11px] tracking-[.16em] uppercase">
-            {c.interfaceLabel}
-          </span>
-          <span className="text-taupe-text text-sm">{c.placeholder}</span>
-        </div>
+        <ChatPanel copy={c} />
         <span className="text-taupe-text text-center font-mono text-[11px] tracking-[.08em]">
           {c.disclaimer}
         </span>

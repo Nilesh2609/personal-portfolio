@@ -40,7 +40,11 @@ export const dictionary: Dictionary = {
       { kind: "News", label: "Sed do eiusmod" },
     ],
     viewAll: "Alle ansehen",
-    viewAllMark: { text: "Alle ansehen", width: 106, viewBoxWidth: 152 } as BrushText,
+    viewAllMark: {
+      text: "Alle ansehen",
+      width: 106,
+      viewBoxWidth: 152,
+    } as BrushText,
     homeLabel: "Startseite",
     menu: "Menü",
     close: "Schließen",
@@ -50,8 +54,16 @@ export const dictionary: Dictionary = {
     quote: ["Mit Leidenschaft für eine", "bessere Zukunft gestalten."],
     work: "Arbeit",
     caseStudies: "Fallstudien",
-    caseStudiesMark: { text: "Fallstudien", width: 94, viewBoxWidth: 134 } as BrushText,
-    playgroundMark: { text: "Spielwiese", width: 88, viewBoxWidth: 127 } as BrushText,
+    caseStudiesMark: {
+      text: "Fallstudien",
+      width: 94,
+      viewBoxWidth: 134,
+    } as BrushText,
+    playgroundMark: {
+      text: "Spielwiese",
+      width: 88,
+      viewBoxWidth: 127,
+    } as BrushText,
     elsewhere: "Anderswo",
     time: "Zeit",
     copyright:
@@ -106,12 +118,29 @@ export const dictionary: Dictionary = {
   chat: {
     label: "Mit Bot chatten",
     headlineBefore: "Hey — ich bin Nileshs persönlicher ",
-    headlineBrush: { text: "Chatbot", width: 172, viewBoxWidth: 93 } as BrushText,
+    headlineBrush: {
+      text: "Chatbot",
+      width: 172,
+      viewBoxWidth: 93,
+    } as BrushText,
     headlineAfter: ".",
     intro:
       "Frag mich zur Arbeit, zum Prozess oder danach, was als Nächstes kommt.",
-    interfaceLabel: "Chat-Interface",
-    placeholder: "Platzhalter — separat in Claude Code gebaut",
+    greeting:
+      "Hi — ich bin Nileshs Bot. Frag zur Arbeit, zum Prozess oder danach, was als Nächstes kommt.",
+    promptsLabel: "Frag zum Beispiel",
+    prompts: [
+      "Erzähl mir von dir",
+      "Welche Tools nutzt du?",
+      "Was hast du bei Nexsales bewirkt?",
+    ],
+    you: "Du",
+    bot: "Bot",
+    placeholder: "Frag mich alles",
+    send: "Senden",
+    thinking: "Denkt nach",
+    fallback:
+      "Ich werde noch verkabelt — echte Antworten kommen bald. Bis dahin steckt das meiste in den Case Studies unter Arbeit.",
     disclaimer:
       "Antworten stammen aus meinen eigenen Notizen — er sagt es, wenn er etwas nicht weiß",
   },

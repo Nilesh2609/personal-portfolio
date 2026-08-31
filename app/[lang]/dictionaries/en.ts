@@ -49,8 +49,16 @@ export const dictionary = {
     quote: ["Driven by passion for", "designing a better future"],
     work: "Work",
     caseStudies: "Case studies",
-    caseStudiesMark: { text: "Case studies", width: 105, viewBoxWidth: 151 } as BrushText,
-    playgroundMark: { text: "Playground", width: 90, viewBoxWidth: 129 } as BrushText,
+    caseStudiesMark: {
+      text: "Case studies",
+      width: 105,
+      viewBoxWidth: 151,
+    } as BrushText,
+    playgroundMark: {
+      text: "Playground",
+      width: 90,
+      viewBoxWidth: 129,
+    } as BrushText,
     elsewhere: "Elsewhere",
     time: "Time",
     copyright:
@@ -112,8 +120,21 @@ export const dictionary = {
     } as BrushText,
     headlineAfter: ".",
     intro: "Ask about the work, the process, or what I'm looking for next.",
-    interfaceLabel: "Chat interface",
-    placeholder: "Placeholder — built separately in Claude Code",
+    greeting:
+      "Hi — I'm Nilesh's bot. Ask about the work, the process, or what he's looking for next.",
+    promptsLabel: "Try asking",
+    prompts: [
+      "Tell me about yourself",
+      "What tools do you use?",
+      "What was your impact at Nexsales?",
+    ],
+    you: "You",
+    bot: "Bot",
+    placeholder: "Ask me anything",
+    send: "Send",
+    thinking: "Thinking",
+    fallback:
+      "I'm still being wired up — real answers land here soon. Until then, the case studies under Work cover most of it.",
     disclaimer:
       "Answers come from my own notes — it will say so when it doesn't know",
   },

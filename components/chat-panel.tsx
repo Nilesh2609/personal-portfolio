@@ -83,7 +83,7 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
   }
 
   return (
-    <div className="bg-paper-deep flex h-[460px] w-full flex-col rounded-[14px] md:h-[560px] shadow-[inset_0_0_0_1px_rgba(28,25,23,.09)]">
+    <div className="bg-slot flex h-[460px] w-full flex-col rounded-[14px] md:h-[560px] shadow-[inset_0_0_0_1px_rgba(28,25,23,.16)]">
       <div
         ref={logRef}
         aria-live="polite"
@@ -107,8 +107,8 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
                 className={cn(
                   "m-0 text-[15px] leading-[1.6] text-pretty",
                   mine
-                    ? "bg-slot text-ink rounded-[10px] px-4 py-2.5"
-                    : "text-ink-soft",
+                    ? "bg-paper text-ink rounded-[10px] px-4 py-2.5 shadow-[inset_0_0_0_1px_rgba(28,25,23,.08)]"
+                    : "text-ink",
                 )}
               >
                 {message.text}
@@ -163,7 +163,7 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
                   boxShadow:
                     hot === i
                       ? "inset 0 0 0 1px rgba(158,59,46,.45)"
-                      : "inset 0 0 0 1px rgba(28,25,23,.1)",
+                      : "inset 0 0 0 1px rgba(28,25,23,.14)",
                 }}
               >
                 {prompt}

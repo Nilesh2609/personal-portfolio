@@ -47,6 +47,7 @@ export const dictionary = {
 
   footer: {
     quote: ["Driven by passion for", "designing a better future"],
+    quoteViewBox: 672,
     work: "Work",
     caseStudies: "Case studies",
     caseStudiesMark: {

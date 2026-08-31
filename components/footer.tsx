@@ -32,7 +32,7 @@ export async function Footer() {
           <h2 className="m-0 w-full max-w-[560px] flex-1 basis-[380px] leading-none">
             <span className="sr-only">{dict.footer.quote.join(" ")}</span>
             <svg
-              viewBox="0 0 800 196"
+              viewBox={`0 18 ${dict.footer.quoteViewBox} 184`}
               aria-hidden="true"
               style={{ display: "block", width: "100%", height: "auto", overflow: "visible" }}
             >

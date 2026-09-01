@@ -32,7 +32,7 @@ export function BrushHeading({
           y={baseline}
           textAnchor={centered ? "middle" : undefined}
           filter="url(#brktRoughText)"
-          fill="var(--color-seal)"
+          fill="var(--ink-mark, var(--color-seal))"
           style={{ fontFamily: "var(--font-brush), cursive", fontSize }}
         >
           {text}

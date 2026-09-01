@@ -42,7 +42,7 @@ function Arm({
     >
       <path
         filter={hot ? "url(#ibEdgeWorn)" : "url(#ibEdge)"}
-        fill="var(--color-seal)"
+        fill="var(--ink-mark, var(--color-seal))"
         d={ARM}
       />
     </svg>
@@ -79,7 +79,7 @@ export function BracketLink({
     onFocus: () => setHot(true),
     onBlur: () => setHot(false),
     className: cn(
-      "text-seal inline-flex items-center py-1 whitespace-nowrap",
+      "inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap",
       gap,
     ),
   };

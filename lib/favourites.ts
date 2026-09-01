@@ -21,7 +21,7 @@ export const favourites: Record<Locale, Favourite[][]> = {
     ],
     [
       { title: "Monil Gosar", caption: "My best friend" },
-      { title: "Rick Rubin", caption: "Music producer" },
+      { title: "Rick Rubin", caption: "Creative thinker" },
       { title: "Cristiano Ronaldo", caption: "Footballer" },
       { title: "Sir Alex Ferguson", caption: "Football manager" },
     ],
@@ -53,7 +53,7 @@ export const favourites: Record<Locale, Favourite[][]> = {
     ],
     [
       { title: "Monil Gosar", caption: "Mein bester Freund" },
-      { title: "Rick Rubin", caption: "Musikproduzent" },
+      { title: "Rick Rubin", caption: "Kreativer Denker" },
       { title: "Cristiano Ronaldo", caption: "Fußballer" },
       { title: "Sir Alex Ferguson", caption: "Fußballtrainer" },
     ],

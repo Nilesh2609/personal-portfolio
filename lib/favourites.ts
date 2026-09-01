@@ -8,10 +8,13 @@ export interface Favourite {
 export const favourites: Record<Locale, Favourite[][]> = {
   en: [
     [
-      { title: "The Design of Everyday Things", caption: "Lorem ipsum dolor sit amet" },
-      { title: "Kinfolk, issue 42", caption: "Consectetur adipiscing elit" },
-      { title: "Thinking in Systems", caption: "Sed do eiusmod tempor" },
-      { title: "The Shape of Design", caption: "Incididunt ut labore" },
+      { title: "The Alchemist", caption: "Paulo Coelho" },
+      { title: "The Immortals of Meluha", caption: "Amish Tripathi" },
+      { title: "The Design of Everyday Things", caption: "Don Norman" },
+      {
+        title: "100 Things Every Designer Needs to Know About People",
+        caption: "Susan Weinschenk",
+      },
     ],
     [
       { title: "Perfect Days", caption: "Ut enim ad minim veniam" },
@@ -40,10 +43,13 @@ export const favourites: Record<Locale, Favourite[][]> = {
   ],
   de: [
     [
-      { title: "The Design of Everyday Things", caption: "Lorem ipsum dolor sit amet" },
-      { title: "Kinfolk, Ausgabe 42", caption: "Consectetur adipiscing elit" },
-      { title: "Thinking in Systems", caption: "Sed do eiusmod tempor" },
-      { title: "The Shape of Design", caption: "Incididunt ut labore" },
+      { title: "Der Alchimist", caption: "Paulo Coelho" },
+      { title: "The Immortals of Meluha", caption: "Amish Tripathi" },
+      { title: "The Design of Everyday Things", caption: "Don Norman" },
+      {
+        title: "100 Things Every Designer Needs to Know About People",
+        caption: "Susan Weinschenk",
+      },
     ],
     [
       { title: "Perfect Days", caption: "Ut enim ad minim veniam" },

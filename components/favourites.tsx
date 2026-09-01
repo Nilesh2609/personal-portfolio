@@ -98,7 +98,7 @@ export function Favourites({
               <span className="text-ink text-[15px] font-semibold tracking-[.01em]">
                 {fav.title}
               </span>
-              <span className="text-taupe-text text-[13px] leading-[1.55] text-pretty">
+              <span className="text-seal font-brush text-[20px] leading-[1.2] text-pretty [filter:url(#brktRoughSmall)]">
                 {fav.caption}
               </span>
             </div>

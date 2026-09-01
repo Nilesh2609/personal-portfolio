@@ -32,10 +32,10 @@ export const favourites: Record<Locale, Favourite[][]> = {
       { title: "Linear", caption: "Deserunt mollit anim" },
     ],
     [
-      { title: "Kyoto, in the rain", caption: "Est laborum et dolorum" },
-      { title: "Tempelhofer Feld", caption: "Fuga et harum quidem" },
-      { title: "Bandra, evening", caption: "Rerum facilis est" },
-      { title: "Any long train", caption: "Expedita distinctio nam" },
+      { title: "Mumbai", caption: "India" },
+      { title: "Hamburg", caption: "Germany" },
+      { title: "Munich", caption: "Germany" },
+      { title: "Heisdorf", caption: "Luxembourg" },
     ],
   ],
   de: [
@@ -64,10 +64,10 @@ export const favourites: Record<Locale, Favourite[][]> = {
       { title: "Linear", caption: "Deserunt mollit anim" },
     ],
     [
-      { title: "Kyoto, im Regen", caption: "Est laborum et dolorum" },
-      { title: "Tempelhofer Feld", caption: "Fuga et harum quidem" },
-      { title: "Bandra, abends", caption: "Rerum facilis est" },
-      { title: "Irgendein langer Zug", caption: "Expedita distinctio nam" },
+      { title: "Mumbai", caption: "Indien" },
+      { title: "Hamburg", caption: "Deutschland" },
+      { title: "München", caption: "Deutschland" },
+      { title: "Heisdorf", caption: "Luxemburg" },
     ],
   ],
 };

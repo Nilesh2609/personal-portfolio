@@ -20,10 +20,10 @@ export const favourites: Record<Locale, Favourite[][]> = {
       { title: "Rear Window", caption: "Aliquip ex ea commodo" },
     ],
     [
-      { title: "Dieter Rams", caption: "Duis aute irure dolor" },
-      { title: "Hideaki Anno", caption: "In reprehenderit voluptate" },
-      { title: "Jony Chen", caption: "Velit esse cillum dolore" },
-      { title: "Sumi-e masters", caption: "Eu fugiat nulla pariatur" },
+      { title: "Monil Gosar", caption: "My best friend" },
+      { title: "Rick Rubin", caption: "Music producer" },
+      { title: "Cristiano Ronaldo", caption: "Footballer" },
+      { title: "Sir Alex Ferguson", caption: "Football manager" },
     ],
     [
       { title: "Teenage Engineering OP-1", caption: "Excepteur sint occaecat" },
@@ -52,10 +52,10 @@ export const favourites: Record<Locale, Favourite[][]> = {
       { title: "Das Fenster zum Hof", caption: "Aliquip ex ea commodo" },
     ],
     [
-      { title: "Dieter Rams", caption: "Duis aute irure dolor" },
-      { title: "Hideaki Anno", caption: "In reprehenderit voluptate" },
-      { title: "Jony Chen", caption: "Velit esse cillum dolore" },
-      { title: "Sumi-e-Meister", caption: "Eu fugiat nulla pariatur" },
+      { title: "Monil Gosar", caption: "Mein bester Freund" },
+      { title: "Rick Rubin", caption: "Musikproduzent" },
+      { title: "Cristiano Ronaldo", caption: "Fußballer" },
+      { title: "Sir Alex Ferguson", caption: "Fußballtrainer" },
     ],
     [
       { title: "Teenage Engineering OP-1", caption: "Excepteur sint occaecat" },

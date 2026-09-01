@@ -6,8 +6,8 @@ export const dictionary = {
   profile: {
     role: "Product designer & design engineer",
     intro:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-    previously: "Previously @Rennschuh GmbH — looking for my next job",
+      "Driven by the passion for designing a better future — I believe design creates culture, culture shapes values, and values determine our future.",
+    previously: "Previously @Hotel Rennschuh GmbH — looking for my next job",
   },
 
   contact: { email: "Email", resume: "Résumé", linkedin: "LinkedIn" },

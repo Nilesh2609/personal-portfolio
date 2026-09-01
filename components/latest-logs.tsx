@@ -4,6 +4,7 @@ import { useState } from "react";
 import { BrushHeading } from "@/components/ink/brush-heading";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import { BracketLink } from "@/components/ink/bracket-link";
+import { Seal } from "@/components/ink/seal";
 import type { BrushText } from "@/lib/i18n";
 
 export function LatestLogs({
@@ -41,16 +42,17 @@ export function LatestLogs({
               onMouseLeave={() => setHot((v) => (v === i ? -1 : v))}
               className="flex items-center gap-3 px-1.5 py-2.5"
             >
-              <span
-                aria-hidden="true"
-                className="size-[5px] flex-none rounded-full transition-colors"
-                style={{
-                  background: fresh
+              <Seal
+                size={8}
+                rotate={-7}
+                color={
+                  fresh
                     ? "var(--color-seal)"
                     : active
                       ? "var(--color-ink)"
-                      : "var(--color-taupe-text)",
-                }}
+                      : "var(--color-taupe-text)"
+                }
+                className="[&_rect]:transition-colors"
               />
               <span
                 className="flex flex-1 items-baseline gap-2 transition-transform"

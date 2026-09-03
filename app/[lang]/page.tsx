@@ -27,11 +27,12 @@ export default async function Home() {
           id="work"
           className="grid scroll-mt-24 grid-cols-1 gap-x-10 gap-y-16 md:scroll-mt-8 md:grid-cols-2"
         >
-          {caseStudies[locale].map((caseStudy) => (
+          {caseStudies[locale].map((caseStudy, i) => (
             <CaseCard
               key={caseStudy.slug}
               caseStudy={caseStudy}
               imageLabel={dict.home.caseImage}
+              index={i}
             />
           ))}
         </div>

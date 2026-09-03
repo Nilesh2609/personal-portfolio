@@ -2,14 +2,17 @@
 
 import { useState } from "react";
 import { BrushUnderline } from "@/components/ink/brush-underline";
+import { CARD_TILTS, PAPER_SHADOW } from "@/lib/constants";
 import type { Experiment } from "@/lib/experiments";
 
 export function ExperimentCard({
   experiment,
   imageLabel,
+  index,
 }: {
   experiment: Experiment;
   imageLabel: string;
+  index: number;
 }) {
   const [hot, setHot] = useState(false);
 
@@ -20,16 +23,24 @@ export function ExperimentCard({
       className="flex flex-col gap-4"
     >
       <div
-        className="flex aspect-4/3 items-center justify-center transition-colors"
+        className="bg-paper p-2.5 pb-8"
         style={{
-          backgroundColor: hot ? "var(--color-slot)" : "var(--color-plate)",
-          backgroundImage:
-            "repeating-linear-gradient(135deg, rgba(28,25,23,.06) 0 1px, transparent 1px 9px)",
+          filter: `url(#tornPlate) ${PAPER_SHADOW}`,
+          rotate: `${CARD_TILTS[index % CARD_TILTS.length]}deg`,
         }}
       >
-        <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
-          {imageLabel}
-        </span>
+        <div
+          className="flex aspect-4/3 items-center justify-center transition-colors"
+          style={{
+            backgroundColor: hot ? "var(--color-slot)" : "var(--color-plate)",
+            backgroundImage:
+              "repeating-linear-gradient(135deg, rgba(28,25,23,.06) 0 1px, transparent 1px 9px)",
+          }}
+        >
+          <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
+            {imageLabel}
+          </span>
+        </div>
       </div>
       <div className="flex flex-col gap-2">
         <span className="text-ink relative inline-block self-start pb-1.5 text-base font-semibold tracking-[.01em]">

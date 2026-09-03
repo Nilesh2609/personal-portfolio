@@ -5,14 +5,17 @@ import Link from "next/link";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import { Seal } from "@/components/ink/seal";
 import { SealStamp } from "@/components/ink/seal-stamp";
+import { CARD_TILTS, PAPER_SHADOW } from "@/lib/constants";
 import type { CaseStudy } from "@/lib/case-studies";
 
 export function CaseCard({
   caseStudy,
   imageLabel,
+  index,
 }: {
   caseStudy: CaseStudy;
   imageLabel: string;
+  index: number;
 }) {
   const [hot, setHot] = useState(false);
 
@@ -23,7 +26,11 @@ export function CaseCard({
       onMouseLeave={() => setHot(false)}
       onFocus={() => setHot(true)}
       onBlur={() => setHot(false)}
-      className="bg-paper-deep flex flex-col"
+      className="bg-paper flex flex-col"
+      style={{
+        filter: `url(#tornPlate) ${PAPER_SHADOW}`,
+        rotate: `${CARD_TILTS[index % CARD_TILTS.length]}deg`,
+      }}
     >
       <div
         className="bg-slot relative flex aspect-3/2 items-center justify-center"

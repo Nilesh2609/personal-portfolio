@@ -26,11 +26,12 @@ export default async function Experiments() {
       </div>
 
       <div className="grid gap-x-[34px] gap-y-11 [grid-template-columns:repeat(auto-fit,minmax(268px,1fr))]">
-        {experiments[locale].map((experiment) => (
+        {experiments[locale].map((experiment, i) => (
           <ExperimentCard
             key={experiment.title}
             experiment={experiment}
             imageLabel={dict.experiments.imageLabel}
+            index={i}
           />
         ))}
       </div>

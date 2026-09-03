@@ -2,14 +2,11 @@
 
 import { Fragment, useState } from "react";
 import Image from "next/image";
-import { PAPER_SHADOW } from "@/lib/constants";
+import { CARD_TILTS, PAPER_SHADOW } from "@/lib/constants";
 import { BrushHeading } from "@/components/ink/brush-heading";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import type { Favourite } from "@/lib/favourites";
 import type { BrushText } from "@/lib/i18n";
-
-/** Five values so the pattern never lines up with the four-column grid. */
-const CARD_TILTS = [-1.3, 0.9, -0.5, 1.2, -0.9];
 
 export function Favourites({
   heading,

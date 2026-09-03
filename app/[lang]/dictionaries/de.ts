@@ -35,9 +35,9 @@ export const dictionary: Dictionary = {
       viewBoxWidth: 232,
     } as BrushText,
     logs: [
-      { kind: "Event", label: "Lorem ipsum dolor" },
-      { kind: "Text", label: "Consectetur adipiscing elit" },
-      { kind: "News", label: "Sed do eiusmod" },
+      { kind: "Event", label: "M.Sc. UX Management & Design an der PFH Göttingen abgeschlossen" },
+      { kind: "Text", label: "Masterarbeit zu DSGVO-Konformität in Tracking-Tools" },
+      { kind: "News", label: "Offen für Rollen im Produktdesign in Deutschland und Europa" },
     ],
     viewAll: "Alle ansehen",
     viewAllMark: {
@@ -79,10 +79,10 @@ export const dictionary: Dictionary = {
 
   about: {
     hello: { text: "Hallo", width: 66, viewBoxWidth: 107 } as BrushText,
-    headline: "Lorem ipsum dolor sit.",
-    lead: "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    headline: "Drei Jahre Produkte gestaltet — und inzwischen auch gebaut.",
+    lead: "Ich habe nutzerzentrierte Produkte in Hotellerie, B2B-SaaS und E-Commerce gebaut — 0→1-Plattformen, Designsysteme und die unscheinbaren internen Werkzeuge, in denen Menschen den ganzen Tag arbeiten.",
     close:
-      "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+      "Wohnhaft in Göttingen, mit gültiger deutscher Arbeitserlaubnis und einem M.Sc. in UX Management & Design der PFH. Offen für Rollen in Produkt, UX und Design Engineering in Deutschland und Europa — ein Umzug ist jederzeit möglich.",
     portraitLabel: "Porträt · 5:4",
     portraitCaption: {
       text: "Studio, später Nachmittag — durch echte Fotos ersetzen",

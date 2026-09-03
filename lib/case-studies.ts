@@ -14,137 +14,140 @@ export interface CaseStudy {
 }
 
 export const caseStudySlugs = [
-  "hotel-rennshuh",
-  "nexsales-pipeline",
-  "nexsales-reporting",
-  "ai-vibe-coded-project",
+  "hotel-rennschuh",
+  "leadflo",
+  "tam-calculator",
+  "nileshai",
 ] as const;
 
 export const caseStudies: Record<Locale, CaseStudy[]> = {
   en: [
     {
-      slug: "hotel-rennshuh",
-      meta: "Internship",
-      title: "Hotel Rennshuh",
-      oneLiner: "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed.",
-      tags: ["0→1", "Booking flow", "Shipped"],
+      slug: "hotel-rennschuh",
+      meta: "Working student",
+      title: "Hotel Rennschuh",
+      oneLiner:
+        "A dated hotel site rebuilt around how guests actually decide to book direct.",
+      tags: ["0→1", "Booking flow", "Handed off"],
       viewed: true,
       problem:
-        "[PLACEHOLDER] The booking flow was designed for conversion metrics, while the people living in it every day were front-desk staff handling exceptions.",
+        "The hotel's website looked visually outdated and was failing to turn visitors into direct bookings. The path to booking didn't match how guests actually make the decision.",
       approach:
-        "[PLACEHOLDER] Shadowed front-desk shifts, mapped the real sequence of interruptions, and rebuilt the flow around recovery rather than the happy path.",
+        "Competitive research, market research and gap analysis to find where the experience broke down, then a read of the booking data behind it. That became a new navigation model and an end-to-end redesign of the booking journey, checked with hotel staff so it stayed operationally realistic.",
       outcome:
-        "[PLACEHOLDER] Shipped to the property and used daily, with fewer abandoned bookings handed to staff to finish manually.",
-      metric: "placeholder metric",
+        "NPS consistently above 50, handed off to developers. The work extended into my master's thesis on GDPR compliance and tracking tools.",
+      metric: "NPS consistently above 50",
     },
     {
-      slug: "nexsales-pipeline",
+      slug: "leadflo",
       meta: "Product",
-      title: "Nexsales, case one",
-      oneLiner: "Sed do eiusmod tempor incididunt ut labore et dolore magna.",
-      tags: ["Pipeline tooling", "Design system", "Shipped"],
+      title: "LeadFlo",
+      oneLiner:
+        "Five disconnected sales tools folded into a single workspace.",
+      tags: ["Sales workflow", "Design system", "Shipped"],
       viewed: false,
       problem:
-        "[PLACEHOLDER] Sales teams spent their entire day inside a single dense table that had grown one column at a time.",
+        "BDRs juggled five disconnected tools — Goldmine, RightLeads, execution and reporting — to launch a single campaign. That meant duplicate records, inconsistent metrics and constant context-switching, with analysts a bottleneck for every report request.",
       approach:
-        "[PLACEHOLDER] Rebuilt the table as a system — density modes, consistent row actions, and a component set the team could extend without me.",
+        "1:1s with each module owner to map the full workflow, then shadowing BDRs and analysts in live sessions to find the real friction. Unified the five tools on one shared object model, and made reporting template-first with “explain this” nudges so teams stopped queuing behind an analyst.",
       outcome:
-        "[PLACEHOLDER] Adopted across the product, with the design system absorbing later features instead of forking.",
-      metric: "placeholder metric",
+        "35% faster end-to-end campaign setup and 30% fewer analyst-dependent report requests, on a 100+ component design system that later features shipped on top of.",
+      metric: "35% faster campaign setup",
     },
     {
-      slug: "nexsales-reporting",
+      slug: "tam-calculator",
       meta: "Product",
-      title: "Nexsales, case two",
-      oneLiner: "Ut enim ad minim veniam, quis nostrud exercitation ullamco.",
-      tags: ["Reporting", "Research", "In progress"],
+      title: "TAM Calculator",
+      oneLiner: "Market sizing moved out of spreadsheets nobody trusted.",
+      tags: ["Market sizing", "Research", "Shipped"],
       viewed: false,
       problem:
-        "[PLACEHOLDER] Reporting showed everything it could measure, which meant nobody could tell what mattered.",
+        "PMs, RevOps and Finance sized TAM/SAM/SOM in complex Excel files. The numbers were slow to produce, easy to break, and hard to defend in a stakeholder review.",
       approach:
-        "[PLACEHOLDER] Interviewed the people who actually acted on the reports and cut the surface down to the decisions they were making.",
+        "Stakeholder interviews to find where trust actually broke down, then designed TAM, SAM and Customer Fit as one connected system rather than three separate tools. Inputs and formulas stay visible on purpose, and MS Clarity watched real behaviour after launch.",
       outcome:
-        "[PLACEHOLDER] In progress — first cut in testing with a pilot group.",
-      metric: "placeholder metric",
+        "Business leaders said the numbers were much easier to trust and developers called the handoff straightforward. Free and paid read as one upgrade path instead of two disconnected products.",
+      metric: "Board-ready scenarios, no spreadsheet",
     },
     {
-      slug: "ai-vibe-coded-project",
+      slug: "nileshai",
       meta: "Side project",
-      title: "AI vibe coded project",
-      oneLiner: "Duis aute irure dolor in reprehenderit in voluptate velit.",
-      tags: ["0→1", "Prototype", "2 weekends"],
+      title: "nileshai",
+      oneLiner: "A portfolio you can talk to, built as a terminal.",
+      tags: ["0→1", "AI", "Live"],
       viewed: false,
       problem:
-        "[PLACEHOLDER] I wanted to find out how far design intent survives when the build happens at prompt speed.",
+        "Portfolio sites are passive. I wanted recruiters, collaborators and curious strangers to interrogate the work in conversation instead of scrolling past it.",
       approach:
-        "[PLACEHOLDER] Designed and built in the same loop, treating each prompt as a spec and each render as a critique.",
+        "Designed and built an AI terminal interface, with the aesthetic borrowed from Alien Isolation. It answers from a knowledge base of markdown files covering skills, experience, projects and personality, and operator modes tune the answer to whoever is asking.",
       outcome:
-        "[PLACEHOLDER] A working app in two weekends, and a much clearer sense of where AI tooling helps and where it flattens the work.",
-      metric: "placeholder metric",
+        "Live at nileshai.vercel.app with an exportable chat log. The same markdown knowledge base now feeds the chatbot on this site.",
+      metric: "Live",
     },
   ],
   de: [
     {
-      slug: "hotel-rennshuh",
-      meta: "Praktikum",
-      title: "Hotel Rennshuh",
+      slug: "hotel-rennschuh",
+      meta: "Werkstudent",
+      title: "Hotel Rennschuh",
       oneLiner:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed.",
-      tags: ["0→1", "Buchungsstrecke", "Veröffentlicht"],
+        "Eine veraltete Hotelseite, neu gebaut entlang der tatsächlichen Entscheidung zur Direktbuchung.",
+      tags: ["0→1", "Buchungsstrecke", "Übergeben"],
       viewed: true,
       problem:
-        "[PLATZHALTER] Die Buchungsstrecke war auf Conversion-Kennzahlen ausgelegt, während die Menschen, die täglich damit arbeiteten, Ausnahmen an der Rezeption abfingen.",
+        "Die Website des Hotels wirkte veraltet und verwandelte Besucher kaum in Direktbuchungen. Der Weg zur Buchung passte nicht dazu, wie Gäste tatsächlich entscheiden.",
       approach:
-        "[PLATZHALTER] Schichten an der Rezeption begleitet, die tatsächliche Abfolge der Unterbrechungen kartiert und den Ablauf um die Fehlerfälle herum neu gebaut.",
+        "Wettbewerbs- und Marktrecherche sowie eine Gap-Analyse, um zu finden, wo die Erfahrung bricht, dazu eine Auswertung der Buchungsdaten. Daraus entstand ein neues Navigationsmodell und eine durchgängig neu gestaltete Buchungsstrecke — abgestimmt mit dem Hotelteam, damit sie im Alltag tragfähig bleibt.",
       outcome:
-        "[PLATZHALTER] Im Hotel ausgerollt und täglich im Einsatz, mit weniger abgebrochenen Buchungen, die das Team manuell nacharbeiten musste.",
-      metric: "Platzhalter-Kennzahl",
+        "NPS dauerhaft über 50, Übergabe an die Entwicklung abgeschlossen. Die Arbeit mündete in meine Masterarbeit zu DSGVO-Konformität und Tracking-Tools.",
+      metric: "NPS dauerhaft über 50",
     },
     {
-      slug: "nexsales-pipeline",
+      slug: "leadflo",
       meta: "Produkt",
-      title: "Nexsales, Fall eins",
-      oneLiner: "Sed do eiusmod tempor incididunt ut labore et dolore magna.",
-      tags: ["Pipeline-Tools", "Designsystem", "Veröffentlicht"],
-      viewed: false,
-      problem:
-        "[PLATZHALTER] Vertriebsteams verbrachten den ganzen Tag in einer einzigen dichten Tabelle, die Spalte für Spalte gewachsen war.",
-      approach:
-        "[PLATZHALTER] Die Tabelle als System neu gebaut — Dichte-Modi, einheitliche Zeilenaktionen und ein Komponentenset, das das Team ohne mich erweitern kann.",
-      outcome:
-        "[PLATZHALTER] Im ganzen Produkt übernommen; das Designsystem trägt spätere Features mit, statt zu zerfasern.",
-      metric: "Platzhalter-Kennzahl",
-    },
-    {
-      slug: "nexsales-reporting",
-      meta: "Produkt",
-      title: "Nexsales, Fall zwei",
-      oneLiner: "Ut enim ad minim veniam, quis nostrud exercitation ullamco.",
-      tags: ["Reporting", "Nutzerforschung", "In Arbeit"],
-      viewed: false,
-      problem:
-        "[PLATZHALTER] Das Reporting zeigte alles, was messbar war — und damit konnte niemand mehr erkennen, worauf es ankam.",
-      approach:
-        "[PLATZHALTER] Mit den Menschen gesprochen, die tatsächlich auf Basis der Berichte handeln, und die Oberfläche auf ihre Entscheidungen zusammengestrichen.",
-      outcome:
-        "[PLATZHALTER] In Arbeit — die erste Fassung wird gerade mit einer Pilotgruppe getestet.",
-      metric: "Platzhalter-Kennzahl",
-    },
-    {
-      slug: "ai-vibe-coded-project",
-      meta: "Nebenprojekt",
-      title: "KI-Projekt, vibe-coded",
+      title: "LeadFlo",
       oneLiner:
-        "Duis aute irure dolor in reprehenderit in voluptate velit.",
-      tags: ["0→1", "Prototyp", "2 Wochenenden"],
+        "Fünf getrennte Vertriebstools in einem Arbeitsbereich zusammengeführt.",
+      tags: ["Vertriebsprozess", "Designsystem", "Veröffentlicht"],
       viewed: false,
       problem:
-        "[PLATZHALTER] Ich wollte herausfinden, wie viel gestalterische Absicht überlebt, wenn im Prompt-Tempo gebaut wird.",
+        "BDRs jonglierten fünf getrennte Tools — Goldmine, RightLeads, Ausführung und Reporting —, um eine einzige Kampagne zu starten. Die Folge: doppelte Datensätze, uneinheitliche Kennzahlen und ständiger Kontextwechsel, während Analysten bei jeder Berichtsanfrage zum Engpass wurden.",
       approach:
-        "[PLATZHALTER] Gestaltet und gebaut in derselben Schleife — jeder Prompt eine Spezifikation, jedes Rendering eine Kritik.",
+        "Einzelgespräche mit allen Modulverantwortlichen, um den gesamten Ablauf zu kartieren, danach BDRs und Analysten in laufenden Sitzungen begleitet. Die fünf Tools auf einem gemeinsamen Objektmodell vereint und das Reporting auf Vorlagen umgestellt, mit Hinweisen, die Kennzahlen selbst erklären.",
       outcome:
-        "[PLATZHALTER] Eine funktionierende App in zwei Wochenenden und ein deutlich klareres Gefühl dafür, wo KI-Werkzeuge helfen und wo sie die Arbeit einebnen.",
-      metric: "Platzhalter-Kennzahl",
+        "35 % schnellere Kampagnenerstellung und 30 % weniger analystenabhängige Berichtsanfragen — auf einem Designsystem mit über 100 Komponenten, auf dem spätere Features aufsetzen.",
+      metric: "35 % schnellere Kampagnenerstellung",
+    },
+    {
+      slug: "tam-calculator",
+      meta: "Produkt",
+      title: "TAM Calculator",
+      oneLiner:
+        "Marktdimensionierung raus aus Tabellen, denen niemand traute.",
+      tags: ["Marktdimensionierung", "Nutzerforschung", "Veröffentlicht"],
+      viewed: false,
+      problem:
+        "PMs, RevOps und Finance berechneten TAM/SAM/SOM in komplexen Excel-Dateien. Die Zahlen entstanden langsam, brachen leicht und ließen sich im Stakeholder-Review kaum begründen.",
+      approach:
+        "Stakeholder-Interviews, um zu finden, wo das Vertrauen tatsächlich bricht. TAM, SAM und Customer Fit als ein zusammenhängendes System gestaltet statt als drei getrennte Werkzeuge. Eingaben und Formeln bleiben bewusst sichtbar, und MS Clarity beobachtete das reale Verhalten nach dem Launch.",
+      outcome:
+        "Führungskräfte nannten die Zahlen deutlich vertrauenswürdiger, die Entwicklung die Übergabe unkompliziert. Kostenlose und bezahlte Stufe lesen sich als ein Upgrade-Pfad statt als zwei getrennte Produkte.",
+      metric: "Board-taugliche Szenarien, ohne Tabelle",
+    },
+    {
+      slug: "nileshai",
+      meta: "Nebenprojekt",
+      title: "nileshai",
+      oneLiner: "Ein Portfolio zum Sprechen, gebaut als Terminal.",
+      tags: ["0→1", "KI", "Live"],
+      viewed: false,
+      problem:
+        "Portfolioseiten sind passiv. Ich wollte, dass Recruiter, Mitstreiter und neugierige Fremde die Arbeit im Gespräch befragen, statt daran vorbeizuscrollen.",
+      approach:
+        "Ein KI-Terminal gestaltet und gebaut, ästhetisch bei Alien Isolation geborgt. Es antwortet aus einer Wissensbasis aus Markdown-Dateien zu Skills, Erfahrung, Projekten und Persönlichkeit, und Operator-Modi richten die Antwort auf die fragende Person aus.",
+      outcome:
+        "Live unter nileshai.vercel.app, mit exportierbarem Chatverlauf. Dieselbe Markdown-Wissensbasis speist jetzt den Chatbot dieser Seite.",
+      metric: "Live",
     },
   ],
 };

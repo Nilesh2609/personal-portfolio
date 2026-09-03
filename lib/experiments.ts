@@ -9,9 +9,9 @@ export interface Experiment {
 export const experiments: Record<Locale, Experiment[]> = {
   en: [
     {
-      title: "Lorem ipsum 01",
+      title: "Partypop",
       caption:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed.",
+        "A party planner for parents juggling guest lists, themes, vendors and timelines.",
       tags: ["Claude Code", "Live"],
     },
     {
@@ -23,9 +23,9 @@ export const experiments: Record<Locale, Experiment[]> = {
   ],
   de: [
     {
-      title: "Lorem ipsum 01",
+      title: "Partypop",
       caption:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed.",
+        "Ein Party-Planer für Eltern, die Gästelisten, Themen, Dienstleister und Zeitpläne jonglieren.",
       tags: ["Claude Code", "Live"],
     },
     {

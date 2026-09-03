@@ -25,7 +25,7 @@ export default async function Experiments() {
         </p>
       </div>
 
-      <div className="grid gap-x-[34px] gap-y-11 [grid-template-columns:repeat(auto-fit,minmax(268px,1fr))]">
+      <div className="grid grid-cols-1 gap-x-10 gap-y-16 md:grid-cols-2">
         {experiments[locale].map((experiment, i) => (
           <ExperimentCard
             key={experiment.title}

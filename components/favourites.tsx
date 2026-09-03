@@ -1,6 +1,7 @@
 "use client";
 
 import { Fragment, useState } from "react";
+import Image from "next/image";
 import { BrushHeading } from "@/components/ink/brush-heading";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import type { Favourite } from "@/lib/favourites";
@@ -82,17 +83,28 @@ export function Favourites({
             className="flex flex-col gap-3.5"
           >
             <div
-              className="flex aspect-square items-center justify-center transition-colors"
+              className="relative flex aspect-square items-center justify-center overflow-hidden transition-colors"
               style={{
                 backgroundColor:
                   plate === i ? "var(--color-slot)" : "var(--color-plate)",
-                backgroundImage:
-                  "repeating-linear-gradient(135deg, rgba(28,25,23,.06) 0 1px, transparent 1px 9px)",
+                backgroundImage: fav.image
+                  ? undefined
+                  : "repeating-linear-gradient(135deg, rgba(28,25,23,.06) 0 1px, transparent 1px 9px)",
               }}
             >
-              <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
-                {imageLabel}
-              </span>
+              {fav.image ? (
+                <Image
+                  src={fav.image}
+                  alt={fav.title}
+                  fill
+                  sizes="(max-width: 768px) 50vw, 25vw"
+                  className="object-cover"
+                />
+              ) : (
+                <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
+                  {imageLabel}
+                </span>
+              )}
             </div>
             <div className="flex flex-col gap-[5px]">
               <span className="text-ink text-[15px] font-semibold tracking-[.01em]">

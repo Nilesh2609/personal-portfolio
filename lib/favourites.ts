@@ -3,6 +3,7 @@ import type { Locale } from "@/lib/i18n";
 export interface Favourite {
   title: string;
   caption: string;
+  image?: string;
 }
 
 export const favourites: Record<Locale, Favourite[][]> = {
@@ -23,7 +24,11 @@ export const favourites: Record<Locale, Favourite[][]> = {
       { title: "Rear Window", caption: "Aliquip ex ea commodo" },
     ],
     [
-      { title: "Monil Gosar", caption: "My best friend" },
+      {
+        title: "Monil Gosar",
+        caption: "My best friend",
+        image: "/monil-gosar.jpg",
+      },
       { title: "Rick Rubin", caption: "Creative thinker" },
       { title: "Cristiano Ronaldo", caption: "Footballer" },
       { title: "Sir Alex Ferguson", caption: "Football manager" },
@@ -58,7 +63,11 @@ export const favourites: Record<Locale, Favourite[][]> = {
       { title: "Das Fenster zum Hof", caption: "Aliquip ex ea commodo" },
     ],
     [
-      { title: "Monil Gosar", caption: "Mein bester Freund" },
+      {
+        title: "Monil Gosar",
+        caption: "Mein bester Freund",
+        image: "/monil-gosar.jpg",
+      },
       { title: "Rick Rubin", caption: "Kreativer Denker" },
       { title: "Cristiano Ronaldo", caption: "Fußballer" },
       { title: "Sir Alex Ferguson", caption: "Fußballtrainer" },

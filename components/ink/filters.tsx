@@ -87,6 +87,24 @@ export function InkFilters() {
             yChannelSelector="G"
           />
         </filter>
+        <filter id="tornPlate" x="-8%" y="-8%" width="116%" height="116%">
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency="0.015"
+            numOctaves="3"
+            seed="23"
+            result="tpWave"
+          />
+          <feDisplacementMap
+            in="SourceAlpha"
+            in2="tpWave"
+            scale="9"
+            xChannelSelector="R"
+            yChannelSelector="G"
+            result="tpEdge"
+          />
+          <feComposite in="SourceGraphic" in2="tpEdge" operator="in" />
+        </filter>
         <filter id="sheetEdge" x="-8%" y="-8%" width="116%" height="116%">
           <feTurbulence
             type="fractalNoise"

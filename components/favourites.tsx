@@ -85,6 +85,7 @@ export function Favourites({
             <div
               className="relative flex aspect-square items-center justify-center overflow-hidden transition-colors"
               style={{
+                filter: "url(#tornPlate)",
                 backgroundColor:
                   plate === i ? "var(--color-slot)" : "var(--color-plate)",
                 backgroundImage: fav.image

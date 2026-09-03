@@ -145,6 +145,8 @@ export const dictionary: Dictionary = {
     thinking: "Denkt nach",
     fallback:
       "Beim Zugriff auf meine Notizen ist etwas schiefgelaufen. Versuch es gleich noch einmal — oder schreib mir, dann antworte ich selbst.",
+    exportChat: "Chat exportieren",
+    exportHeading: "Chat mit Nilesh Suvarna",
     disclaimer:
       "Antworten stammen aus meinen eigenen Notizen — er sagt es, wenn er etwas nicht weiß",
   },

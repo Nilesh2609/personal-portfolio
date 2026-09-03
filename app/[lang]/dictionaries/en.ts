@@ -139,6 +139,8 @@ export const dictionary = {
     thinking: "Thinking",
     fallback:
       "Something went wrong reaching my notes. Try again in a moment — or email me and I'll answer myself.",
+    exportChat: "Export chat",
+    exportHeading: "Chat with Nilesh Suvarna",
     disclaimer:
       "Answers come from my own notes — it will say so when it doesn't know",
   },

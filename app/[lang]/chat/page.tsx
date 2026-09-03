@@ -45,9 +45,6 @@ export default async function Chat() {
 
       <div className="mx-auto flex w-full max-w-[760px] flex-col gap-3">
         <ChatPanel copy={c} locale={locale} />
-        <span className="text-taupe-text text-center font-mono text-[11px] tracking-[.08em]">
-          {c.disclaimer}
-        </span>
       </div>
     </SiteShell>
   );

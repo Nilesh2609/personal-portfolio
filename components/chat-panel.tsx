@@ -18,6 +18,9 @@ export type ChatCopy = {
   send: string;
   thinking: string;
   fallback: string;
+  disclaimer: string;
+  exportChat: string;
+  exportHeading: string;
 };
 
 function SendMark({ active }: { active: boolean }) {
@@ -106,149 +109,185 @@ export function ChatPanel({
     }
   }
 
+  function download() {
+    const stamp = new Date().toISOString().slice(0, 10);
+    const body = messages
+      .map(
+        (message) =>
+          `${message.role === "you" ? copy.you : copy.bot}\n${message.text}`,
+      )
+      .join("\n\n");
+    const file = `${copy.exportHeading} — ${stamp}\n\n${body}\n`;
+    const url = URL.createObjectURL(
+      new Blob([file], { type: "text/plain;charset=utf-8" }),
+    );
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `nilesh-chat-${stamp}.txt`;
+    link.click();
+    URL.revokeObjectURL(url);
+  }
+
   return (
-    <div className="relative flex h-[460px] w-full flex-col md:h-[560px]">
-      <TornEdge fill="var(--color-ink)" brush tip />
-      <div
-        ref={logRef}
-        aria-live="polite"
-        className="relative flex min-h-0 flex-1 flex-col overflow-y-auto px-6 pt-7 pb-2 md:px-9 md:pt-9"
-      >
-        <div className="mt-auto flex flex-col gap-5">
-          {messages.map((message, i) => {
-            const mine = message.role === "you";
-            return (
-              <div
-                key={i}
-                className={cn(
-                  "flex max-w-[86%] flex-col gap-1.5",
-                  mine && "items-end self-end",
-                )}
-              >
-                <span className="text-taupe flex items-center gap-1.5 font-mono text-[10px] tracking-[.14em] uppercase">
-                  {!mine && (
-                    <Seal
-                      size={9}
-                      rotate={-7}
-                      color="var(--color-terracotta)"
-                    />
+    <>
+      <div className="relative flex h-[460px] w-full flex-col md:h-[560px]">
+        <TornEdge fill="var(--color-ink)" brush tip />
+        <div
+          ref={logRef}
+          aria-live="polite"
+          className="relative flex min-h-0 flex-1 flex-col overflow-y-auto px-6 pt-7 pb-2 md:px-9 md:pt-9"
+        >
+          <div className="mt-auto flex flex-col gap-5">
+            {messages.map((message, i) => {
+              const mine = message.role === "you";
+              return (
+                <div
+                  key={i}
+                  className={cn(
+                    "flex max-w-[86%] flex-col gap-1.5",
+                    mine && "items-end self-end",
                   )}
-                  {mine ? copy.you : copy.bot}
-                </span>
-                {mine ? (
-                  <span className="relative block px-4 py-2.5">
-                    <TornEdge
-                      fill="var(--color-paper)"
-                      filter="sheetEdgeSmall"
-                      brush
-                      brushWidth={2.4}
-                    />
-                    <span className="text-ink relative block text-[15px] leading-[1.6] text-pretty">
-                      {message.text}
-                    </span>
+                >
+                  <span className="text-taupe flex items-center gap-1.5 font-mono text-[10px] tracking-[.14em] uppercase">
+                    {!mine && (
+                      <Seal
+                        size={9}
+                        rotate={-7}
+                        color="var(--color-terracotta)"
+                      />
+                    )}
+                    {mine ? copy.you : copy.bot}
                   </span>
-                ) : (
-                  <p className="text-paper m-0 text-[15px] leading-[1.6] text-pretty">
-                    {message.text}
-                  </p>
-                )}
+                  {mine ? (
+                    <span className="relative block px-4 py-2.5">
+                      <TornEdge
+                        fill="var(--color-paper)"
+                        filter="sheetEdgeSmall"
+                        brush
+                        brushWidth={2.4}
+                      />
+                      <span className="text-ink relative block text-[15px] leading-[1.6] text-pretty">
+                        {message.text}
+                      </span>
+                    </span>
+                  ) : (
+                    <p className="text-paper m-0 text-[15px] leading-[1.6] text-pretty">
+                      {message.text}
+                    </p>
+                  )}
+                </div>
+              );
+            })}
+
+            {thinking && (
+              <div className="flex flex-col gap-1.5">
+                <span className="text-taupe flex items-center gap-1.5 font-mono text-[10px] tracking-[.14em] uppercase">
+                  <Seal size={9} rotate={-7} color="var(--color-terracotta)" />
+                  {copy.bot}
+                </span>
+                <span
+                  role="status"
+                  aria-label={copy.thinking}
+                  className="flex items-center gap-1.5 py-1.5"
+                >
+                  {[0, 1, 2].map((i) => (
+                    <span
+                      key={i}
+                      className="bg-taupe size-[5px] rounded-full"
+                      style={{
+                        animation: `chat-dot 1.1s ease-in-out ${i * 0.16}s infinite`,
+                      }}
+                    />
+                  ))}
+                </span>
               </div>
-            );
-          })}
-
-          {thinking && (
-            <div className="flex flex-col gap-1.5">
-              <span className="text-taupe flex items-center gap-1.5 font-mono text-[10px] tracking-[.14em] uppercase">
-                <Seal size={9} rotate={-7} color="var(--color-terracotta)" />
-                {copy.bot}
-              </span>
-              <span
-                role="status"
-                aria-label={copy.thinking}
-                className="flex items-center gap-1.5 py-1.5"
-              >
-                {[0, 1, 2].map((i) => (
-                  <span
-                    key={i}
-                    className="bg-taupe size-[5px] rounded-full"
-                    style={{
-                      animation: `chat-dot 1.1s ease-in-out ${i * 0.16}s infinite`,
-                    }}
-                  />
-                ))}
-              </span>
-            </div>
-          )}
-        </div>
-      </div>
-
-      {!started && (
-        <div className="relative flex flex-col gap-2.5 px-6 pt-3 md:px-9">
-          <span className="text-taupe font-mono text-[10px] tracking-[.14em] uppercase">
-            {copy.promptsLabel}
-          </span>
-          <div className="flex flex-col items-start gap-2">
-            {copy.prompts.map((prompt, i) => (
-              <button
-                key={prompt}
-                type="button"
-                onClick={() => void ask(prompt)}
-                onMouseEnter={() => setHot(i)}
-                onMouseLeave={() => setHot((v) => (v === i ? -1 : v))}
-                className="focus-visible:outline-paper relative px-4 py-2 text-left text-[15px] leading-[1.35] transition-transform"
-                style={{
-                  transform: hot === i ? "translateX(3px)" : "none",
-                  color:
-                    hot === i ? "var(--color-paper)" : "var(--color-slot)",
-                }}
-              >
-                <TornEdge
-                  stroke="var(--color-paper)"
-                  strokeOpacity={hot === i ? 0.75 : 0.42}
-                  filter="sheetEdgeSmall"
-                />
-                <span className="relative">{prompt}</span>
-              </button>
-            ))}
+            )}
           </div>
         </div>
-      )}
 
-      <form
-        onSubmit={(e) => {
-          e.preventDefault();
-          void ask(draft);
-        }}
-        className="relative flex items-end gap-3 px-6 pt-4 pb-6 md:px-9 md:pb-7"
-      >
-        <div className="flex flex-1 flex-col gap-1.5">
-          <input
-            value={draft}
-            onChange={(e) => setDraft(e.target.value)}
-            onFocus={() => setFocused(true)}
-            onBlur={() => setFocused(false)}
-            placeholder={copy.placeholder}
-            aria-label={copy.placeholder}
-            className="text-paper placeholder:text-taupe w-full bg-transparent py-1 text-[15px] leading-[1.4] outline-none"
-          />
-          <span
-            className="leading-none transition-colors"
-            style={{
-              color: focused ? "var(--color-paper)" : "var(--color-taupe)",
-            }}
-          >
-            <BrushRule weight="medium" />
-          </span>
-        </div>
-        <button
-          type="submit"
-          aria-label={copy.send}
-          disabled={!ready}
-          className="focus-visible:outline-paper mb-1.5 flex-none rounded-[6px]"
+        {!started && (
+          <div className="relative flex flex-col gap-2.5 px-6 pt-3 md:px-9">
+            <span className="text-taupe font-mono text-[10px] tracking-[.14em] uppercase">
+              {copy.promptsLabel}
+            </span>
+            <div className="flex flex-col items-start gap-2">
+              {copy.prompts.map((prompt, i) => (
+                <button
+                  key={prompt}
+                  type="button"
+                  onClick={() => void ask(prompt)}
+                  onMouseEnter={() => setHot(i)}
+                  onMouseLeave={() => setHot((v) => (v === i ? -1 : v))}
+                  className="focus-visible:outline-paper relative px-4 py-2 text-left text-[15px] leading-[1.35] transition-transform"
+                  style={{
+                    transform: hot === i ? "translateX(3px)" : "none",
+                    color:
+                      hot === i ? "var(--color-paper)" : "var(--color-slot)",
+                  }}
+                >
+                  <TornEdge
+                    stroke="var(--color-paper)"
+                    strokeOpacity={hot === i ? 0.75 : 0.42}
+                    filter="sheetEdgeSmall"
+                  />
+                  <span className="relative">{prompt}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            void ask(draft);
+          }}
+          className="relative flex items-end gap-3 px-6 pt-4 pb-6 md:px-9 md:pb-7"
         >
-          <SendMark active={ready} />
-        </button>
-      </form>
-    </div>
+          <div className="flex flex-1 flex-col gap-1.5">
+            <input
+              value={draft}
+              onChange={(e) => setDraft(e.target.value)}
+              onFocus={() => setFocused(true)}
+              onBlur={() => setFocused(false)}
+              placeholder={copy.placeholder}
+              aria-label={copy.placeholder}
+              className="text-paper placeholder:text-taupe w-full bg-transparent py-1 text-[15px] leading-[1.4] outline-none"
+            />
+            <span
+              className="leading-none transition-colors"
+              style={{
+                color: focused ? "var(--color-paper)" : "var(--color-taupe)",
+              }}
+            >
+              <BrushRule weight="medium" />
+            </span>
+          </div>
+          <button
+            type="submit"
+            aria-label={copy.send}
+            disabled={!ready}
+            className="focus-visible:outline-paper mb-1.5 flex-none rounded-[6px]"
+          >
+            <SendMark active={ready} />
+          </button>
+        </form>
+      </div>
+
+      <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+        <span className="text-taupe-text text-center font-mono text-[11px] tracking-[.08em]">
+          {copy.disclaimer}
+        </span>
+        {started && (
+          <button
+            type="button"
+            onClick={download}
+            className="text-terracotta-text hover:text-seal font-mono text-[11px] tracking-[.08em] underline-offset-4 transition-colors hover:underline"
+          >
+            {copy.exportChat}
+          </button>
+        )}
+      </div>
+    </>
   );
 }

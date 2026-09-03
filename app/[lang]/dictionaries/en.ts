@@ -117,7 +117,7 @@ export const dictionary = {
 
   chat: {
     label: "Chat with bot",
-    updated: "Knowledge updated · 15 May",
+    updated: "Last Knowledge updated · 15 May",
     headlineBefore: "Hey — I'm Nilesh's personal ",
     headlineBrush: {
       text: "chatbot",

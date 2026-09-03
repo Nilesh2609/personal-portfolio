@@ -1,6 +1,6 @@
 export function SealStamp({ label }: { label: string }) {
   return (
-    <span className="relative inline-block -rotate-[4deg] px-2.5 py-1 leading-none">
+    <span className="relative inline-block -rotate-[4deg] px-3.5 py-1.5 leading-none">
       <svg
         viewBox="0 0 100 40"
         preserveAspectRatio="none"

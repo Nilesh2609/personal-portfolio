@@ -6,6 +6,7 @@ export interface Favourite {
   image?: string;
   credit?: string;
   contain?: boolean;
+  mat?: string;
 }
 
 export const favourites: Record<Locale, Favourite[][]> = {
@@ -15,24 +16,28 @@ export const favourites: Record<Locale, Favourite[][]> = {
         title: "The Alchemist",
         caption: "Paulo Coelho",
         image: "/book-alchemist.jpg",
+        mat: "var(--color-olive)",
         contain: true,
       },
       {
         title: "The Immortals of Meluha",
         caption: "Amish Tripathi",
         image: "/book-meluha.jpg",
+        mat: "var(--color-terracotta)",
         contain: true,
       },
       {
         title: "The Design of Everyday Things",
         caption: "Don Norman",
         image: "/book-doet.jpg",
+        mat: "var(--color-ink)",
         contain: true,
       },
       {
         title: "100 Things Every Designer Needs to Know About People",
         caption: "Susan Weinschenk",
         image: "/book-100things.jpg",
+        mat: "var(--color-seal)",
         contain: true,
       },
     ],
@@ -41,24 +46,28 @@ export const favourites: Record<Locale, Favourite[][]> = {
         title: "Avengers: Endgame",
         caption: "Anthony & Joe Russo",
         image: "/film-endgame.jpg",
+        mat: "var(--color-taupe)",
         contain: true,
       },
       {
         title: "500 Days of Summer",
         caption: "Marc Webb",
         image: "/film-500-days.jpg",
+        mat: "var(--color-ink)",
         contain: true,
       },
       {
         title: "The Dark Knight",
         caption: "Christopher Nolan",
         image: "/film-dark-knight.jpg",
+        mat: "var(--color-terracotta)",
         contain: true,
       },
       {
         title: "Dune",
         caption: "Denis Villeneuve",
         image: "/film-dune.jpg",
+        mat: "var(--color-olive)",
         contain: true,
       },
     ],
@@ -142,24 +151,28 @@ export const favourites: Record<Locale, Favourite[][]> = {
         title: "Der Alchimist",
         caption: "Paulo Coelho",
         image: "/book-alchemist.jpg",
+        mat: "var(--color-olive)",
         contain: true,
       },
       {
         title: "The Immortals of Meluha",
         caption: "Amish Tripathi",
         image: "/book-meluha.jpg",
+        mat: "var(--color-terracotta)",
         contain: true,
       },
       {
         title: "The Design of Everyday Things",
         caption: "Don Norman",
         image: "/book-doet.jpg",
+        mat: "var(--color-ink)",
         contain: true,
       },
       {
         title: "100 Things Every Designer Needs to Know About People",
         caption: "Susan Weinschenk",
         image: "/book-100things.jpg",
+        mat: "var(--color-seal)",
         contain: true,
       },
     ],
@@ -168,24 +181,28 @@ export const favourites: Record<Locale, Favourite[][]> = {
         title: "Avengers: Endgame",
         caption: "Anthony & Joe Russo",
         image: "/film-endgame.jpg",
+        mat: "var(--color-taupe)",
         contain: true,
       },
       {
         title: "500 Days of Summer",
         caption: "Marc Webb",
         image: "/film-500-days.jpg",
+        mat: "var(--color-ink)",
         contain: true,
       },
       {
         title: "The Dark Knight",
         caption: "Christopher Nolan",
         image: "/film-dark-knight.jpg",
+        mat: "var(--color-terracotta)",
         contain: true,
       },
       {
         title: "Dune",
         caption: "Denis Villeneuve",
         image: "/film-dune.jpg",
+        mat: "var(--color-olive)",
         contain: true,
       },
     ],

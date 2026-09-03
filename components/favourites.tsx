@@ -87,7 +87,8 @@ export function Favourites({
               style={{
                 filter: "url(#tornPlate)",
                 backgroundColor:
-                  plate === i ? "var(--color-slot)" : "var(--color-plate)",
+                  fav.mat ??
+                  (plate === i ? "var(--color-slot)" : "var(--color-plate)"),
                 backgroundImage: fav.image
                   ? undefined
                   : "repeating-linear-gradient(135deg, rgba(28,25,23,.06) 0 1px, transparent 1px 9px)",

@@ -4,8 +4,8 @@ import { useEffect, useRef, useState } from "react";
 import { TornEdge } from "@/components/ink/torn-edge";
 import { PAPER_SHADOW } from "@/lib/constants";
 
-const OFFSET_X = 18;
-const OFFSET_Y = 20;
+const OFFSET_X = 26;
+const OFFSET_Y = 24;
 const STRIP_W = 220;
 const STRIP_H = 46;
 

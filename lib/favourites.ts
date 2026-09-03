@@ -10,19 +10,52 @@ export interface Favourite {
 export const favourites: Record<Locale, Favourite[][]> = {
   en: [
     [
-      { title: "The Alchemist", caption: "Paulo Coelho" },
-      { title: "The Immortals of Meluha", caption: "Amish Tripathi" },
-      { title: "The Design of Everyday Things", caption: "Don Norman" },
+      {
+        title: "The Alchemist",
+        caption: "Paulo Coelho",
+        image: "/paulo-coelho.jpg",
+        credit: "nrkbeta · CC BY-SA 2.0 · cropped",
+      },
+      {
+        title: "The Immortals of Meluha",
+        caption: "Amish Tripathi",
+        image: "/amish-tripathi.jpg",
+      },
+      {
+        title: "The Design of Everyday Things",
+        caption: "Don Norman",
+        image: "/don-norman.jpg",
+        credit: "jordanfischer · CC BY 2.0 · cropped",
+      },
       {
         title: "100 Things Every Designer Needs to Know About People",
         caption: "Susan Weinschenk",
       },
     ],
     [
-      { title: "Perfect Days", caption: "Ut enim ad minim veniam" },
-      { title: "Jiro Dreams of Sushi", caption: "Quis nostrud exercitation" },
-      { title: "Paterson", caption: "Ullamco laboris nisi" },
-      { title: "Rear Window", caption: "Aliquip ex ea commodo" },
+      {
+        title: "Perfect Days",
+        caption: "Wim Wenders",
+        image: "/wim-wenders.jpg",
+        credit: "Harald Bischoff · CC BY-SA 3.0 · cropped",
+      },
+      {
+        title: "Jiro Dreams of Sushi",
+        caption: "David Gelb",
+        image: "/jiro-ono.jpg",
+        credit: "City Foodsters · CC BY 2.0 · cropped",
+      },
+      {
+        title: "Paterson",
+        caption: "Jim Jarmusch",
+        image: "/jim-jarmusch.jpg",
+        credit: "Chrysoula Artemis · CC BY 2.0 · cropped",
+      },
+      {
+        title: "Rear Window",
+        caption: "Alfred Hitchcock",
+        image: "/alfred-hitchcock.jpg",
+      },
     ],
     [
       {
@@ -50,10 +83,10 @@ export const favourites: Record<Locale, Favourite[][]> = {
       },
     ],
     [
-      { title: "Teenage Engineering OP-1", caption: "Excepteur sint occaecat" },
-      { title: "Muji notebook", caption: "Cupidatat non proident" },
-      { title: "Kinto travel tumbler", caption: "Sunt in culpa qui officia" },
-      { title: "Linear", caption: "Deserunt mollit anim" },
+      { title: "Teenage Engineering OP-1", caption: "Portable synthesiser" },
+      { title: "Muji notebook", caption: "Everyday notebook" },
+      { title: "Kinto travel tumbler", caption: "Insulated flask" },
+      { title: "Linear", caption: "Issue tracking" },
     ],
     [
       {
@@ -85,18 +118,46 @@ export const favourites: Record<Locale, Favourite[][]> = {
   de: [
     [
       { title: "Der Alchimist", caption: "Paulo Coelho" },
-      { title: "The Immortals of Meluha", caption: "Amish Tripathi" },
-      { title: "The Design of Everyday Things", caption: "Don Norman" },
+      {
+        title: "The Immortals of Meluha",
+        caption: "Amish Tripathi",
+        image: "/amish-tripathi.jpg",
+      },
+      {
+        title: "The Design of Everyday Things",
+        caption: "Don Norman",
+        image: "/don-norman.jpg",
+        credit: "jordanfischer · CC BY 2.0 · cropped",
+      },
       {
         title: "100 Things Every Designer Needs to Know About People",
         caption: "Susan Weinschenk",
       },
     ],
     [
-      { title: "Perfect Days", caption: "Ut enim ad minim veniam" },
-      { title: "Jiro Dreams of Sushi", caption: "Quis nostrud exercitation" },
-      { title: "Paterson", caption: "Ullamco laboris nisi" },
-      { title: "Das Fenster zum Hof", caption: "Aliquip ex ea commodo" },
+      {
+        title: "Perfect Days",
+        caption: "Wim Wenders",
+        image: "/wim-wenders.jpg",
+        credit: "Harald Bischoff · CC BY-SA 3.0 · cropped",
+      },
+      {
+        title: "Jiro Dreams of Sushi",
+        caption: "David Gelb",
+        image: "/jiro-ono.jpg",
+        credit: "City Foodsters · CC BY 2.0 · cropped",
+      },
+      {
+        title: "Paterson",
+        caption: "Jim Jarmusch",
+        image: "/jim-jarmusch.jpg",
+        credit: "Chrysoula Artemis · CC BY 2.0 · cropped",
+      },
+      {
+        title: "Das Fenster zum Hof",
+        caption: "Alfred Hitchcock",
+        image: "/alfred-hitchcock.jpg",
+      },
     ],
     [
       {
@@ -124,10 +185,10 @@ export const favourites: Record<Locale, Favourite[][]> = {
       },
     ],
     [
-      { title: "Teenage Engineering OP-1", caption: "Excepteur sint occaecat" },
-      { title: "Muji-Notizbuch", caption: "Cupidatat non proident" },
-      { title: "Kinto-Thermobecher", caption: "Sunt in culpa qui officia" },
-      { title: "Linear", caption: "Deserunt mollit anim" },
+      { title: "Teenage Engineering OP-1", caption: "Portable synthesiser" },
+      { title: "Muji-Notizbuch", caption: "Notizbuch für jeden Tag" },
+      { title: "Kinto-Thermobecher", caption: "Isolierbecher" },
+      { title: "Linear", caption: "Issue tracking" },
     ],
     [
       {

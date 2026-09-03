@@ -34,4 +34,4 @@ export const COPY_FEEDBACK_MS = 1600;
 
 /** Dark at the touch line, faint beyond — paper resting on a page, not floating above it. */
 export const PAPER_SHADOW =
-  "drop-shadow(0 1px 0 rgba(28,25,23,.30)) drop-shadow(1px 2px 2px rgba(28,25,23,.16)) drop-shadow(2px 6px 9px rgba(28,25,23,.08))";
+  "drop-shadow(0 1px 1px rgba(28,25,23,.42)) drop-shadow(1px 4px 5px rgba(28,25,23,.24)) drop-shadow(3px 10px 16px rgba(28,25,23,.13))";

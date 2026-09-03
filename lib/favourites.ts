@@ -4,6 +4,7 @@ export interface Favourite {
   title: string;
   caption: string;
   image?: string;
+  credit?: string;
 }
 
 export const favourites: Record<Locale, Favourite[][]> = {
@@ -29,9 +30,24 @@ export const favourites: Record<Locale, Favourite[][]> = {
         caption: "My best friend",
         image: "/monil-gosar.jpg",
       },
-      { title: "Rick Rubin", caption: "Creative thinker" },
-      { title: "Cristiano Ronaldo", caption: "Footballer" },
-      { title: "Sir Alex Ferguson", caption: "Football manager" },
+      {
+        title: "Rick Rubin",
+        caption: "Creative thinker",
+        image: "/rick-rubin.jpg",
+        credit: "jasontheexploder · CC BY 3.0 · cropped",
+      },
+      {
+        title: "Cristiano Ronaldo",
+        caption: "Footballer",
+        image: "/cristiano-ronaldo.jpg",
+        credit: "Анна Нэсси · CC BY-SA 3.0 · cropped",
+      },
+      {
+        title: "Sir Alex Ferguson",
+        caption: "Football manager",
+        image: "/sir-alex-ferguson.jpg",
+        credit: "Austin Osuide · CC BY 2.0 · cropped",
+      },
     ],
     [
       { title: "Teenage Engineering OP-1", caption: "Excepteur sint occaecat" },
@@ -40,10 +56,30 @@ export const favourites: Record<Locale, Favourite[][]> = {
       { title: "Linear", caption: "Deserunt mollit anim" },
     ],
     [
-      { title: "Mumbai", caption: "India" },
-      { title: "Hamburg", caption: "Germany" },
-      { title: "Munich", caption: "Germany" },
-      { title: "Luxembourg City/Heisdorf", caption: "Luxembourg" },
+      {
+        title: "Mumbai",
+        caption: "India",
+        image: "/mumbai.jpg",
+        credit: "SriSriChinmaya · CC BY-SA 4.0 · cropped",
+      },
+      {
+        title: "Hamburg",
+        caption: "Germany",
+        image: "/hamburg.jpg",
+        credit: "Dietmar Rabich · CC BY-SA 4.0 · cropped",
+      },
+      {
+        title: "Munich",
+        caption: "Germany",
+        image: "/munich.jpg",
+        credit: "Diliff · CC BY-SA 3.0 · cropped",
+      },
+      {
+        title: "Luxembourg City/Heisdorf",
+        caption: "Luxembourg",
+        image: "/heisdorf.jpg",
+        credit: "Pudelek (Marcin Szala) · CC BY-SA 3.0 · cropped",
+      },
     ],
   ],
   de: [
@@ -68,9 +104,24 @@ export const favourites: Record<Locale, Favourite[][]> = {
         caption: "Mein bester Freund",
         image: "/monil-gosar.jpg",
       },
-      { title: "Rick Rubin", caption: "Kreativer Denker" },
-      { title: "Cristiano Ronaldo", caption: "Fußballer" },
-      { title: "Sir Alex Ferguson", caption: "Fußballtrainer" },
+      {
+        title: "Rick Rubin",
+        caption: "Kreativer Denker",
+        image: "/rick-rubin.jpg",
+        credit: "jasontheexploder · CC BY 3.0 · cropped",
+      },
+      {
+        title: "Cristiano Ronaldo",
+        caption: "Fußballer",
+        image: "/cristiano-ronaldo.jpg",
+        credit: "Анна Нэсси · CC BY-SA 3.0 · cropped",
+      },
+      {
+        title: "Sir Alex Ferguson",
+        caption: "Fußballtrainer",
+        image: "/sir-alex-ferguson.jpg",
+        credit: "Austin Osuide · CC BY 2.0 · cropped",
+      },
     ],
     [
       { title: "Teenage Engineering OP-1", caption: "Excepteur sint occaecat" },
@@ -79,10 +130,30 @@ export const favourites: Record<Locale, Favourite[][]> = {
       { title: "Linear", caption: "Deserunt mollit anim" },
     ],
     [
-      { title: "Mumbai", caption: "Indien" },
-      { title: "Hamburg", caption: "Deutschland" },
-      { title: "München", caption: "Deutschland" },
-      { title: "Luxemburg-Stadt/Heisdorf", caption: "Luxemburg" },
+      {
+        title: "Mumbai",
+        caption: "Indien",
+        image: "/mumbai.jpg",
+        credit: "SriSriChinmaya · CC BY-SA 4.0 · cropped",
+      },
+      {
+        title: "Hamburg",
+        caption: "Deutschland",
+        image: "/hamburg.jpg",
+        credit: "Dietmar Rabich · CC BY-SA 4.0 · cropped",
+      },
+      {
+        title: "München",
+        caption: "Deutschland",
+        image: "/munich.jpg",
+        credit: "Diliff · CC BY-SA 3.0 · cropped",
+      },
+      {
+        title: "Luxemburg-Stadt/Heisdorf",
+        caption: "Luxemburg",
+        image: "/heisdorf.jpg",
+        credit: "Pudelek (Marcin Szala) · CC BY-SA 3.0 · cropped",
+      },
     ],
   ],
 };

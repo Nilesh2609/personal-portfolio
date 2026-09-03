@@ -113,6 +113,11 @@ export function Favourites({
               <span className="text-seal font-brush text-[20px] leading-[1.2] text-pretty [filter:url(#brktRoughSmall)]">
                 {fav.caption}
               </span>
+              {fav.credit && (
+                <span className="text-taupe font-mono text-[9px] leading-[1.4] tracking-[.04em] text-pretty">
+                  {fav.credit}
+                </span>
+              )}
             </div>
           </div>
         ))}

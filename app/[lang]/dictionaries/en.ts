@@ -80,9 +80,9 @@ export const dictionary = {
       "Based in Göttingen with a valid German work permit and an M.Sc. in UX Management & Design from PFH. Open to product, UX and design-engineering roles across Germany and Europe, and happy to relocate.",
     portraitLabel: "Nilesh in the Bavarian Alps",
     portraitCaption: {
-      text: "enjoy sun in Bavaria ✦ Aug 2026",
-      width: "min(100%, 230px)",
-      viewBoxWidth: 400,
+      text: "enjoying sun in Bavaria ✦ Aug 2026",
+      width: "min(100%, 250px)",
+      viewBoxWidth: 435,
     } as BrushText,
     favourites: {
       text: "Few of my favourite",

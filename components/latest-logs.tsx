@@ -5,6 +5,7 @@ import { BrushHeading } from "@/components/ink/brush-heading";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import { BracketLink } from "@/components/ink/bracket-link";
 import { TornEdge } from "@/components/ink/torn-edge";
+import { PAPER_SHADOW } from "@/lib/constants";
 import type { BrushText } from "@/lib/i18n";
 
 export function LatestLogs({
@@ -26,6 +27,7 @@ export function LatestLogs({
     <section
       aria-label={heading.text}
       className="relative px-5 pt-5 pb-4 [--ink-mark:var(--color-terracotta)]"
+      style={{ filter: PAPER_SHADOW }}
     >
       <TornEdge fill="var(--color-ink)" brush tip />
       <div className="relative flex flex-col gap-2.5">

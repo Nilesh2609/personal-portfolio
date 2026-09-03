@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { Seal } from "@/components/ink/seal";
 import { TornEdge } from "@/components/ink/torn-edge";
+import { PAPER_SHADOW } from "@/lib/constants";
 import type { Locale } from "@/lib/i18n";
 
 type Message = { role: "bot" | "you"; text: string };
@@ -130,7 +131,10 @@ export function ChatPanel({
 
   return (
     <>
-      <div className="relative flex h-[460px] w-full flex-col md:h-[560px]">
+      <div
+        className="relative flex h-[460px] w-full flex-col md:h-[560px]"
+        style={{ filter: PAPER_SHADOW }}
+      >
         <TornEdge fill="var(--color-ink)" brush tip />
         <div
           ref={logRef}

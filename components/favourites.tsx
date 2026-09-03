@@ -2,6 +2,7 @@
 
 import { Fragment, useState } from "react";
 import Image from "next/image";
+import { PAPER_SHADOW } from "@/lib/constants";
 import { BrushHeading } from "@/components/ink/brush-heading";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import type { Favourite } from "@/lib/favourites";
@@ -85,7 +86,7 @@ export function Favourites({
             <div
               className="relative flex aspect-square items-center justify-center overflow-hidden transition-colors"
               style={{
-                filter: "url(#tornPlate)",
+                filter: `url(#tornPlate) ${PAPER_SHADOW}`,
                 backgroundColor:
                   fav.mat ??
                   (plate === i ? "var(--color-slot)" : "var(--color-plate)"),

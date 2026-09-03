@@ -60,7 +60,6 @@ export function BracketLink({
   armHeight = 28,
   shift = 5,
   gap = "gap-2",
-  hint,
 }: {
   href?: string;
   onClick?: () => void;
@@ -72,11 +71,9 @@ export function BracketLink({
   armHeight?: number;
   shift?: number;
   gap?: string;
-  hint?: string;
 }) {
   const [hot, setHot] = useState(false);
   const shared = {
-    "data-hint": hint,
     onMouseEnter: () => setHot(true),
     onMouseLeave: () => setHot(false),
     onFocus: () => setHot(true),

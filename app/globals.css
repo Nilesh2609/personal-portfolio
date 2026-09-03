@@ -181,17 +181,3 @@
     transform: translateY(-3px);
   }
 }
-
-
-/* Only once the script is live, so the native cursor survives if JS never runs. */
-:root[data-paper-cursor="on"] body,
-:root[data-paper-cursor="on"] body * {
-  cursor: none;
-}
-
-:root[data-paper-cursor] input,
-:root[data-paper-cursor] textarea,
-:root[data-paper-cursor] select,
-:root[data-paper-cursor] [contenteditable] {
-  cursor: auto;
-}

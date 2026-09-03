@@ -33,7 +33,6 @@ export default async function Home() {
               caseStudy={caseStudy}
               imageLabel={dict.home.caseImage}
               index={i}
-              hint={dict.hints.caseStudy}
             />
           ))}
         </div>

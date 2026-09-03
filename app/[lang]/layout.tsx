@@ -10,8 +10,6 @@ import { SITE_NAME } from "@/lib/constants";
 import { LOCALES } from "@/lib/i18n";
 import { InkFilters } from "@/components/ink/filters";
 import { Footer } from "@/components/footer";
-import { HoverHint } from "@/components/hover-hint";
-import { PaperCursor } from "@/components/paper-cursor";
 import { getDictionary } from "./dictionaries";
 
 const newsreader = Newsreader({
@@ -61,8 +59,6 @@ export default async function RootLayout({
         <InkFilters />
         {children}
         <Footer />
-        <HoverHint />
-        <PaperCursor />
       </body>
     </html>
   );

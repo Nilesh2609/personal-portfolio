@@ -14,16 +14,19 @@ export async function ProfilePanel() {
       label: dict.contact.email,
       mark: dict.contactMarks.email,
       href: `mailto:${SOCIAL_LINKS.email}`,
+      hint: dict.hints.email,
     },
     {
       label: dict.contact.resume,
       mark: dict.contactMarks.resume,
       href: SOCIAL_LINKS.resume,
+      hint: dict.hints.resume,
     },
     {
       label: dict.contact.linkedin,
       mark: dict.contactMarks.linkedin,
       href: SOCIAL_LINKS.linkedin,
+      hint: dict.hints.linkedin,
     },
   ];
 
@@ -58,6 +61,7 @@ export async function ProfilePanel() {
             href={link.href}
             label={link.label}
             labelMark={link.mark}
+            hint={link.hint}
           />
         ))}
       </div>

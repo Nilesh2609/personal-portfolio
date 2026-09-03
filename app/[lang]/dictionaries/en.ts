@@ -70,6 +70,13 @@ export const dictionary = {
       "© Nilesh Suvarna 2026 · all rights reserved · human generated work · created in Germany",
   },
 
+  hints: {
+    resume: "Downloads a PDF",
+    email: "Opens your mail app",
+    linkedin: "Opens LinkedIn",
+    caseStudy: "Read the case study",
+  },
+
   home: { caseImage: "case study image" },
 
   about: {

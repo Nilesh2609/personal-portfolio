@@ -75,6 +75,13 @@ export const dictionary: Dictionary = {
       "© Nilesh Suvarna 2026 · alle Rechte vorbehalten · von Hand gemacht · erstellt in Deutschland",
   },
 
+  hints: {
+    resume: "Lädt ein PDF herunter",
+    email: "Öffnet dein Mailprogramm",
+    linkedin: "Öffnet LinkedIn",
+    caseStudy: "Fallstudie lesen",
+  },
+
   home: { caseImage: "Fallstudien-Bild" },
 
   about: {

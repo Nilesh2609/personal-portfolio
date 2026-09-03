@@ -12,10 +12,12 @@ export function CaseCard({
   caseStudy,
   imageLabel,
   index,
+  hint,
 }: {
   caseStudy: CaseStudy;
   imageLabel: string;
   index: number;
+  hint: string;
 }) {
   const [hot, setHot] = useState(false);
 
@@ -26,6 +28,7 @@ export function CaseCard({
       onMouseLeave={() => setHot(false)}
       onFocus={() => setHot(true)}
       onBlur={() => setHot(false)}
+      data-hint={hint}
       className="bg-paper flex flex-col"
       style={{
         filter: `url(#tornPlate) ${PAPER_SHADOW}`,

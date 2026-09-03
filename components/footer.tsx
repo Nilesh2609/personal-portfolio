@@ -18,16 +18,19 @@ export async function Footer() {
       label: dict.contact.email,
       mark: dict.contactMarks.email,
       href: `mailto:${SOCIAL_LINKS.email}`,
+      hint: dict.hints.email,
     },
     {
       label: dict.contact.linkedin,
       mark: dict.contactMarks.linkedin,
       href: SOCIAL_LINKS.linkedin,
+      hint: dict.hints.linkedin,
     },
     {
       label: dict.contact.resume,
       mark: dict.contactMarks.resume,
       href: SOCIAL_LINKS.resume,
+      hint: dict.hints.resume,
     },
   ];
 
@@ -99,6 +102,7 @@ export async function Footer() {
                     labelMark={link.mark}
                     markScale={0.9}
                     shift={4}
+                    hint={link.hint}
                   />
                 </span>
               ))}

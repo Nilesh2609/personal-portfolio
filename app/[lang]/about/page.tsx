@@ -44,17 +44,22 @@ export default async function About() {
         <div className="grid grid-cols-1 items-center gap-11 md:grid-cols-2">
           <div className="flex flex-col gap-3">
             <div
-              className="bg-slot relative aspect-4/5 overflow-hidden"
-              style={{ filter: "url(#tornPlate)" }}
+              className="bg-paper -rotate-[1.6deg] p-2.5 pb-9 sm:p-3.5 sm:pb-12"
+              style={{
+                filter:
+                  "url(#tornPlate) drop-shadow(0 10px 14px rgba(28,25,23,.16))",
+              }}
             >
-              <Image
-                src="/portrait.jpeg"
-                alt={a.portraitLabel}
-                fill
-                sizes="(max-width: 768px) 100vw, 45vw"
-                priority
-                className="object-cover"
-              />
+              <div className="bg-slot relative aspect-4/5 overflow-hidden">
+                <Image
+                  src="/portrait.jpeg"
+                  alt={a.portraitLabel}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 45vw"
+                  priority
+                  className="object-cover"
+                />
+              </div>
             </div>
             <BrushHeading
               text={a.portraitCaption.text}

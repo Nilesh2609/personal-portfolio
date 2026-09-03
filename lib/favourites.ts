@@ -5,7 +5,7 @@ export interface Favourite {
   caption: string;
   image?: string;
   credit?: string;
-  square?: boolean;
+  contain?: boolean;
 }
 
 export const favourites: Record<Locale, Favourite[][]> = {
@@ -15,21 +15,25 @@ export const favourites: Record<Locale, Favourite[][]> = {
         title: "The Alchemist",
         caption: "Paulo Coelho",
         image: "/book-alchemist.jpg",
+        contain: true,
       },
       {
         title: "The Immortals of Meluha",
         caption: "Amish Tripathi",
         image: "/book-meluha.jpg",
+        contain: true,
       },
       {
         title: "The Design of Everyday Things",
         caption: "Don Norman",
         image: "/book-doet.jpg",
+        contain: true,
       },
       {
         title: "100 Things Every Designer Needs to Know About People",
         caption: "Susan Weinschenk",
         image: "/book-100things.jpg",
+        contain: true,
       },
     ],
     [
@@ -37,21 +41,25 @@ export const favourites: Record<Locale, Favourite[][]> = {
         title: "Avengers: Endgame",
         caption: "Anthony & Joe Russo",
         image: "/film-endgame.jpg",
+        contain: true,
       },
       {
         title: "500 Days of Summer",
         caption: "Marc Webb",
         image: "/film-500-days.jpg",
+        contain: true,
       },
       {
         title: "The Dark Knight",
         caption: "Christopher Nolan",
         image: "/film-dark-knight.jpg",
+        contain: true,
       },
       {
         title: "Dune",
         caption: "Denis Villeneuve",
         image: "/film-dune.jpg",
+        contain: true,
       },
     ],
     [
@@ -84,25 +92,21 @@ export const favourites: Record<Locale, Favourite[][]> = {
         title: "Instant Crush",
         caption: "Daft Punk",
         image: "/song-instant-crush.jpg",
-        square: true,
       },
       {
         title: "Tequila",
         caption: "Dan + Shay",
         image: "/song-tequila.jpg",
-        square: true,
       },
       {
         title: "Forever Young",
         caption: "Alphaville",
         image: "/song-forever-young.jpg",
-        square: true,
       },
       {
         title: "Ghetto",
         caption: "Akon",
         image: "/song-ghetto.jpg",
-        square: true,
       },
     ],
     [
@@ -134,21 +138,29 @@ export const favourites: Record<Locale, Favourite[][]> = {
   ],
   de: [
     [
-      { title: "Der Alchimist", caption: "Paulo Coelho" },
+      {
+        title: "Der Alchimist",
+        caption: "Paulo Coelho",
+        image: "/book-alchemist.jpg",
+        contain: true,
+      },
       {
         title: "The Immortals of Meluha",
         caption: "Amish Tripathi",
         image: "/book-meluha.jpg",
+        contain: true,
       },
       {
         title: "The Design of Everyday Things",
         caption: "Don Norman",
         image: "/book-doet.jpg",
+        contain: true,
       },
       {
         title: "100 Things Every Designer Needs to Know About People",
         caption: "Susan Weinschenk",
         image: "/book-100things.jpg",
+        contain: true,
       },
     ],
     [
@@ -156,21 +168,25 @@ export const favourites: Record<Locale, Favourite[][]> = {
         title: "Avengers: Endgame",
         caption: "Anthony & Joe Russo",
         image: "/film-endgame.jpg",
+        contain: true,
       },
       {
         title: "500 Days of Summer",
         caption: "Marc Webb",
         image: "/film-500-days.jpg",
+        contain: true,
       },
       {
         title: "The Dark Knight",
         caption: "Christopher Nolan",
         image: "/film-dark-knight.jpg",
+        contain: true,
       },
       {
         title: "Dune",
         caption: "Denis Villeneuve",
         image: "/film-dune.jpg",
+        contain: true,
       },
     ],
     [
@@ -203,25 +219,21 @@ export const favourites: Record<Locale, Favourite[][]> = {
         title: "Instant Crush",
         caption: "Daft Punk",
         image: "/song-instant-crush.jpg",
-        square: true,
       },
       {
         title: "Tequila",
         caption: "Dan + Shay",
         image: "/song-tequila.jpg",
-        square: true,
       },
       {
         title: "Forever Young",
         caption: "Alphaville",
         image: "/song-forever-young.jpg",
-        square: true,
       },
       {
         title: "Ghetto",
         caption: "Akon",
         image: "/song-ghetto.jpg",
-        square: true,
       },
     ],
     [

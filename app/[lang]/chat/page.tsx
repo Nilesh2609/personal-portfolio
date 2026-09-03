@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SiteShell } from "@/components/site-shell";
 import { ChatPanel } from "@/components/chat-panel";
 import { BrushHeading } from "@/components/ink/brush-heading";
+import { SealStamp } from "@/components/ink/seal-stamp";
 import { LanguageSwitch } from "@/components/language-switch";
 import { getDictionary, getLocale } from "../dictionaries";
 
@@ -37,6 +38,10 @@ export default async function Chat() {
           {c.headlineAfter}
         </span>
       </h1>
+
+      <span className="-mt-3 self-center">
+        <SealStamp label={c.updated} />
+      </span>
 
       <div className="mx-auto flex w-full max-w-[760px] flex-col gap-3">
         <ChatPanel copy={c} locale={locale} />

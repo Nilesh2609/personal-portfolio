@@ -34,7 +34,7 @@ export const COPY_FEEDBACK_MS = 1600;
 
 /** Dark at the touch line, faint beyond — paper resting on a page, not floating above it. */
 export const PAPER_SHADOW =
-  "drop-shadow(0 1px 1px rgba(28,25,23,.42)) drop-shadow(1px 4px 5px rgba(28,25,23,.24)) drop-shadow(3px 10px 16px rgba(28,25,23,.13))";
+  "drop-shadow(0 1px 2px rgba(28,25,23,.38)) drop-shadow(1px 3px 4px rgba(28,25,23,.18)) drop-shadow(2px 6px 8px rgba(28,25,23,.08))";
 
 /** Five values so the pattern never lines up with a two- or four-column grid. */
 export const CARD_TILTS = [-1.3, 0.9, -0.5, 1.2, -0.9];

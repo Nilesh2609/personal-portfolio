@@ -46,8 +46,12 @@ export default async function About() {
             <div
               className="bg-paper -rotate-[1.6deg] p-2.5 pb-9 sm:p-3.5 sm:pb-12"
               style={{
-                filter:
-                  "url(#tornPlate) drop-shadow(0 10px 14px rgba(28,25,23,.16))",
+                filter: [
+                  "url(#tornPlate)",
+                  "drop-shadow(0 1px 0 rgba(28,25,23,.30))",
+                  "drop-shadow(1px 2px 2px rgba(28,25,23,.16))",
+                  "drop-shadow(2px 6px 9px rgba(28,25,23,.08))",
+                ].join(" "),
               }}
             >
               <div className="bg-slot relative aspect-4/5 overflow-hidden">

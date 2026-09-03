@@ -5,7 +5,7 @@ export interface Favourite {
   caption: string;
   image?: string;
   credit?: string;
-  square?: boolean;
+  contain?: boolean;
 }
 
 export const favourites: Record<Locale, Favourite[][]> = {
@@ -84,25 +84,25 @@ export const favourites: Record<Locale, Favourite[][]> = {
         title: "Instant Crush",
         caption: "Daft Punk",
         image: "/song-instant-crush.jpg",
-        square: true,
+        contain: true,
       },
       {
         title: "Tequila",
         caption: "Dan + Shay",
         image: "/song-tequila.jpg",
-        square: true,
+        contain: true,
       },
       {
         title: "Forever Young",
         caption: "Alphaville",
         image: "/song-forever-young.jpg",
-        square: true,
+        contain: true,
       },
       {
         title: "Ghetto",
         caption: "Akon",
         image: "/song-ghetto.jpg",
-        square: true,
+        contain: true,
       },
     ],
     [
@@ -203,25 +203,25 @@ export const favourites: Record<Locale, Favourite[][]> = {
         title: "Instant Crush",
         caption: "Daft Punk",
         image: "/song-instant-crush.jpg",
-        square: true,
+        contain: true,
       },
       {
         title: "Tequila",
         caption: "Dan + Shay",
         image: "/song-tequila.jpg",
-        square: true,
+        contain: true,
       },
       {
         title: "Forever Young",
         caption: "Alphaville",
         image: "/song-forever-young.jpg",
-        square: true,
+        contain: true,
       },
       {
         title: "Ghetto",
         caption: "Akon",
         image: "/song-ghetto.jpg",
-        square: true,
+        contain: true,
       },
     ],
     [

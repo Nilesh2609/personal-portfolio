@@ -15,14 +15,13 @@ public-domain images, which require none.
 | `public/hamburg.jpg` | Dietmar Rabich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Hamburg,_Hafen,_Elbphilharmonie_--_2016_--_3129.jpg) |
 | `public/munich.jpg` | Diliff | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Rathaus_and_Marienplatz_from_Peterskirche_-_August_2006.jpg) |
 | `public/heisdorf.jpg` | Pudelek (Marcin Szala) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Grund,_Luxembourg_(by_Pudelek).jpg) |
-| `public/teenage-engineering-op1.jpg` | j bizzie | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Teenage_Engineering_OP-1%27s_ultra_punchy_compressor.jpg) |
 
 `public/monil-gosar.jpg` is the site owner's own photograph.
 
-## Cover art and film posters
+## Cover art, film posters and album art
 
-The book covers and film posters below remain the copyright of their
-publishers and distributors. They are reproduced here at thumbnail size to
+The book covers, film posters and album covers below remain the copyright
+of their publishers, distributors and labels. They are reproduced here at thumbnail size to
 identify the work being referred to, and carry no free licence.
 
 | File | Work |
@@ -35,3 +34,7 @@ identify the work being referred to, and carry no free licence.
 | `public/film-jiro.jpg` | *Jiro Dreams of Sushi* (2011) |
 | `public/film-paterson.jpg` | *Paterson* (2016) |
 | `public/film-rear-window.jpg` | *Rear Window* (1954) |
+| `public/song-kesariya.jpg` | *Kesariya* — from *Brahmastra* (Sony Music India) |
+| `public/song-tum-hi-ho.jpg` | *Tum Hi Ho* — from *Aashiqui 2* (T-Series) |
+| `public/song-blinding-lights.jpg` | *Blinding Lights* — from *After Hours*, The Weeknd (XO/Republic) |
+| `public/song-apna-bana-le.jpg` | *Apna Bana Le* — from *Bhediya* (T-Series) |

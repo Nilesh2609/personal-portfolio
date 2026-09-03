@@ -90,7 +90,7 @@ export const dictionary = {
       viewBoxWidth: 296,
     } as BrushText,
     favouritesLabel: "Favourites",
-    categories: ["Books", "Movies", "People", "Products", "Places"],
+    categories: ["Books", "Movies", "People", "Songs", "Places"],
     imageLabel: "image",
   },
 

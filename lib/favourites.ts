@@ -80,14 +80,25 @@ export const favourites: Record<Locale, Favourite[][]> = {
     ],
     [
       {
-        title: "Teenage Engineering OP-1",
-        caption: "Portable synthesiser",
-        image: "/teenage-engineering-op1.jpg",
-        credit: "j bizzie · CC BY 2.0 · cropped",
+        title: "Kesariya",
+        caption: "Arijit Singh",
+        image: "/song-kesariya.jpg",
       },
-      { title: "Muji notebook", caption: "Everyday notebook" },
-      { title: "Kinto travel tumbler", caption: "Insulated flask" },
-      { title: "Linear", caption: "Issue tracking" },
+      {
+        title: "Tum Hi Ho",
+        caption: "Arijit Singh",
+        image: "/song-tum-hi-ho.jpg",
+      },
+      {
+        title: "Blinding Lights",
+        caption: "The Weeknd",
+        image: "/song-blinding-lights.jpg",
+      },
+      {
+        title: "Apna Bana Le",
+        caption: "Arijit Singh",
+        image: "/song-apna-bana-le.jpg",
+      },
     ],
     [
       {
@@ -184,14 +195,25 @@ export const favourites: Record<Locale, Favourite[][]> = {
     ],
     [
       {
-        title: "Teenage Engineering OP-1",
-        caption: "Tragbarer Synthesizer",
-        image: "/teenage-engineering-op1.jpg",
-        credit: "j bizzie · CC BY 2.0 · cropped",
+        title: "Kesariya",
+        caption: "Arijit Singh",
+        image: "/song-kesariya.jpg",
       },
-      { title: "Muji-Notizbuch", caption: "Notizbuch für jeden Tag" },
-      { title: "Kinto-Thermobecher", caption: "Isolierbecher" },
-      { title: "Linear", caption: "Issue-Tracking" },
+      {
+        title: "Tum Hi Ho",
+        caption: "Arijit Singh",
+        image: "/song-tum-hi-ho.jpg",
+      },
+      {
+        title: "Blinding Lights",
+        caption: "The Weeknd",
+        image: "/song-blinding-lights.jpg",
+      },
+      {
+        title: "Apna Bana Le",
+        caption: "Arijit Singh",
+        image: "/song-apna-bana-le.jpg",
+      },
     ],
     [
       {

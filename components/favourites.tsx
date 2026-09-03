@@ -8,6 +8,9 @@ import { BrushUnderline } from "@/components/ink/brush-underline";
 import type { Favourite } from "@/lib/favourites";
 import type { BrushText } from "@/lib/i18n";
 
+/** Five values so the pattern never lines up with the four-column grid. */
+const CARD_TILTS = [-1.3, 0.9, -0.5, 1.2, -0.9];
+
 export function Favourites({
   heading,
   ariaLabel,
@@ -84,30 +87,37 @@ export function Favourites({
             className="flex flex-col gap-3.5"
           >
             <div
-              className="relative flex aspect-square items-center justify-center overflow-hidden transition-colors"
+              className="bg-paper p-2 pb-7 sm:p-2.5 sm:pb-8"
               style={{
                 filter: `url(#tornPlate) ${PAPER_SHADOW}`,
-                backgroundColor:
-                  fav.mat ??
-                  (plate === i ? "var(--color-slot)" : "var(--color-plate)"),
-                backgroundImage: fav.image
-                  ? undefined
-                  : "repeating-linear-gradient(135deg, rgba(28,25,23,.06) 0 1px, transparent 1px 9px)",
+                rotate: `${CARD_TILTS[i % CARD_TILTS.length]}deg`,
               }}
             >
-              {fav.image ? (
-                <Image
-                  src={fav.image}
-                  alt={fav.title}
-                  fill
-                  sizes="(max-width: 768px) 50vw, 25vw"
-                  className={fav.contain ? "object-contain" : "object-cover"}
-                />
-              ) : (
-                <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
-                  {imageLabel}
-                </span>
-              )}
+              <div
+                className="relative flex aspect-square items-center justify-center overflow-hidden transition-colors"
+                style={{
+                  backgroundColor:
+                    fav.mat ??
+                    (plate === i ? "var(--color-slot)" : "var(--color-plate)"),
+                  backgroundImage: fav.image
+                    ? undefined
+                    : "repeating-linear-gradient(135deg, rgba(28,25,23,.06) 0 1px, transparent 1px 9px)",
+                }}
+              >
+                {fav.image ? (
+                  <Image
+                    src={fav.image}
+                    alt={fav.title}
+                    fill
+                    sizes="(max-width: 768px) 50vw, 25vw"
+                    className={fav.contain ? "object-contain" : "object-cover"}
+                  />
+                ) : (
+                  <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
+                    {imageLabel}
+                  </span>
+                )}
+              </div>
             </div>
             <div className="flex flex-col gap-[5px]">
               <span className="text-ink text-[15px] font-semibold tracking-[.01em]">

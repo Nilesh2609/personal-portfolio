@@ -58,7 +58,7 @@ export function CaseCard({
           {caseStudy.oneLiner}
         </span>
         <div
-          className="text-seal font-brush -mt-0.5 flex flex-wrap items-center gap-2.5 text-[15px] leading-none"
+          className="text-seal font-brush -mt-0.5 flex flex-wrap items-center gap-2.5 text-[18px] leading-none"
           style={{ filter: "url(#brktRoughSmall)" }}
         >
           {caseStudy.tags.map((tag, i) => (

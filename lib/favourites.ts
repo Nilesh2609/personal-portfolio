@@ -13,48 +13,44 @@ export const favourites: Record<Locale, Favourite[][]> = {
       {
         title: "The Alchemist",
         caption: "Paulo Coelho",
-        image: "/paulo-coelho.jpg",
-        credit: "nrkbeta · CC BY-SA 2.0 · cropped",
+        image: "/book-alchemist.jpg",
       },
       {
         title: "The Immortals of Meluha",
         caption: "Amish Tripathi",
-        image: "/amish-tripathi.jpg",
+        image: "/book-meluha.jpg",
       },
       {
         title: "The Design of Everyday Things",
         caption: "Don Norman",
-        image: "/don-norman.jpg",
-        credit: "jordanfischer · CC BY 2.0 · cropped",
+        image: "/book-doet.jpg",
       },
       {
         title: "100 Things Every Designer Needs to Know About People",
         caption: "Susan Weinschenk",
+        image: "/book-100things.jpg",
       },
     ],
     [
       {
         title: "Perfect Days",
         caption: "Wim Wenders",
-        image: "/wim-wenders.jpg",
-        credit: "Harald Bischoff · CC BY-SA 3.0 · cropped",
+        image: "/film-perfect-days.jpg",
       },
       {
         title: "Jiro Dreams of Sushi",
         caption: "David Gelb",
-        image: "/jiro-ono.jpg",
-        credit: "City Foodsters · CC BY 2.0 · cropped",
+        image: "/film-jiro.jpg",
       },
       {
         title: "Paterson",
         caption: "Jim Jarmusch",
-        image: "/jim-jarmusch.jpg",
-        credit: "Chrysoula Artemis · CC BY 2.0 · cropped",
+        image: "/film-paterson.jpg",
       },
       {
         title: "Rear Window",
         caption: "Alfred Hitchcock",
-        image: "/alfred-hitchcock.jpg",
+        image: "/film-rear-window.jpg",
       },
     ],
     [
@@ -83,7 +79,12 @@ export const favourites: Record<Locale, Favourite[][]> = {
       },
     ],
     [
-      { title: "Teenage Engineering OP-1", caption: "Portable synthesiser" },
+      {
+        title: "Teenage Engineering OP-1",
+        caption: "Portable synthesiser",
+        image: "/teenage-engineering-op1.jpg",
+        credit: "j bizzie · CC BY 2.0 · cropped",
+      },
       { title: "Muji notebook", caption: "Everyday notebook" },
       { title: "Kinto travel tumbler", caption: "Insulated flask" },
       { title: "Linear", caption: "Issue tracking" },
@@ -121,42 +122,39 @@ export const favourites: Record<Locale, Favourite[][]> = {
       {
         title: "The Immortals of Meluha",
         caption: "Amish Tripathi",
-        image: "/amish-tripathi.jpg",
+        image: "/book-meluha.jpg",
       },
       {
         title: "The Design of Everyday Things",
         caption: "Don Norman",
-        image: "/don-norman.jpg",
-        credit: "jordanfischer · CC BY 2.0 · cropped",
+        image: "/book-doet.jpg",
       },
       {
         title: "100 Things Every Designer Needs to Know About People",
         caption: "Susan Weinschenk",
+        image: "/book-100things.jpg",
       },
     ],
     [
       {
         title: "Perfect Days",
         caption: "Wim Wenders",
-        image: "/wim-wenders.jpg",
-        credit: "Harald Bischoff · CC BY-SA 3.0 · cropped",
+        image: "/film-perfect-days.jpg",
       },
       {
         title: "Jiro Dreams of Sushi",
         caption: "David Gelb",
-        image: "/jiro-ono.jpg",
-        credit: "City Foodsters · CC BY 2.0 · cropped",
+        image: "/film-jiro.jpg",
       },
       {
         title: "Paterson",
         caption: "Jim Jarmusch",
-        image: "/jim-jarmusch.jpg",
-        credit: "Chrysoula Artemis · CC BY 2.0 · cropped",
+        image: "/film-paterson.jpg",
       },
       {
         title: "Das Fenster zum Hof",
         caption: "Alfred Hitchcock",
-        image: "/alfred-hitchcock.jpg",
+        image: "/film-rear-window.jpg",
       },
     ],
     [
@@ -185,10 +183,15 @@ export const favourites: Record<Locale, Favourite[][]> = {
       },
     ],
     [
-      { title: "Teenage Engineering OP-1", caption: "Portable synthesiser" },
+      {
+        title: "Teenage Engineering OP-1",
+        caption: "Tragbarer Synthesizer",
+        image: "/teenage-engineering-op1.jpg",
+        credit: "j bizzie · CC BY 2.0 · cropped",
+      },
       { title: "Muji-Notizbuch", caption: "Notizbuch für jeden Tag" },
       { title: "Kinto-Thermobecher", caption: "Isolierbecher" },
-      { title: "Linear", caption: "Issue tracking" },
+      { title: "Linear", caption: "Issue-Tracking" },
     ],
     [
       {

@@ -1,12 +1,10 @@
 # Image credits
 
-Photographs in the "Few of my favourite" section come from Wikimedia Commons.
-Each was cropped to a square and resized to 800×800; no other changes were made.
-Attribution appears beside each image on the About page, except for public-domain
-images, which require none.
+## Freely licensed photographs
 
-Books and films are represented by portraits of their author or director: no freely
-licensed cover art or film posters exist, since those remain under copyright.
+From Wikimedia Commons, cropped and resized; no other changes were made.
+Attribution also appears beside each image on the About page, except for
+public-domain images, which require none.
 
 | File | Photographer | Licence | Source |
 | --- | --- | --- | --- |
@@ -17,13 +15,23 @@ licensed cover art or film posters exist, since those remain under copyright.
 | `public/hamburg.jpg` | Dietmar Rabich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Hamburg,_Hafen,_Elbphilharmonie_--_2016_--_3129.jpg) |
 | `public/munich.jpg` | Diliff | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Rathaus_and_Marienplatz_from_Peterskirche_-_August_2006.jpg) |
 | `public/heisdorf.jpg` | Pudelek (Marcin Szala) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Grund,_Luxembourg_(by_Pudelek).jpg) |
-
-| `public/paulo-coelho.jpg` | nrkbeta | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Paulo_Coelho_nrkbeta.jpg) |
-| `public/amish-tripathi.jpg` | Aspire Designs | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Amish_Tripathi.jpg) |
-| `public/don-norman.jpg` | jordanfischer | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Donald_Norman_at_AWF05.jpg) |
-| `public/wim-wenders.jpg` | Harald Bischoff | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Wim_Wenders_0566.jpg) |
-| `public/jiro-ono.jpg` | City Foodsters | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Master_Sushi_Chef_Jiro_Ono_(11556998554).jpg) |
-| `public/jim-jarmusch.jpg` | Chrysoula Artemis | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Jim_Jarmusch_at_CBGB%27s.jpg) |
-| `public/alfred-hitchcock.jpg` | Fred Palumbo (NYWT&S) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Alfred_Hitchcock_NYWTS.jpg) |
+| `public/teenage-engineering-op1.jpg` | j bizzie | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Teenage_Engineering_OP-1%27s_ultra_punchy_compressor.jpg) |
 
 `public/monil-gosar.jpg` is the site owner's own photograph.
+
+## Cover art and film posters
+
+The book covers and film posters below remain the copyright of their
+publishers and distributors. They are reproduced here at thumbnail size to
+identify the work being referred to, and carry no free licence.
+
+| File | Work |
+| --- | --- |
+| `public/book-alchemist.jpg` | *The Alchemist* — Paulo Coelho (HarperOne) |
+| `public/book-meluha.jpg` | *The Immortals of Meluha* — Amish Tripathi (Westland) |
+| `public/book-doet.jpg` | *The Design of Everyday Things* — Don Norman (Basic Books) |
+| `public/book-100things.jpg` | *100 Things Every Designer Needs to Know About People* — Susan Weinschenk (New Riders) |
+| `public/film-perfect-days.jpg` | *Perfect Days* (2023) |
+| `public/film-jiro.jpg` | *Jiro Dreams of Sushi* (2011) |
+| `public/film-paterson.jpg` | *Paterson* (2016) |
+| `public/film-rear-window.jpg` | *Rear Window* (1954) |

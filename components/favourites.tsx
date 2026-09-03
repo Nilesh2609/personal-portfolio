@@ -83,7 +83,7 @@ export function Favourites({
             className="flex flex-col gap-3.5"
           >
             <div
-              className="relative flex aspect-square items-center justify-center overflow-hidden transition-colors"
+              className="relative flex aspect-[5/8] items-center justify-center overflow-hidden transition-colors"
               style={{
                 backgroundColor:
                   plate === i ? "var(--color-slot)" : "var(--color-plate)",

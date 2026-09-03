@@ -278,15 +278,20 @@ export function ChatPanel({
         <span className="text-taupe-text text-center font-mono text-[11px] tracking-[.08em]">
           {copy.disclaimer}
         </span>
-        {started && (
-          <button
-            type="button"
-            onClick={download}
-            className="text-terracotta-text hover:text-seal font-mono text-[11px] tracking-[.08em] underline-offset-4 transition-colors hover:underline"
-          >
-            {copy.exportChat}
-          </button>
-        )}
+        <button
+          key={started ? "on" : "off"}
+          type="button"
+          onClick={download}
+          disabled={!started}
+          className={cn(
+            "font-mono text-[11px] tracking-[.08em] underline-offset-4",
+            started
+              ? "text-terracotta-text hover:text-seal hover:underline"
+              : "text-taupe pointer-events-none opacity-50",
+          )}
+        >
+          {copy.exportChat}
+        </button>
       </div>
     </>
   );

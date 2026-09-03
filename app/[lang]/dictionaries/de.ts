@@ -83,11 +83,11 @@ export const dictionary: Dictionary = {
     lead: "Ich habe nutzerzentrierte Produkte in Hotellerie, B2B-SaaS und E-Commerce gebaut — 0→1-Plattformen, Designsysteme und die unscheinbaren internen Werkzeuge, in denen Menschen den ganzen Tag arbeiten.",
     close:
       "Wohnhaft in Göttingen, mit gültiger deutscher Arbeitserlaubnis und einem M.Sc. in UX Management & Design der PFH. Offen für Rollen in Produkt, UX und Design Engineering in Deutschland und Europa — ein Umzug ist jederzeit möglich.",
-    portraitLabel: "Porträt · 5:4",
+    portraitLabel: "Nilesh in den bayerischen Alpen",
     portraitCaption: {
-      text: "Studio, später Nachmittag — durch echte Fotos ersetzen",
-      width: "min(100%, 470px)",
-      viewBoxWidth: 860,
+      text: "Sonne tanken in Bayern ✦ Aug. 2026",
+      width: "min(100%, 260px)",
+      viewBoxWidth: 456,
     } as BrushText,
     favourites: {
       text: "Ein paar Favoriten",

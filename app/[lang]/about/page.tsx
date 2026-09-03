@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { SiteShell } from "@/components/site-shell";
 import { Favourites } from "@/components/favourites";
 import { BrushHeading } from "@/components/ink/brush-heading";
@@ -43,15 +44,17 @@ export default async function About() {
         <div className="grid grid-cols-1 items-center gap-11 md:grid-cols-2">
           <div className="flex flex-col gap-3">
             <div
-              className="bg-slot flex aspect-5/4 items-center justify-center rounded-[14px] shadow-[inset_0_0_0_1px_rgba(246,241,232,.55)]"
-              style={{
-                backgroundImage:
-                  "repeating-linear-gradient(135deg, rgba(28,25,23,.055) 0 1px, transparent 1px 10px)",
-              }}
+              className="bg-slot relative aspect-4/5 overflow-hidden"
+              style={{ filter: "url(#tornPlate)" }}
             >
-              <span className="text-taupe-text font-mono text-[11px] tracking-[.16em] uppercase">
-                {a.portraitLabel}
-              </span>
+              <Image
+                src="/portrait.jpeg"
+                alt={a.portraitLabel}
+                fill
+                sizes="(max-width: 768px) 100vw, 45vw"
+                priority
+                className="object-cover"
+              />
             </div>
             <BrushHeading
               text={a.portraitCaption.text}

@@ -78,11 +78,11 @@ export const dictionary = {
     lead: "I've built user-centred products across hospitality, B2B SaaS and e-commerce — 0→1 platforms, design systems, and the unglamorous internal tools people actually live in all day.",
     close:
       "Based in Göttingen with a valid German work permit and an M.Sc. in UX Management & Design from PFH. Open to product, UX and design-engineering roles across Germany and Europe, and happy to relocate.",
-    portraitLabel: "Portrait · 5:4",
+    portraitLabel: "Nilesh in the Bavarian Alps",
     portraitCaption: {
-      text: "Studio, late afternoon — replace with real photography",
-      width: "min(100%, 470px)",
-      viewBoxWidth: 830,
+      text: "enjoy sun in Bavaria ✦ Aug 2026",
+      width: "min(100%, 230px)",
+      viewBoxWidth: 400,
     } as BrushText,
     favourites: {
       text: "Few of my favourite",

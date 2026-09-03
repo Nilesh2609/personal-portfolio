@@ -137,7 +137,7 @@ export const dictionary = {
     send: "Send",
     thinking: "Thinking",
     fallback:
-      "I'm still being wired up — real answers land here soon. Until then, the case studies under Work cover most of it.",
+      "Something went wrong reaching my notes. Try again in a moment — or email me and I'll answer myself.",
     disclaimer:
       "Answers come from my own notes — it will say so when it doesn't know",
   },

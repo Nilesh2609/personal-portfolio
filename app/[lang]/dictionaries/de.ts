@@ -143,7 +143,7 @@ export const dictionary: Dictionary = {
     send: "Senden",
     thinking: "Denkt nach",
     fallback:
-      "Ich werde noch verkabelt — echte Antworten kommen bald. Bis dahin steckt das meiste in den Case Studies unter Arbeit.",
+      "Beim Zugriff auf meine Notizen ist etwas schiefgelaufen. Versuch es gleich noch einmal — oder schreib mir, dann antworte ich selbst.",
     disclaimer:
       "Antworten stammen aus meinen eigenen Notizen — er sagt es, wenn er etwas nicht weiß",
   },

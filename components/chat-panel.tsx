@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { Seal } from "@/components/ink/seal";
 import { TornEdge } from "@/components/ink/torn-edge";
-import { CHAT_REPLY_MS } from "@/lib/constants";
+import type { Locale } from "@/lib/i18n";
 
 type Message = { role: "bot" | "you"; text: string };
 
@@ -52,7 +52,13 @@ function SendMark({ active }: { active: boolean }) {
   );
 }
 
-export function ChatPanel({ copy }: { copy: ChatCopy }) {
+export function ChatPanel({
+  copy,
+  locale,
+}: {
+  copy: ChatCopy;
+  locale: Locale;
+}) {
   const [messages, setMessages] = useState<Message[]>([]);
   const [draft, setDraft] = useState("");
   const [thinking, setThinking] = useState(false);
@@ -68,16 +74,36 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
     if (el) el.scrollTop = el.scrollHeight;
   }, [messages, thinking]);
 
-  function ask(text: string) {
+  async function ask(text: string) {
     const question = text.trim();
     if (!question || thinking) return;
+
+    const history = [
+      ...messages.map((message) => ({
+        role: message.role === "you" ? ("user" as const) : ("assistant" as const),
+        content: message.text,
+      })),
+      { role: "user" as const, content: question },
+    ];
+
     setMessages((prev) => [...prev, { role: "you", text: question }]);
     setDraft("");
     setThinking(true);
-    setTimeout(() => {
+
+    try {
+      const response = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ messages: history, locale }),
+      });
+      if (!response.ok) throw new Error(String(response.status));
+      const { reply } = (await response.json()) as { reply: string };
+      setMessages((prev) => [...prev, { role: "bot", text: reply }]);
+    } catch {
       setMessages((prev) => [...prev, { role: "bot", text: copy.fallback }]);
+    } finally {
       setThinking(false);
-    }, CHAT_REPLY_MS);
+    }
   }
 
   return (
@@ -166,7 +192,7 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
               <button
                 key={prompt}
                 type="button"
-                onClick={() => ask(prompt)}
+                onClick={() => void ask(prompt)}
                 onMouseEnter={() => setHot(i)}
                 onMouseLeave={() => setHot((v) => (v === i ? -1 : v))}
                 className="focus-visible:outline-paper relative px-4 py-2 text-left text-[15px] leading-[1.35] transition-transform"
@@ -191,7 +217,7 @@ export function ChatPanel({ copy }: { copy: ChatCopy }) {
       <form
         onSubmit={(e) => {
           e.preventDefault();
-          ask(draft);
+          void ask(draft);
         }}
         className="relative flex items-end gap-3 px-6 pt-4 pb-6 md:px-9 md:pb-7"
       >

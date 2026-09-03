@@ -3,7 +3,7 @@ import { SiteShell } from "@/components/site-shell";
 import { ChatPanel } from "@/components/chat-panel";
 import { BrushHeading } from "@/components/ink/brush-heading";
 import { LanguageSwitch } from "@/components/language-switch";
-import { getDictionary } from "../dictionaries";
+import { getDictionary, getLocale } from "../dictionaries";
 
 export async function generateMetadata(): Promise<Metadata> {
   const dict = await getDictionary();
@@ -14,7 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function Chat() {
-  const dict = await getDictionary();
+  const [dict, locale] = await Promise.all([getDictionary(), getLocale()]);
   const c = dict.chat;
 
   return (
@@ -39,7 +39,7 @@ export default async function Chat() {
       </h1>
 
       <div className="mx-auto flex w-full max-w-[760px] flex-col gap-3">
-        <ChatPanel copy={c} />
+        <ChatPanel copy={c} locale={locale} />
         <span className="text-taupe-text text-center font-mono text-[11px] tracking-[.08em]">
           {c.disclaimer}
         </span>

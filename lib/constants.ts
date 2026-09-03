@@ -29,6 +29,5 @@ export const SPLASH_MARK_MS = 450;
 export const SPLASH_HOLD_MS = 1150;
 export const SPLASH_LIFT_MS = 500;
 
-export const CHAT_REPLY_MS = 700;
 
 export const COPY_FEEDBACK_MS = 1600;

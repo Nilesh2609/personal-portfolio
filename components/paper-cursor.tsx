@@ -78,34 +78,59 @@ export function PaperCursor() {
       height={SIZE}
       viewBox="0 0 30 30"
       className="pointer-events-none fixed top-0 left-0 z-[60] block"
-      style={{ opacity: 0, transition: "opacity 120ms ease-out" }}
+      style={{
+        opacity: 0,
+        transition: "opacity 120ms ease-out",
+        filter: "drop-shadow(1px 2px 2px rgba(28,25,23,.28))",
+      }}
     >
+      <defs>
+        <radialGradient id="pcOcclusion" cx="34%" cy="30%" r="78%">
+          <stop offset="55%" stopColor="rgba(28,25,23,0)" />
+          <stop offset="100%" stopColor="rgba(28,25,23,.30)" />
+        </radialGradient>
+      </defs>
       <g filter="url(#frayFine)">
-        <path
-          d="M15 2.4 L22.6 5 L27.2 11.4 L26.2 19.8 L20.4 26.4 L12.6 27.6 L5.4 23.6 L2.6 16.2 L4.6 8.4 Z"
-          fill="var(--color-paper)"
-          stroke="var(--color-ink-soft)"
-          strokeWidth="1.1"
-          strokeLinejoin="round"
-        />
-        <g fill="rgba(28,25,23,.10)">
-          <path d="M15 2.4 L18.4 12.8 L9.2 14.6 L4.6 8.4 Z" />
-          <path d="M26.2 19.8 L20.4 26.4 L17.8 18.6 Z" />
-          <path d="M2.6 16.2 L9.2 14.6 L11.4 22.8 L5.4 23.6 Z" />
+        <g>
+          <path d="M15 2.4 L23.2 5.6 L19.8 12.6 L13.4 10.2 Z" fill="#fdfbf7" />
+          <path d="M15 2.4 L13.4 10.2 L4.8 8.2 Z" fill="#f7f2e9" />
+          <path d="M4.8 8.2 L13.4 10.2 L9.6 16.4 L2.6 15.8 Z" fill="#efe8da" />
+          <path d="M23.2 5.6 L27.4 12.4 L19.8 12.6 Z" fill="#f2ecdf" />
+          <path d="M27.4 12.4 L26.4 20.2 L21.4 21.2 L19.8 12.6 Z" fill="#ddd2be" />
+          <path d="M13.4 10.2 L19.8 12.6 L16.2 18.4 L9.6 16.4 Z" fill="#f6f1e8" />
+          <path d="M19.8 12.6 L21.4 21.2 L16.2 18.4 Z" fill="#d8ccb6" />
+          <path d="M2.6 15.8 L9.6 16.4 L16.2 18.4 L12.4 27.4 L5.2 23.4 Z" fill="#e7ded0" />
+          <path d="M16.2 18.4 L21.4 21.2 L20.2 26.6 L12.4 27.4 Z" fill="#cabda6" />
+          <path d="M26.4 20.2 L20.2 26.6 L21.4 21.2 Z" fill="#c6b8a0" />
         </g>
+        <path
+          d="M15 2.4 L23.2 5.6 L27.4 12.4 L26.4 20.2 L20.2 26.6 L12.4 27.4 L5.2 23.4 L2.6 15.8 L4.8 8.2 Z"
+          fill="url(#pcOcclusion)"
+        />
         <g
           stroke="var(--color-ink-soft)"
-          strokeOpacity=".45"
-          strokeWidth=".9"
+          strokeOpacity=".32"
+          strokeWidth=".75"
           strokeLinecap="round"
+          strokeLinejoin="round"
           fill="none"
         >
-          <path d="M15 2.4 L18.4 12.8 L27.2 11.4" />
-          <path d="M18.4 12.8 L17.8 18.6 L20.4 26.4" />
-          <path d="M18.4 12.8 L9.2 14.6 L11.4 22.8 L17.8 18.6" />
-          <path d="M9.2 14.6 L2.6 16.2" />
-          <path d="M11.4 22.8 L12.6 27.6" />
+          <path d="M15 2.4 L13.4 10.2 L19.8 12.6 L23.2 5.6" />
+          <path d="M13.4 10.2 L9.6 16.4 L2.6 15.8" />
+          <path d="M19.8 12.6 L27.4 12.4" />
+          <path d="M9.6 16.4 L16.2 18.4 L19.8 12.6" />
+          <path d="M16.2 18.4 L21.4 21.2 L26.4 20.2" />
+          <path d="M16.2 18.4 L12.4 27.4" />
+          <path d="M21.4 21.2 L20.2 26.6" />
         </g>
+        <path
+          d="M15 2.4 L23.2 5.6 L27.4 12.4 L26.4 20.2 L20.2 26.6 L12.4 27.4 L5.2 23.4 L2.6 15.8 L4.8 8.2 Z"
+          fill="none"
+          stroke="var(--color-ink-soft)"
+          strokeOpacity=".55"
+          strokeWidth="1"
+          strokeLinejoin="round"
+        />
       </g>
     </svg>
   );

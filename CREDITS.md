@@ -30,11 +30,11 @@ identify the work being referred to, and carry no free licence.
 | `public/book-meluha.jpg` | *The Immortals of Meluha* — Amish Tripathi (Westland) |
 | `public/book-doet.jpg` | *The Design of Everyday Things* — Don Norman (Basic Books) |
 | `public/book-100things.jpg` | *100 Things Every Designer Needs to Know About People* — Susan Weinschenk (New Riders) |
-| `public/film-perfect-days.jpg` | *Perfect Days* (2023) |
-| `public/film-jiro.jpg` | *Jiro Dreams of Sushi* (2011) |
-| `public/film-paterson.jpg` | *Paterson* (2016) |
-| `public/film-rear-window.jpg` | *Rear Window* (1954) |
-| `public/song-kesariya.jpg` | *Kesariya* — from *Brahmastra* (Sony Music India) |
-| `public/song-tum-hi-ho.jpg` | *Tum Hi Ho* — from *Aashiqui 2* (T-Series) |
-| `public/song-blinding-lights.jpg` | *Blinding Lights* — from *After Hours*, The Weeknd (XO/Republic) |
-| `public/song-apna-bana-le.jpg` | *Apna Bana Le* — from *Bhediya* (T-Series) |
+| `public/film-endgame.jpg` | *Avengers: Endgame* (2019, Marvel Studios) |
+| `public/film-500-days.jpg` | *500 Days of Summer* (2009, Fox Searchlight) |
+| `public/film-dark-knight.jpg` | *The Dark Knight* (2008, Warner Bros.) |
+| `public/film-dune.jpg` | *Dune* (2021, Warner Bros.) |
+| `public/song-instant-crush.jpg` | *Instant Crush* — from *Random Access Memories*, Daft Punk (Columbia) |
+| `public/song-tequila.jpg` | *Tequila* — Dan + Shay (Warner Music Nashville) |
+| `public/song-forever-young.jpg` | *Forever Young* — Alphaville (WEA) |
+| `public/song-ghetto.jpg` | *Ghetto* — from *Trouble*, Akon (SRC/Universal) |

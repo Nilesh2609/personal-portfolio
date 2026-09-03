@@ -2,6 +2,7 @@
 
 import { Fragment, useState } from "react";
 import Image from "next/image";
+import { cn } from "@/lib/utils";
 import { BrushHeading } from "@/components/ink/brush-heading";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import type { Favourite } from "@/lib/favourites";
@@ -83,7 +84,10 @@ export function Favourites({
             className="flex flex-col gap-3.5"
           >
             <div
-              className="relative flex aspect-[5/8] items-center justify-center overflow-hidden transition-colors"
+              className={cn(
+                "relative flex items-center justify-center overflow-hidden transition-colors",
+                fav.square ? "aspect-square" : "aspect-[5/8]",
+              )}
               style={{
                 backgroundColor:
                   plate === i ? "var(--color-slot)" : "var(--color-plate)",

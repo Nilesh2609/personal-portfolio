@@ -5,6 +5,7 @@ export interface Favourite {
   caption: string;
   image?: string;
   credit?: string;
+  square?: boolean;
 }
 
 export const favourites: Record<Locale, Favourite[][]> = {
@@ -33,24 +34,24 @@ export const favourites: Record<Locale, Favourite[][]> = {
     ],
     [
       {
-        title: "Perfect Days",
-        caption: "Wim Wenders",
-        image: "/film-perfect-days.jpg",
+        title: "Avengers: Endgame",
+        caption: "Anthony & Joe Russo",
+        image: "/film-endgame.jpg",
       },
       {
-        title: "Jiro Dreams of Sushi",
-        caption: "David Gelb",
-        image: "/film-jiro.jpg",
+        title: "500 Days of Summer",
+        caption: "Marc Webb",
+        image: "/film-500-days.jpg",
       },
       {
-        title: "Paterson",
-        caption: "Jim Jarmusch",
-        image: "/film-paterson.jpg",
+        title: "The Dark Knight",
+        caption: "Christopher Nolan",
+        image: "/film-dark-knight.jpg",
       },
       {
-        title: "Rear Window",
-        caption: "Alfred Hitchcock",
-        image: "/film-rear-window.jpg",
+        title: "Dune",
+        caption: "Denis Villeneuve",
+        image: "/film-dune.jpg",
       },
     ],
     [
@@ -80,24 +81,28 @@ export const favourites: Record<Locale, Favourite[][]> = {
     ],
     [
       {
-        title: "Kesariya",
-        caption: "Arijit Singh",
-        image: "/song-kesariya.jpg",
+        title: "Instant Crush",
+        caption: "Daft Punk",
+        image: "/song-instant-crush.jpg",
+        square: true,
       },
       {
-        title: "Tum Hi Ho",
-        caption: "Arijit Singh",
-        image: "/song-tum-hi-ho.jpg",
+        title: "Tequila",
+        caption: "Dan + Shay",
+        image: "/song-tequila.jpg",
+        square: true,
       },
       {
-        title: "Blinding Lights",
-        caption: "The Weeknd",
-        image: "/song-blinding-lights.jpg",
+        title: "Forever Young",
+        caption: "Alphaville",
+        image: "/song-forever-young.jpg",
+        square: true,
       },
       {
-        title: "Apna Bana Le",
-        caption: "Arijit Singh",
-        image: "/song-apna-bana-le.jpg",
+        title: "Ghetto",
+        caption: "Akon",
+        image: "/song-ghetto.jpg",
+        square: true,
       },
     ],
     [
@@ -148,24 +153,24 @@ export const favourites: Record<Locale, Favourite[][]> = {
     ],
     [
       {
-        title: "Perfect Days",
-        caption: "Wim Wenders",
-        image: "/film-perfect-days.jpg",
+        title: "Avengers: Endgame",
+        caption: "Anthony & Joe Russo",
+        image: "/film-endgame.jpg",
       },
       {
-        title: "Jiro Dreams of Sushi",
-        caption: "David Gelb",
-        image: "/film-jiro.jpg",
+        title: "500 Days of Summer",
+        caption: "Marc Webb",
+        image: "/film-500-days.jpg",
       },
       {
-        title: "Paterson",
-        caption: "Jim Jarmusch",
-        image: "/film-paterson.jpg",
+        title: "The Dark Knight",
+        caption: "Christopher Nolan",
+        image: "/film-dark-knight.jpg",
       },
       {
-        title: "Das Fenster zum Hof",
-        caption: "Alfred Hitchcock",
-        image: "/film-rear-window.jpg",
+        title: "Dune",
+        caption: "Denis Villeneuve",
+        image: "/film-dune.jpg",
       },
     ],
     [
@@ -195,24 +200,28 @@ export const favourites: Record<Locale, Favourite[][]> = {
     ],
     [
       {
-        title: "Kesariya",
-        caption: "Arijit Singh",
-        image: "/song-kesariya.jpg",
+        title: "Instant Crush",
+        caption: "Daft Punk",
+        image: "/song-instant-crush.jpg",
+        square: true,
       },
       {
-        title: "Tum Hi Ho",
-        caption: "Arijit Singh",
-        image: "/song-tum-hi-ho.jpg",
+        title: "Tequila",
+        caption: "Dan + Shay",
+        image: "/song-tequila.jpg",
+        square: true,
       },
       {
-        title: "Blinding Lights",
-        caption: "The Weeknd",
-        image: "/song-blinding-lights.jpg",
+        title: "Forever Young",
+        caption: "Alphaville",
+        image: "/song-forever-young.jpg",
+        square: true,
       },
       {
-        title: "Apna Bana Le",
-        caption: "Arijit Singh",
-        image: "/song-apna-bana-le.jpg",
+        title: "Ghetto",
+        caption: "Akon",
+        image: "/song-ghetto.jpg",
+        square: true,
       },
     ],
     [

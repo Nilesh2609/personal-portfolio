@@ -43,7 +43,7 @@ export const favourites: Record<Locale, Favourite[][]> = {
       { title: "Mumbai", caption: "India" },
       { title: "Hamburg", caption: "Germany" },
       { title: "Munich", caption: "Germany" },
-      { title: "Heisdorf", caption: "Luxembourg" },
+      { title: "Luxembourg City/Heisdorf", caption: "Luxembourg" },
     ],
   ],
   de: [
@@ -82,7 +82,7 @@ export const favourites: Record<Locale, Favourite[][]> = {
       { title: "Mumbai", caption: "Indien" },
       { title: "Hamburg", caption: "Deutschland" },
       { title: "München", caption: "Deutschland" },
-      { title: "Heisdorf", caption: "Luxemburg" },
+      { title: "Luxemburg-Stadt/Heisdorf", caption: "Luxemburg" },
     ],
   ],
 };

@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
+import { cn } from "@/lib/utils";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import { CARD_TILTS, PAPER_SHADOW } from "@/lib/constants";
 import type { Experiment } from "@/lib/experiments";
@@ -27,15 +29,29 @@ export function ExperimentCard({
       }}
     >
       <div
-        className="bg-slot relative flex aspect-3/2 items-center justify-center"
+        className={cn(
+          "relative flex aspect-3/2 items-center justify-center overflow-hidden",
+          !experiment.contain && "bg-slot",
+        )}
         style={{
-          backgroundImage:
-            "repeating-linear-gradient(135deg, rgba(28,25,23,.07) 0 1px, transparent 1px 9px)",
+          backgroundImage: experiment.cover
+            ? undefined
+            : "repeating-linear-gradient(135deg, rgba(28,25,23,.07) 0 1px, transparent 1px 9px)",
         }}
       >
-        <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
-          {imageLabel}
-        </span>
+        {experiment.cover ? (
+          <Image
+            src={experiment.cover}
+            alt={experiment.title}
+            fill
+            sizes="(max-width: 768px) 100vw, 50vw"
+            className={experiment.contain ? "object-contain" : "object-cover"}
+          />
+        ) : (
+          <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
+            {imageLabel}
+          </span>
+        )}
       </div>
       <div className="flex flex-col gap-[11px] px-7 pt-7 pb-8">
         <span

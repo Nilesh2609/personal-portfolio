@@ -4,6 +4,8 @@ export interface Experiment {
   title: string;
   caption: string;
   tags: string[];
+  cover?: string;
+  contain?: boolean;
 }
 
 export const experiments: Record<Locale, Experiment[]> = {
@@ -13,6 +15,8 @@ export const experiments: Record<Locale, Experiment[]> = {
       caption:
         "A party planner for parents juggling guest lists, themes, vendors and timelines.",
       tags: ["Claude Code", "Live"],
+      cover: "/partypop.webp",
+      contain: true,
     },
     {
       title: "Lorem ipsum 02",
@@ -27,6 +31,8 @@ export const experiments: Record<Locale, Experiment[]> = {
       caption:
         "Ein Party-Planer für Eltern, die Gästelisten, Themen, Dienstleister und Zeitpläne jonglieren.",
       tags: ["Claude Code", "Live"],
+      cover: "/partypop.webp",
+      contain: true,
     },
     {
       title: "Lorem ipsum 02",

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { BrushUnderline } from "@/components/ink/brush-underline";
+import { Statement } from "@/components/ink/statement";
 import { CARD_TILTS, PAPER_SHADOW } from "@/lib/constants";
 import type { Experiment } from "@/lib/experiments";
 
@@ -50,16 +51,16 @@ export function ExperimentCard({
           </span>
         )}
       </div>
-      <div className="flex flex-col gap-[11px] px-7 pt-7 pb-8">
+      <div className="flex flex-col gap-[13px] px-7 pt-7 pb-8">
         <span
-          className="font-serif relative inline-block self-start pb-1.5 text-2xl leading-[1.2] transition-transform"
+          className="font-serif relative inline-block pb-2 text-[23px] leading-[1.35] text-pretty transition-transform"
           style={{ transform: hot ? "translateX(4px)" : "none" }}
         >
-          {experiment.title}
+          <Statement
+            text={experiment.caption}
+            highlight={experiment.highlight}
+          />
           <BrushUnderline active={hot} color="var(--color-seal)" />
-        </span>
-        <span className="text-ink-soft text-[15px] leading-[1.6] text-pretty">
-          {experiment.caption}
         </span>
         <div
           className="text-seal font-brush -mt-0.5 flex flex-wrap items-center gap-2.5 text-[18px] leading-none"

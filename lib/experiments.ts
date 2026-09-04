@@ -3,6 +3,7 @@ import type { Locale } from "@/lib/i18n";
 export interface Experiment {
   title: string;
   caption: string;
+  highlight?: string;
   tags: string[];
   cover?: string;
 }
@@ -13,6 +14,7 @@ export const experiments: Record<Locale, Experiment[]> = {
       title: "Partypop",
       caption:
         "I built a party planner that turns ten questions into a full plan — checklist, shopping list, vendors — in under a minute.",
+      highlight: "in under a minute",
       tags: ["Claude Code", "Live"],
       cover: "/cover-partypop.webp",
     },
@@ -29,6 +31,7 @@ export const experiments: Record<Locale, Experiment[]> = {
       title: "Partypop",
       caption:
         "Ich habe einen Party-Planer gebaut, der aus zehn Fragen in unter einer Minute einen kompletten Plan macht — Checkliste, Einkaufsliste, Dienstleister.",
+      highlight: "in unter einer Minute",
       tags: ["Claude Code", "Live"],
       cover: "/cover-partypop.webp",
     },

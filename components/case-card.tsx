@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import { Seal } from "@/components/ink/seal";
-import { SealStamp } from "@/components/ink/seal-stamp";
+import { Statement } from "@/components/ink/statement";
 import { CARD_TILTS, PAPER_SHADOW } from "@/lib/constants";
 import type { CaseStudy } from "@/lib/case-studies";
 
@@ -61,21 +61,16 @@ export function CaseCard({
           </span>
         )}
       </div>
-      <div className="flex flex-col gap-[11px] px-7 pt-7 pb-8">
-        <div className="flex items-center justify-between gap-4">
-          <span
-            className="font-serif relative inline-block pb-1.5 text-2xl leading-[1.2] transition-transform"
-            style={{ transform: hot ? "translateX(4px)" : "none" }}
-          >
-            {caseStudy.title}
-            <BrushUnderline active={hot} color="var(--color-seal)" />
-          </span>
-          <span className="mb-1.5 flex-none">
-            <SealStamp label={caseStudy.meta} />
-          </span>
-        </div>
-        <span className="text-ink-soft text-[15px] leading-[1.6] text-pretty">
-          {caseStudy.oneLiner}
+      <div className="flex flex-col gap-[13px] px-7 pt-7 pb-8">
+        <span
+          className="font-serif relative inline-block pb-2 text-[23px] leading-[1.35] text-pretty transition-transform"
+          style={{ transform: hot ? "translateX(4px)" : "none" }}
+        >
+          <Statement
+            text={caseStudy.oneLiner}
+            highlight={caseStudy.highlight}
+          />
+          <BrushUnderline active={hot} color="var(--color-seal)" />
         </span>
         <div
           className="text-seal font-brush -mt-0.5 flex flex-wrap items-center gap-2.5 text-[18px] leading-none"

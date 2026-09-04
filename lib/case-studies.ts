@@ -5,6 +5,7 @@ export interface CaseStudy {
   meta: string;
   title: string;
   oneLiner: string;
+  highlight?: string;
   tags: string[];
   cover?: string;
   viewed: boolean;
@@ -29,6 +30,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       title: "Hotel Rennschuh",
       oneLiner:
         "I rebuilt a 100-room hotel's booking journey around how guests actually decide, growing direct bookings 36%.",
+      highlight: "direct bookings 36%",
       tags: ["0→1", "Booking flow", "Handed off"],
       cover: "/cover-hotel-rennschuh.webp",
       viewed: true,
@@ -46,6 +48,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       title: "LeadFlo",
       oneLiner:
         "I folded five disconnected sales tools into one workspace, cutting campaign setup 35% for the BDRs living in them.",
+      highlight: "campaign setup 35%",
       tags: ["Sales workflow", "Design system", "Shipped"],
       cover: "/cover-leadflo.webp",
       viewed: false,
@@ -99,6 +102,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       title: "Hotel Rennschuh",
       oneLiner:
         "Ich habe die Buchungsstrecke eines 100-Zimmer-Hotels daran ausgerichtet, wie Gäste tatsächlich entscheiden, und die Direktbuchungen um 36 % gesteigert.",
+      highlight: "die Direktbuchungen um 36 % gesteigert",
       tags: ["0→1", "Buchungsstrecke", "Übergeben"],
       cover: "/cover-hotel-rennschuh.webp",
       viewed: true,
@@ -116,6 +120,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       title: "LeadFlo",
       oneLiner:
         "Ich habe fünf getrennte Vertriebstools zu einem Arbeitsbereich zusammengeführt und die Kampagnenerstellung für BDRs um 35 % beschleunigt.",
+      highlight: "um 35 % beschleunigt",
       tags: ["Vertriebsprozess", "Designsystem", "Veröffentlicht"],
       cover: "/cover-leadflo.webp",
       viewed: false,

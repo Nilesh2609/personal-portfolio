@@ -20,7 +20,7 @@ export const experiments: Record<Locale, Experiment[]> = {
       title: "nileshai",
       caption:
         "An AI terminal that answers from a markdown knowledge base — the same one behind this site’s chatbot.",
-      tags: ["AI", "Live"],
+      tags: ["AI", "Claude Code", "Live"],
       cover: "/cover-nileshai.webp",
     },
   ],
@@ -36,7 +36,7 @@ export const experiments: Record<Locale, Experiment[]> = {
       title: "nileshai",
       caption:
         "Ein KI-Terminal, das aus einer Markdown-Wissensbasis antwortet — derselben, die den Chatbot dieser Seite speist.",
-      tags: ["KI", "Live"],
+      tags: ["KI", "Claude Code", "Live"],
       cover: "/cover-nileshai.webp",
     },
   ],

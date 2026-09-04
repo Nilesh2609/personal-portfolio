@@ -13,7 +13,7 @@ export const experiments: Record<Locale, Experiment[]> = {
     {
       title: "Partypop",
       caption:
-        "I built a party planner that turns ten questions into a full plan — checklist, shopping list, vendors — in under a minute.",
+        "I built a party planner that turns ten questions into a full plan: checklist, shopping list, vendors — in under a minute.",
       highlight: "in under a minute",
       tags: ["Side project", "Cursor", "Idea Browser", "Live"],
       cover: "/cover-partypop.webp",
@@ -21,7 +21,7 @@ export const experiments: Record<Locale, Experiment[]> = {
     {
       title: "nileshai",
       caption:
-        "I built the terminal that answers as me, and the same markdown knowledge base now feeds this site's chatbot.",
+        "I built the terminal that answers as me, taking on a persona based on your role.",
       tags: ["Side project", "Claude Code", "Live"],
       cover: "/cover-nileshai.webp",
     },
@@ -30,7 +30,7 @@ export const experiments: Record<Locale, Experiment[]> = {
     {
       title: "Partypop",
       caption:
-        "Ich habe einen Party-Planer gebaut, der aus zehn Fragen in unter einer Minute einen kompletten Plan macht — Checkliste, Einkaufsliste, Dienstleister.",
+        "Ich habe einen Party-Planer gebaut, der aus zehn Fragen einen kompletten Plan macht: Checkliste, Einkaufsliste, Dienstleister — in unter einer Minute.",
       highlight: "in unter einer Minute",
       tags: ["Nebenprojekt", "Cursor", "Idea Browser", "Live"],
       cover: "/cover-partypop.webp",
@@ -38,7 +38,7 @@ export const experiments: Record<Locale, Experiment[]> = {
     {
       title: "nileshai",
       caption:
-        "Ich habe das Terminal gebaut, das als ich antwortet — dieselbe Markdown-Wissensbasis speist jetzt den Chatbot dieser Seite.",
+        "Ich habe das Terminal gebaut, das als ich antwortet — in einer Persona, die zu deiner Rolle passt.",
       tags: ["Nebenprojekt", "Claude Code", "Live"],
       cover: "/cover-nileshai.webp",
     },

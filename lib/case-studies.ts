@@ -82,7 +82,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "Side project",
       title: "nileshai",
       oneLiner:
-        "I built the terminal that answers as me, and the same markdown knowledge base now feeds this site's chatbot.",
+        "I built the terminal that answers as me, taking on a persona based on your role.",
       tags: ["0→1", "AI", "Live"],
       cover: "/cover-nileshai.webp",
       viewed: false,
@@ -154,7 +154,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "Nebenprojekt",
       title: "nileshai",
       oneLiner:
-        "Ich habe das Terminal gebaut, das als ich antwortet — dieselbe Markdown-Wissensbasis speist jetzt den Chatbot dieser Seite.",
+        "Ich habe das Terminal gebaut, das als ich antwortet — in einer Persona, die zu deiner Rolle passt.",
       tags: ["0→1", "KI", "Live"],
       cover: "/cover-nileshai.webp",
       viewed: false,

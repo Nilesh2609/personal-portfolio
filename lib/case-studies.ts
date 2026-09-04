@@ -30,7 +30,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       oneLiner:
         "A dated hotel site rebuilt around how guests actually decide to book direct.",
       tags: ["0→1", "Booking flow", "Handed off"],
-      cover: "/hotel-rennschuh.webp",
+      cover: "/cover-hotel-rennschuh.webp",
       viewed: true,
       problem:
         "The hotel's website looked visually outdated and was failing to turn visitors into direct bookings. The path to booking didn't match how guests actually make the decision.",
@@ -47,6 +47,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       oneLiner:
         "Five disconnected sales tools folded into a single workspace.",
       tags: ["Sales workflow", "Design system", "Shipped"],
+      cover: "/cover-leadflo.webp",
       viewed: false,
       problem:
         "BDRs juggled five disconnected tools — Goldmine, RightLeads, execution and reporting — to launch a single campaign. That meant duplicate records, inconsistent metrics and constant context-switching, with analysts a bottleneck for every report request.",
@@ -62,6 +63,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       title: "TAM Calculator",
       oneLiner: "Market sizing moved out of spreadsheets nobody trusted.",
       tags: ["Market sizing", "Research", "Shipped"],
+      cover: "/cover-tam-calculator.webp",
       viewed: false,
       problem:
         "PMs, RevOps and Finance sized TAM/SAM/SOM in complex Excel files. The numbers were slow to produce, easy to break, and hard to defend in a stakeholder review.",
@@ -96,7 +98,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       oneLiner:
         "Eine veraltete Hotelseite, neu gebaut entlang der tatsächlichen Entscheidung zur Direktbuchung.",
       tags: ["0→1", "Buchungsstrecke", "Übergeben"],
-      cover: "/hotel-rennschuh.webp",
+      cover: "/cover-hotel-rennschuh.webp",
       viewed: true,
       problem:
         "Die Website des Hotels wirkte veraltet und verwandelte Besucher kaum in Direktbuchungen. Der Weg zur Buchung passte nicht dazu, wie Gäste tatsächlich entscheiden.",
@@ -113,6 +115,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       oneLiner:
         "Fünf getrennte Vertriebstools in einem Arbeitsbereich zusammengeführt.",
       tags: ["Vertriebsprozess", "Designsystem", "Veröffentlicht"],
+      cover: "/cover-leadflo.webp",
       viewed: false,
       problem:
         "BDRs jonglierten fünf getrennte Tools — Goldmine, RightLeads, Ausführung und Reporting —, um eine einzige Kampagne zu starten. Die Folge: doppelte Datensätze, uneinheitliche Kennzahlen und ständiger Kontextwechsel, während Analysten bei jeder Berichtsanfrage zum Engpass wurden.",
@@ -129,6 +132,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       oneLiner:
         "Marktdimensionierung raus aus Tabellen, denen niemand traute.",
       tags: ["Marktdimensionierung", "Nutzerforschung", "Veröffentlicht"],
+      cover: "/cover-tam-calculator.webp",
       viewed: false,
       problem:
         "PMs, RevOps und Finance berechneten TAM/SAM/SOM in komplexen Excel-Dateien. Die Zahlen entstanden langsam, brachen leicht und ließen sich im Stakeholder-Review kaum begründen.",

@@ -30,8 +30,8 @@ export function ExperimentCard({
     >
       <div
         className={cn(
-          "relative flex aspect-3/2 items-center justify-center overflow-hidden",
-          !experiment.contain && "bg-slot",
+          "bg-slot relative flex aspect-3/2 items-center justify-center overflow-hidden",
+          experiment.contain && "p-4 sm:p-5",
         )}
         style={{
           backgroundImage: experiment.cover
@@ -40,13 +40,15 @@ export function ExperimentCard({
         }}
       >
         {experiment.cover ? (
-          <Image
-            src={experiment.cover}
-            alt={experiment.title}
-            fill
-            sizes="(max-width: 768px) 100vw, 50vw"
-            className={experiment.contain ? "object-contain" : "object-cover"}
-          />
+          <div className="relative h-full w-full">
+            <Image
+              src={experiment.cover}
+              alt={experiment.title}
+              fill
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className={experiment.contain ? "object-contain" : "object-cover"}
+            />
+          </div>
         ) : (
           <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
             {imageLabel}

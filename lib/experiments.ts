@@ -15,7 +15,7 @@ export const experiments: Record<Locale, Experiment[]> = {
       caption:
         "A party planner for parents juggling guest lists, themes, vendors and timelines.",
       tags: ["Claude Code", "Live"],
-      cover: "/partypop.webp",
+      cover: "/partypop-preview.webp",
       contain: true,
     },
     {
@@ -31,7 +31,7 @@ export const experiments: Record<Locale, Experiment[]> = {
       caption:
         "Ein Party-Planer für Eltern, die Gästelisten, Themen, Dienstleister und Zeitpläne jonglieren.",
       tags: ["Claude Code", "Live"],
-      cover: "/partypop.webp",
+      cover: "/partypop-preview.webp",
       contain: true,
     },
     {

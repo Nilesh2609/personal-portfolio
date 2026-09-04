@@ -21,7 +21,7 @@ export const experiments: Record<Locale, Experiment[]> = {
     {
       title: "nileshai",
       caption:
-        "I built the terminal that answers as me, taking on a persona based on your role.",
+        "I built the terminal that answers as me, taking on a persona based on the role you pick.",
       tags: ["Side project", "Claude Code", "Live"],
       cover: "/cover-nileshai.webp",
     },
@@ -38,7 +38,7 @@ export const experiments: Record<Locale, Experiment[]> = {
     {
       title: "nileshai",
       caption:
-        "Ich habe das Terminal gebaut, das als ich antwortet — in einer Persona, die zu deiner Rolle passt.",
+        "Ich habe das Terminal gebaut, das als ich antwortet — in einer Persona, die zur Rolle passt, die du wählst.",
       tags: ["Nebenprojekt", "Claude Code", "Live"],
       cover: "/cover-nileshai.webp",
     },

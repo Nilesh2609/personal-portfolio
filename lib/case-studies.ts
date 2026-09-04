@@ -6,6 +6,7 @@ export interface CaseStudy {
   title: string;
   oneLiner: string;
   tags: string[];
+  cover?: string;
   viewed: boolean;
   problem: string;
   approach: string;
@@ -29,6 +30,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       oneLiner:
         "A dated hotel site rebuilt around how guests actually decide to book direct.",
       tags: ["0→1", "Booking flow", "Handed off"],
+      cover: "/hotel-rennschuh.webp",
       viewed: true,
       problem:
         "The hotel's website looked visually outdated and was failing to turn visitors into direct bookings. The path to booking didn't match how guests actually make the decision.",
@@ -93,6 +95,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       oneLiner:
         "Eine veraltete Hotelseite, neu gebaut entlang der tatsächlichen Entscheidung zur Direktbuchung.",
       tags: ["0→1", "Buchungsstrecke", "Übergeben"],
+      cover: "/hotel-rennschuh.webp",
       viewed: true,
       problem:
         "Die Website des Hotels wirkte veraltet und verwandelte Besucher kaum in Direktbuchungen. Der Weg zur Buchung passte nicht dazu, wie Gäste tatsächlich entscheiden.",

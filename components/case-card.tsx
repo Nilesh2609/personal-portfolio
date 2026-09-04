@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import { Seal } from "@/components/ink/seal";
@@ -33,15 +34,27 @@ export function CaseCard({
       }}
     >
       <div
-        className="bg-slot relative flex aspect-3/2 items-center justify-center"
+        className="bg-slot relative flex aspect-3/2 items-center justify-center overflow-hidden"
         style={{
-          backgroundImage:
-            "repeating-linear-gradient(135deg, rgba(28,25,23,.07) 0 1px, transparent 1px 9px)",
+          backgroundImage: caseStudy.cover
+            ? undefined
+            : "repeating-linear-gradient(135deg, rgba(28,25,23,.07) 0 1px, transparent 1px 9px)",
         }}
       >
-        <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
-          {imageLabel}
-        </span>
+        {caseStudy.cover ? (
+          <Image
+            src={caseStudy.cover}
+            alt={caseStudy.title}
+            fill
+            sizes="(max-width: 768px) 100vw, 50vw"
+            className="object-cover"
+            priority={index === 0}
+          />
+        ) : (
+          <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
+            {imageLabel}
+          </span>
+        )}
         {caseStudy.viewed && (
           <span className="absolute top-3.5 right-3.5">
             <Seal size={11} rotate={-7} />

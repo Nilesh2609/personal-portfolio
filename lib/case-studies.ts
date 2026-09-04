@@ -42,7 +42,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
     },
     {
       slug: "leadflo",
-      meta: "Product",
+      meta: "In-house product",
       title: "LeadFlo",
       oneLiner:
         "Five disconnected sales tools folded into a single workspace.",
@@ -59,7 +59,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
     },
     {
       slug: "tam-calculator",
-      meta: "Product",
+      meta: "In-house product",
       title: "TAM Calculator",
       oneLiner: "Market sizing moved out of spreadsheets nobody trusted.",
       tags: ["Market sizing", "Research", "Shipped"],
@@ -110,7 +110,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
     },
     {
       slug: "leadflo",
-      meta: "Produkt",
+      meta: "Internes Produkt",
       title: "LeadFlo",
       oneLiner:
         "Fünf getrennte Vertriebstools in einem Arbeitsbereich zusammengeführt.",
@@ -127,7 +127,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
     },
     {
       slug: "tam-calculator",
-      meta: "Produkt",
+      meta: "Internes Produkt",
       title: "TAM Calculator",
       oneLiner:
         "Marktdimensionierung raus aus Tabellen, denen niemand traute.",

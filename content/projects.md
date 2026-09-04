@@ -27,7 +27,7 @@ journey.
 
 ### 2. LeadFlo — Sales Workflow Redesign
 **Type:** UI/UX Design · B2B SaaS
-**Timeline:** December 2024 – June 2025 (7 months)
+**Timeline:** December 2023 – June 2024 (7 months)
 **Role:** UI/UX Designer
 **Team:** Product Directors, Product Manager, Delivery Manager,
 Frontend & Backend Engineers, Data Analyst, QA

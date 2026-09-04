@@ -146,6 +146,11 @@ export const dictionary: Dictionary = {
     fallback:
       "Beim Zugriff auf meine Notizen ist etwas schiefgelaufen. Versuch es gleich noch einmal — oder schreib mir, dann antworte ich selbst.",
     exportChat: "Chat exportieren",
+    exportChatMark: {
+      text: "Chat exportieren",
+      width: 145,
+      viewBoxWidth: 207,
+    } as BrushText,
     exportHeading: "Chat mit Nilesh Suvarna",
     disclaimer:
       "Antworten stammen aus meinen eigenen Notizen — er sagt es, wenn er etwas nicht weiß",

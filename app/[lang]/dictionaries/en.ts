@@ -140,6 +140,11 @@ export const dictionary = {
     fallback:
       "Something went wrong reaching my notes. Try again in a moment — or email me and I'll answer myself.",
     exportChat: "Export chat",
+    exportChatMark: {
+      text: "Export chat",
+      width: 106,
+      viewBoxWidth: 151,
+    } as BrushText,
     exportHeading: "Chat with Nilesh Suvarna",
     disclaimer:
       "Answers come from my own notes — it will say so when it doesn't know",

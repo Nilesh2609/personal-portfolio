@@ -60,6 +60,7 @@ export function BracketLink({
   armHeight = 28,
   shift = 5,
   gap = "gap-2",
+  disabled = false,
 }: {
   href?: string;
   onClick?: () => void;
@@ -71,16 +72,18 @@ export function BracketLink({
   armHeight?: number;
   shift?: number;
   gap?: string;
+  disabled?: boolean;
 }) {
   const [hot, setHot] = useState(false);
   const shared = {
-    onMouseEnter: () => setHot(true),
+    onMouseEnter: () => !disabled && setHot(true),
     onMouseLeave: () => setHot(false),
-    onFocus: () => setHot(true),
+    onFocus: () => !disabled && setHot(true),
     onBlur: () => setHot(false),
     className: cn(
       "inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap",
       gap,
+      disabled && "pointer-events-none opacity-40",
     ),
   };
   const inner = (
@@ -122,7 +125,7 @@ export function BracketLink({
       {inner}
     </Link>
   ) : (
-    <button type="button" onClick={onClick} {...shared}>
+    <button type="button" onClick={onClick} disabled={disabled} {...shared}>
       {inner}
     </button>
   );

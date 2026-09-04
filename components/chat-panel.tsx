@@ -5,8 +5,9 @@ import { cn } from "@/lib/utils";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { Seal } from "@/components/ink/seal";
 import { TornEdge } from "@/components/ink/torn-edge";
+import { BracketLink } from "@/components/ink/bracket-link";
 import { PAPER_SHADOW } from "@/lib/constants";
-import type { Locale } from "@/lib/i18n";
+import type { BrushText, Locale } from "@/lib/i18n";
 
 type Message = { role: "bot" | "you"; text: string };
 
@@ -21,6 +22,7 @@ export type ChatCopy = {
   fallback: string;
   disclaimer: string;
   exportChat: string;
+  exportChatMark: BrushText;
   exportHeading: string;
 };
 
@@ -278,24 +280,18 @@ export function ChatPanel({
         </form>
       </div>
 
-      <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
-        <span className="text-taupe-text text-center font-mono text-[11px] tracking-[.08em]">
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+        <span className="text-taupe-text font-mono text-[11px] tracking-[.08em]">
           {copy.disclaimer}
         </span>
-        <button
-          key={started ? "on" : "off"}
-          type="button"
+        <BracketLink
+          label={copy.exportChat}
+          labelMark={copy.exportChatMark}
+          markScale={0.85}
           onClick={download}
           disabled={!started}
-          className={cn(
-            "font-mono text-[11px] tracking-[.08em] underline-offset-4",
-            started
-              ? "text-terracotta-text hover:text-seal hover:underline"
-              : "text-taupe pointer-events-none opacity-50",
-          )}
-        >
-          {copy.exportChat}
-        </button>
+          shift={4}
+        />
       </div>
     </>
   );

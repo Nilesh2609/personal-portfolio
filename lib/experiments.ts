@@ -12,14 +12,14 @@ export const experiments: Record<Locale, Experiment[]> = {
     {
       title: "Partypop",
       caption:
-        "A party planner for parents juggling guest lists, themes, vendors and timelines.",
+        "I built a party planner that turns ten questions into a full plan — checklist, shopping list, vendors — in under a minute.",
       tags: ["Claude Code", "Live"],
       cover: "/cover-partypop.webp",
     },
     {
       title: "nileshai",
       caption:
-        "An AI terminal that answers from a markdown knowledge base — the same one behind this site’s chatbot.",
+        "I built the terminal that answers as me, and the same markdown knowledge base now feeds this site's chatbot.",
       tags: ["AI", "Claude Code", "Live"],
       cover: "/cover-nileshai.webp",
     },
@@ -28,14 +28,14 @@ export const experiments: Record<Locale, Experiment[]> = {
     {
       title: "Partypop",
       caption:
-        "Ein Party-Planer für Eltern, die Gästelisten, Themen, Dienstleister und Zeitpläne jonglieren.",
+        "Ich habe einen Party-Planer gebaut, der aus zehn Fragen in unter einer Minute einen kompletten Plan macht — Checkliste, Einkaufsliste, Dienstleister.",
       tags: ["Claude Code", "Live"],
       cover: "/cover-partypop.webp",
     },
     {
       title: "nileshai",
       caption:
-        "Ein KI-Terminal, das aus einer Markdown-Wissensbasis antwortet — derselben, die den Chatbot dieser Seite speist.",
+        "Ich habe das Terminal gebaut, das als ich antwortet — dieselbe Markdown-Wissensbasis speist jetzt den Chatbot dieser Seite.",
       tags: ["KI", "Claude Code", "Live"],
       cover: "/cover-nileshai.webp",
     },

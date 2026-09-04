@@ -28,7 +28,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "Working student",
       title: "Hotel Rennschuh",
       oneLiner:
-        "A dated hotel site rebuilt around how guests actually decide to book direct.",
+        "I rebuilt a 100-room hotel's booking journey around how guests actually decide, growing direct bookings 36%.",
       tags: ["0→1", "Booking flow", "Handed off"],
       cover: "/cover-hotel-rennschuh.webp",
       viewed: true,
@@ -37,7 +37,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       approach:
         "Competitive research, market research and gap analysis to find where the experience broke down, then a read of the booking data behind it. That became a new navigation model and an end-to-end redesign of the booking journey, checked with hotel staff so it stayed operationally realistic.",
       outcome:
-        "NPS consistently above 50, handed off to developers. The work extended into my master's thesis on GDPR compliance and tracking tools.",
+        "Direct online bookings up 36% and NPS consistently above 50, handed off to developers. The work extended into my master's thesis on GDPR compliance and tracking tools.",
       metric: "NPS consistently above 50",
     },
     {
@@ -45,7 +45,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "In-house product",
       title: "LeadFlo",
       oneLiner:
-        "Five disconnected sales tools folded into a single workspace.",
+        "I folded five disconnected sales tools into one workspace, cutting campaign setup 35% for the BDRs living in them.",
       tags: ["Sales workflow", "Design system", "Shipped"],
       cover: "/cover-leadflo.webp",
       viewed: false,
@@ -61,7 +61,8 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       slug: "tam-calculator",
       meta: "In-house product",
       title: "TAM Calculator",
-      oneLiner: "Market sizing moved out of spreadsheets nobody trusted.",
+      oneLiner:
+        "I moved market sizing out of spreadsheets nobody trusted, giving PMs and finance numbers they could defend in a board review.",
       tags: ["Market sizing", "Research", "Shipped"],
       cover: "/cover-tam-calculator.webp",
       viewed: false,
@@ -77,7 +78,8 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       slug: "nileshai",
       meta: "Side project",
       title: "nileshai",
-      oneLiner: "A portfolio you can talk to, built as a terminal.",
+      oneLiner:
+        "I built the terminal that answers as me, and the same markdown knowledge base now feeds this site's chatbot.",
       tags: ["0→1", "AI", "Live"],
       cover: "/cover-nileshai.webp",
       viewed: false,
@@ -96,7 +98,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "Werkstudent",
       title: "Hotel Rennschuh",
       oneLiner:
-        "Eine veraltete Hotelseite, neu gebaut entlang der tatsächlichen Entscheidung zur Direktbuchung.",
+        "Ich habe die Buchungsstrecke eines 100-Zimmer-Hotels daran ausgerichtet, wie Gäste tatsächlich entscheiden, und die Direktbuchungen um 36 % gesteigert.",
       tags: ["0→1", "Buchungsstrecke", "Übergeben"],
       cover: "/cover-hotel-rennschuh.webp",
       viewed: true,
@@ -105,7 +107,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       approach:
         "Wettbewerbs- und Marktrecherche sowie eine Gap-Analyse, um zu finden, wo die Erfahrung bricht, dazu eine Auswertung der Buchungsdaten. Daraus entstand ein neues Navigationsmodell und eine durchgängig neu gestaltete Buchungsstrecke — abgestimmt mit dem Hotelteam, damit sie im Alltag tragfähig bleibt.",
       outcome:
-        "NPS dauerhaft über 50, Übergabe an die Entwicklung abgeschlossen. Die Arbeit mündete in meine Masterarbeit zu DSGVO-Konformität und Tracking-Tools.",
+        "36 % mehr Direktbuchungen und NPS dauerhaft über 50, Übergabe an die Entwicklung abgeschlossen. Die Arbeit mündete in meine Masterarbeit zu DSGVO-Konformität und Tracking-Tools.",
       metric: "NPS dauerhaft über 50",
     },
     {
@@ -113,7 +115,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "Internes Produkt",
       title: "LeadFlo",
       oneLiner:
-        "Fünf getrennte Vertriebstools in einem Arbeitsbereich zusammengeführt.",
+        "Ich habe fünf getrennte Vertriebstools zu einem Arbeitsbereich zusammengeführt und die Kampagnenerstellung für BDRs um 35 % beschleunigt.",
       tags: ["Vertriebsprozess", "Designsystem", "Veröffentlicht"],
       cover: "/cover-leadflo.webp",
       viewed: false,
@@ -130,7 +132,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "Internes Produkt",
       title: "TAM Calculator",
       oneLiner:
-        "Marktdimensionierung raus aus Tabellen, denen niemand traute.",
+        "Ich habe die Marktdimensionierung aus Tabellen geholt, denen niemand traute, und PMs und Finance Zahlen gegeben, die im Board-Review standhalten.",
       tags: ["Marktdimensionierung", "Nutzerforschung", "Veröffentlicht"],
       cover: "/cover-tam-calculator.webp",
       viewed: false,
@@ -146,7 +148,8 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       slug: "nileshai",
       meta: "Nebenprojekt",
       title: "nileshai",
-      oneLiner: "Ein Portfolio zum Sprechen, gebaut als Terminal.",
+      oneLiner:
+        "Ich habe das Terminal gebaut, das als ich antwortet — dieselbe Markdown-Wissensbasis speist jetzt den Chatbot dieser Seite.",
       tags: ["0→1", "KI", "Live"],
       cover: "/cover-nileshai.webp",
       viewed: false,

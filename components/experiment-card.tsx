@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { cn } from "@/lib/utils";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import { CARD_TILTS, PAPER_SHADOW } from "@/lib/constants";
 import type { Experiment } from "@/lib/experiments";
@@ -29,10 +28,7 @@ export function ExperimentCard({
       }}
     >
       <div
-        className={cn(
-          "bg-slot relative flex aspect-3/2 items-center justify-center overflow-hidden",
-          experiment.contain && "p-4 sm:p-5",
-        )}
+        className="bg-slot relative flex aspect-3/2 items-center justify-center overflow-hidden"
         style={{
           backgroundImage: experiment.cover
             ? undefined
@@ -40,15 +36,14 @@ export function ExperimentCard({
         }}
       >
         {experiment.cover ? (
-          <div className="relative h-full w-full">
-            <Image
-              src={experiment.cover}
-              alt={experiment.title}
-              fill
-              sizes="(max-width: 768px) 100vw, 50vw"
-              className={experiment.contain ? "object-contain" : "object-cover"}
-            />
-          </div>
+          <Image
+            src={experiment.cover}
+            alt={experiment.title}
+            fill
+            sizes="(max-width: 768px) 100vw, 50vw"
+            className="object-cover"
+            priority={index === 0}
+          />
         ) : (
           <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
             {imageLabel}

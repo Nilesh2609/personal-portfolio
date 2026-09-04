@@ -47,3 +47,7 @@ next-env.d.ts
 # claude code local settings
 .claude/settings.local.json
 .claude/skills/
+
+# figma cover exports (converted to webp in public/)
+design/covers/*
+!design/covers/README.md

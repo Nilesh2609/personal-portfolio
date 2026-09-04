@@ -77,6 +77,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       title: "nileshai",
       oneLiner: "A portfolio you can talk to, built as a terminal.",
       tags: ["0→1", "AI", "Live"],
+      cover: "/cover-nileshai.webp",
       viewed: false,
       problem:
         "Portfolio sites are passive. I wanted recruiters, collaborators and curious strangers to interrogate the work in conversation instead of scrolling past it.",
@@ -143,6 +144,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       title: "nileshai",
       oneLiner: "Ein Portfolio zum Sprechen, gebaut als Terminal.",
       tags: ["0→1", "KI", "Live"],
+      cover: "/cover-nileshai.webp",
       viewed: false,
       problem:
         "Portfolioseiten sind passiv. Ich wollte, dass Recruiter, Mitstreiter und neugierige Fremde die Arbeit im Gespräch befragen, statt daran vorbeizuscrollen.",

@@ -5,7 +5,6 @@ export interface Experiment {
   caption: string;
   tags: string[];
   cover?: string;
-  contain?: boolean;
 }
 
 export const experiments: Record<Locale, Experiment[]> = {
@@ -15,14 +14,14 @@ export const experiments: Record<Locale, Experiment[]> = {
       caption:
         "A party planner for parents juggling guest lists, themes, vendors and timelines.",
       tags: ["Claude Code", "Live"],
-      cover: "/partypop-preview.webp",
-      contain: true,
+      cover: "/cover-partypop.webp",
     },
     {
-      title: "Lorem ipsum 02",
+      title: "nileshai",
       caption:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed.",
-      tags: ["Lovable", "Prototype"],
+        "An AI terminal that answers from a markdown knowledge base — the same one behind this site’s chatbot.",
+      tags: ["AI", "Live"],
+      cover: "/cover-nileshai.webp",
     },
   ],
   de: [
@@ -31,14 +30,14 @@ export const experiments: Record<Locale, Experiment[]> = {
       caption:
         "Ein Party-Planer für Eltern, die Gästelisten, Themen, Dienstleister und Zeitpläne jonglieren.",
       tags: ["Claude Code", "Live"],
-      cover: "/partypop-preview.webp",
-      contain: true,
+      cover: "/cover-partypop.webp",
     },
     {
-      title: "Lorem ipsum 02",
+      title: "nileshai",
       caption:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed.",
-      tags: ["Lovable", "Prototyp"],
+        "Ein KI-Terminal, das aus einer Markdown-Wissensbasis antwortet — derselben, die den Chatbot dieser Seite speist.",
+      tags: ["KI", "Live"],
+      cover: "/cover-nileshai.webp",
     },
   ],
 };

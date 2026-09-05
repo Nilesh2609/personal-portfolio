@@ -29,8 +29,8 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "Working student",
       title: "Hotel Rennschuh",
       oneLiner:
-        "I rebuilt a 100-room hotel's booking journey around how guests actually decide, growing direct bookings 36%.",
-      highlight: "direct bookings 36%",
+        "I redesigned a local hotel's website and booking journey that consistently delivered NPS >50.",
+      highlight: "NPS >50",
       tags: ["0→1", "Booking flow", "Handed off"],
       cover: "/cover-hotel-rennschuh.webp",
       viewed: true,
@@ -47,8 +47,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "In-house product",
       title: "LeadFlo",
       oneLiner:
-        "I folded five disconnected sales tools into one workspace, cutting campaign setup 35% for the BDRs living in them.",
-      highlight: "campaign setup 35%",
+        "I designed LeadFlo, a single workspace so BDRs could stop tool-hopping and take a campaign from targeting to reporting in one place.",
       tags: ["Sales workflow", "Design system", "Shipped"],
       cover: "/cover-leadflo.webp",
       viewed: false,
@@ -65,7 +64,8 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "In-house product",
       title: "TAM Calculator",
       oneLiner:
-        "I moved market sizing out of spreadsheets nobody trusted, giving PMs and finance numbers they could defend in a board review.",
+        "I designed a calculator app for a data company that cuts data discovery from 4 weeks to under 1.",
+      highlight: "from 4 weeks to under 1",
       tags: ["Market sizing", "Research", "Shipped"],
       cover: "/cover-tam-calculator.webp",
       viewed: false,
@@ -101,8 +101,8 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "Werkstudent",
       title: "Hotel Rennschuh",
       oneLiner:
-        "Ich habe die Buchungsstrecke eines 100-Zimmer-Hotels daran ausgerichtet, wie Gäste tatsächlich entscheiden, und die Direktbuchungen um 36 % gesteigert.",
-      highlight: "die Direktbuchungen um 36 % gesteigert",
+        "Ich habe Website und Buchungsstrecke eines lokalen Hotels neu gestaltet — dauerhaft mit einem NPS über 50.",
+      highlight: "NPS über 50",
       tags: ["0→1", "Buchungsstrecke", "Übergeben"],
       cover: "/cover-hotel-rennschuh.webp",
       viewed: true,
@@ -119,8 +119,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "Internes Produkt",
       title: "LeadFlo",
       oneLiner:
-        "Ich habe fünf getrennte Vertriebstools zu einem Arbeitsbereich zusammengeführt und die Kampagnenerstellung für BDRs um 35 % beschleunigt.",
-      highlight: "um 35 % beschleunigt",
+        "Ich habe LeadFlo gestaltet, einen einzigen Arbeitsbereich, damit BDRs nicht mehr zwischen Tools springen und eine Kampagne von der Zielgruppe bis zum Reporting an einem Ort führen können.",
       tags: ["Vertriebsprozess", "Designsystem", "Veröffentlicht"],
       cover: "/cover-leadflo.webp",
       viewed: false,
@@ -137,7 +136,8 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "Internes Produkt",
       title: "TAM Calculator",
       oneLiner:
-        "Ich habe die Marktdimensionierung aus Tabellen geholt, denen niemand traute, und PMs und Finance Zahlen gegeben, die im Board-Review standhalten.",
+        "Ich habe eine Rechner-App für ein Datenunternehmen gestaltet, die die Datenrecherche von vier Wochen auf unter eine verkürzt.",
+      highlight: "von vier Wochen auf unter eine",
       tags: ["Marktdimensionierung", "Nutzerforschung", "Veröffentlicht"],
       cover: "/cover-tam-calculator.webp",
       viewed: false,

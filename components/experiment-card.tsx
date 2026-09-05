@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import { Statement } from "@/components/ink/statement";
-import { CARD_TILTS, PAPER_SHADOW } from "@/lib/constants";
+import { CARD_HOVER, CARD_TILTS, PAPER_SHADOW } from "@/lib/constants";
 import type { Experiment } from "@/lib/experiments";
 
 export function ExperimentCard({
@@ -17,6 +17,7 @@ export function ExperimentCard({
   index: number;
 }) {
   const [hot, setHot] = useState(false);
+  const tilt = CARD_TILTS[index % CARD_TILTS.length];
 
   return (
     <div
@@ -25,7 +26,9 @@ export function ExperimentCard({
       className="bg-paper flex flex-col"
       style={{
         filter: `url(#tornPlate) ${PAPER_SHADOW}`,
-        rotate: `${CARD_TILTS[index % CARD_TILTS.length]}deg`,
+        rotate: `${hot ? tilt * CARD_HOVER.settle : tilt}deg`,
+        translate: hot ? CARD_HOVER.rise : "0 0",
+        transition: CARD_HOVER.transition,
       }}
     >
       <div

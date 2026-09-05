@@ -6,7 +6,7 @@ import Link from "next/link";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import { Seal } from "@/components/ink/seal";
 import { Statement } from "@/components/ink/statement";
-import { CARD_TILTS, PAPER_SHADOW } from "@/lib/constants";
+import { CARD_HOVER, CARD_TILTS, PAPER_SHADOW } from "@/lib/constants";
 import type { CaseStudy } from "@/lib/case-studies";
 
 export function CaseCard({
@@ -19,6 +19,7 @@ export function CaseCard({
   index: number;
 }) {
   const [hot, setHot] = useState(false);
+  const tilt = CARD_TILTS[index % CARD_TILTS.length];
 
   return (
     <Link
@@ -30,7 +31,9 @@ export function CaseCard({
       className="bg-paper flex flex-col"
       style={{
         filter: `url(#tornPlate) ${PAPER_SHADOW}`,
-        rotate: `${CARD_TILTS[index % CARD_TILTS.length]}deg`,
+        rotate: `${hot ? tilt * CARD_HOVER.settle : tilt}deg`,
+        translate: hot ? CARD_HOVER.rise : "0 0",
+        transition: CARD_HOVER.transition,
       }}
     >
       <div

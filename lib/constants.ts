@@ -29,7 +29,6 @@ export const SPLASH_MARK_MS = 450;
 export const SPLASH_HOLD_MS = 1150;
 export const SPLASH_LIFT_MS = 500;
 
-
 export const COPY_FEEDBACK_MS = 1600;
 
 /** Dark at the touch line, faint beyond — paper resting on a page, not floating above it. */
@@ -38,3 +37,12 @@ export const PAPER_SHADOW =
 
 /** Five values so the pattern never lines up with a two- or four-column grid. */
 export const CARD_TILTS = [-1.3, 0.9, -0.5, 1.2, -0.9];
+
+/** Hovering a card reads as lifting the print: it straightens toward level and rises a hair. */
+export const CARD_HOVER = {
+  /** Fraction of the resting tilt kept while hovered. */
+  settle: 0.28,
+  rise: "0 -3px",
+  transition:
+    "rotate 320ms cubic-bezier(.22,.68,.14,1), translate 320ms cubic-bezier(.22,.68,.14,1)",
+} as const;

@@ -3,6 +3,7 @@ import { SiteShell } from "@/components/site-shell";
 import { PageTitle } from "@/components/page-title";
 import { ExperimentCard } from "@/components/experiment-card";
 import { experiments } from "@/lib/experiments";
+import { localePath } from "@/lib/i18n";
 import { getDictionary, getLocale } from "../dictionaries";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -32,6 +33,7 @@ export default async function Experiments() {
             experiment={experiment}
             imageLabel={dict.experiments.imageLabel}
             index={i}
+            href={localePath(locale, `/work/${experiment.slug}`)}
           />
         ))}
       </div>

@@ -155,6 +155,16 @@ export const dictionary = {
     problem: "Problem",
     approach: "Approach",
     outcome: "Outcome",
+    role: "Role",
+    team: "Team",
+    timeline: "Timeline",
+    skills: "Skills",
+    impact: "Impact",
+    overview: "Overview",
+    challenge: "The challenge",
+    process: "Process",
+    decisions: "Key decisions",
+    learnings: "What I learned",
   },
 
   comingSoon: {

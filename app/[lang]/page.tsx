@@ -4,7 +4,7 @@ import { CaseCard } from "@/components/case-card";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { LanguageSwitch } from "@/components/language-switch";
 import { LocalClock } from "@/components/local-clock";
-import { caseStudies } from "@/lib/case-studies";
+import { caseStudies, featuredSlugs } from "@/lib/case-studies";
 import { CLOCKS } from "@/lib/constants";
 import { getDictionary, getLocale } from "./dictionaries";
 
@@ -31,14 +31,20 @@ export default async function Home() {
           id="work"
           className="grid scroll-mt-24 grid-cols-1 gap-x-10 gap-y-16 md:scroll-mt-8 md:grid-cols-2"
         >
-          {caseStudies[locale].map((caseStudy, i) => (
-            <CaseCard
-              key={caseStudy.slug}
-              caseStudy={caseStudy}
-              imageLabel={dict.home.caseImage}
-              index={i}
-            />
-          ))}
+          {caseStudies[locale]
+            .filter((caseStudy) =>
+              featuredSlugs.includes(
+                caseStudy.slug as (typeof featuredSlugs)[number],
+              ),
+            )
+            .map((caseStudy, i) => (
+              <CaseCard
+                key={caseStudy.slug}
+                caseStudy={caseStudy}
+                imageLabel={dict.home.caseImage}
+                index={i}
+              />
+            ))}
         </div>
       </SiteShell>
     </>

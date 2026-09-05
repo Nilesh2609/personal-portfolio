@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import { Statement } from "@/components/ink/statement";
 import { CARD_HOVER, CARD_TILTS, PAPER_SHADOW } from "@/lib/constants";
@@ -11,18 +12,23 @@ export function ExperimentCard({
   experiment,
   imageLabel,
   index,
+  href,
 }: {
   experiment: Experiment;
   imageLabel: string;
   index: number;
+  href: string;
 }) {
   const [hot, setHot] = useState(false);
   const tilt = CARD_TILTS[index % CARD_TILTS.length];
 
   return (
-    <div
+    <Link
+      href={href}
       onMouseEnter={() => setHot(true)}
       onMouseLeave={() => setHot(false)}
+      onFocus={() => setHot(true)}
+      onBlur={() => setHot(false)}
       className="bg-paper flex flex-col"
       style={{
         filter: `url(#tornPlate) ${hot ? CARD_HOVER.shadow : PAPER_SHADOW}`,
@@ -78,6 +84,6 @@ export function ExperimentCard({
           ))}
         </div>
       </div>
-    </div>
+    </Link>
   );
 }

@@ -161,6 +161,16 @@ export const dictionary: Dictionary = {
     problem: "Problem",
     approach: "Vorgehen",
     outcome: "Ergebnis",
+    role: "Rolle",
+    team: "Team",
+    timeline: "Zeitraum",
+    skills: "Skills",
+    impact: "Wirkung",
+    overview: "Überblick",
+    challenge: "Die Herausforderung",
+    process: "Vorgehen",
+    decisions: "Zentrale Entscheidungen",
+    learnings: "Was ich gelernt habe",
   },
 
   comingSoon: {

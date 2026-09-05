@@ -83,7 +83,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       title: "nileshai",
       oneLiner:
         "I built the terminal that answers as me, taking on a persona based on the role you pick.",
-      tags: ["0→1", "AI", "Live"],
+      tags: ["Side project", "Claude Code", "Live"],
       cover: "/cover-nileshai.webp",
       viewed: false,
       problem:
@@ -155,7 +155,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       title: "nileshai",
       oneLiner:
         "Ich habe das Terminal gebaut, das als ich antwortet — in einer Persona, die zur Rolle passt, die du wählst.",
-      tags: ["0→1", "KI", "Live"],
+      tags: ["Nebenprojekt", "Claude Code", "Live"],
       cover: "/cover-nileshai.webp",
       viewed: false,
       problem:

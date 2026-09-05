@@ -1,6 +1,7 @@
 import { SplashScreen } from "@/components/splash-screen";
 import { SiteShell } from "@/components/site-shell";
 import { CaseCard } from "@/components/case-card";
+import { BrushRule } from "@/components/ink/brush-rule";
 import { LanguageSwitch } from "@/components/language-switch";
 import { LocalClock } from "@/components/local-clock";
 import { caseStudies } from "@/lib/case-studies";
@@ -14,12 +15,15 @@ export default async function Home() {
     <>
       <SplashScreen tagline={dict.profile.role} />
       <SiteShell currentIndex={0}>
-        <div className="hidden items-baseline justify-between gap-6 px-0.5 pt-1.5 md:flex">
+        <div className="hidden items-center gap-4 px-0.5 pt-1.5 md:flex">
           <LocalClock
             label={CLOCKS[0].label}
             timeZone={CLOCKS[0].timeZone}
-            className="text-taupe-text font-mono text-[11px] tracking-[.16em] uppercase"
+            className="text-taupe-text font-mono text-[11px] tracking-[.16em] whitespace-nowrap uppercase"
           />
+          <span className="text-ink flex-1 leading-none">
+            <BrushRule weight="heavy" />
+          </span>
           <LanguageSwitch />
         </div>
 

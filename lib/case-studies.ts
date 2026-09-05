@@ -47,7 +47,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "In-house product",
       title: "LeadFlo",
       oneLiner:
-        "I designed LeadFlo, a single workspace so BDRs could stop tool-hopping and take a campaign from targeting to reporting in one place.",
+        "I designed LeadFlo, a single workspace where BDRs take a campaign from targeting to reporting in one place.",
       tags: ["Sales workflow", "Design system", "Shipped"],
       cover: "/cover-leadflo.webp",
       viewed: false,
@@ -119,7 +119,7 @@ export const caseStudies: Record<Locale, CaseStudy[]> = {
       meta: "Internes Produkt",
       title: "LeadFlo",
       oneLiner:
-        "Ich habe LeadFlo gestaltet, einen einzigen Arbeitsbereich, damit BDRs nicht mehr zwischen Tools springen und eine Kampagne von der Zielgruppe bis zum Reporting an einem Ort führen können.",
+        "Ich habe LeadFlo gestaltet, einen einzigen Arbeitsbereich, in dem BDRs eine Kampagne von der Zielgruppe bis zum Reporting führen.",
       tags: ["Vertriebsprozess", "Designsystem", "Veröffentlicht"],
       cover: "/cover-leadflo.webp",
       viewed: false,

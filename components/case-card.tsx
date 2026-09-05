@@ -30,9 +30,10 @@ export function CaseCard({
       onBlur={() => setHot(false)}
       className="bg-paper flex flex-col"
       style={{
-        filter: `url(#tornPlate) ${PAPER_SHADOW}`,
+        filter: `url(#tornPlate) ${hot ? CARD_HOVER.shadow : PAPER_SHADOW}`,
         rotate: `${hot ? tilt * CARD_HOVER.settle : tilt}deg`,
         translate: hot ? CARD_HOVER.rise : "0 0",
+        scale: hot ? CARD_HOVER.scale : "1",
         transition: CARD_HOVER.transition,
       }}
     >

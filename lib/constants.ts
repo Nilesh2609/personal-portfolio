@@ -38,11 +38,15 @@ export const PAPER_SHADOW =
 /** Five values so the pattern never lines up with a two- or four-column grid. */
 export const CARD_TILTS = [-1.3, 0.9, -0.5, 1.2, -0.9];
 
-/** Hovering a card reads as lifting the print: it straightens toward level and rises a hair. */
+/** Hovering lifts the print off the page: it straightens, rises, and throws a longer shadow. */
 export const CARD_HOVER = {
-  /** Fraction of the resting tilt kept while hovered. */
-  settle: 0.28,
-  rise: "0 -3px",
+  /** Fraction of the resting tilt kept while hovered — not zero, so it never looks machine-set. */
+  settle: 0.15,
+  rise: "0 -6px",
+  scale: "1.015",
+  /** Same contact line as PAPER_SHADOW, thrown further because the sheet is off the page. */
+  shadow:
+    "drop-shadow(0 2px 2px rgba(28,25,23,.24)) drop-shadow(1px 5px 7px rgba(28,25,23,.12)) drop-shadow(2px 9px 15px rgba(28,25,23,.05))",
   transition:
-    "rotate 320ms cubic-bezier(.22,.68,.14,1), translate 320ms cubic-bezier(.22,.68,.14,1)",
+    "rotate 320ms cubic-bezier(.22,.68,.14,1), translate 320ms cubic-bezier(.22,.68,.14,1), scale 320ms cubic-bezier(.22,.68,.14,1), filter 320ms cubic-bezier(.22,.68,.14,1)",
 } as const;

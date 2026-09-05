@@ -24,7 +24,7 @@ export const dictionary = {
       "My work",
       "About me",
       "Experiments",
-      "Playground",
+      "Postcards",
       "Journal",
       "Chat with bot",
     ],
@@ -52,7 +52,7 @@ export const dictionary = {
       { text: "My work", width: 73, viewBoxWidth: 105 },
       { text: "About me", width: 80, viewBoxWidth: 115 },
       { text: "Experiments", width: 108, viewBoxWidth: 155 },
-      { text: "Playground", width: 90, viewBoxWidth: 129 },
+      { text: "Postcards", width: 84, viewBoxWidth: 121 },
       { text: "Journal", width: 63, viewBoxWidth: 91 },
       { text: "Chat with bot", width: 122, viewBoxWidth: 175 },
     ] as BrushText[],
@@ -101,11 +101,11 @@ export const dictionary = {
     imageLabel: "project image",
   },
 
-  playground: {
-    title: { text: "Playground", width: 132, viewBoxWidth: 215 } as BrushText,
+  postcards: {
+    title: { text: "Postcards", width: 124, viewBoxWidth: 201 } as BrushText,
     intro:
-      "Small experiments, unfinished ideas, and things built in a weekend — kept loose on purpose.",
-    status: "Building it out now",
+      "Postcards from everyone who has passed through — pick your city, sign it, and pin it to the wall.",
+    status: "The first postcards are being printed",
   },
 
   journal: {

@@ -25,7 +25,7 @@ export const dictionary: Dictionary = {
       "Meine Arbeit",
       "Über mich",
       "Experimente",
-      "Spielwiese",
+      "Postkarten",
       "Journal",
       "Mit Bot chatten",
     ],
@@ -57,7 +57,7 @@ export const dictionary: Dictionary = {
       { text: "Meine Arbeit", width: 112, viewBoxWidth: 161 },
       { text: "Über mich", width: 89, viewBoxWidth: 128 },
       { text: "Experimente", width: 109, viewBoxWidth: 156 },
-      { text: "Spielwiese", width: 88, viewBoxWidth: 127 },
+      { text: "Postkarten", width: 100, viewBoxWidth: 144 },
       { text: "Journal", width: 63, viewBoxWidth: 91 },
       { text: "Mit Bot chatten", width: 144, viewBoxWidth: 206 },
     ] as BrushText[],
@@ -106,11 +106,11 @@ export const dictionary: Dictionary = {
     imageLabel: "Projektbild",
   },
 
-  playground: {
-    title: { text: "Spielwiese", width: 132, viewBoxWidth: 215 } as BrushText,
+  postcards: {
+    title: { text: "Postkarten", width: 150, viewBoxWidth: 244 } as BrushText,
     intro:
-      "Kleine Experimente, unfertige Ideen und Dinge aus einem Wochenende — bewusst lose gehalten.",
-    status: "Wird gerade gebaut",
+      "Postkarten von allen, die hier vorbeigeschaut haben — Stadt wählen, unterschreiben, an die Wand hängen.",
+    status: "Die ersten Postkarten entstehen gerade",
   },
 
   journal: {

@@ -10,7 +10,7 @@ export const EXPLORE_PATHS = [
   "/#work",
   "/about",
   "/experiments",
-  "/playground",
+  "/postcards",
   "/journal",
   "/chat",
 ] as const;

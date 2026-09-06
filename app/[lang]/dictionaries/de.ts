@@ -61,11 +61,11 @@ export const dictionary: Dictionary = {
       { text: "Journal", width: 63, viewBoxWidth: 91 },
       { text: "Mit Bot chatten", width: 144, viewBoxWidth: 206 },
     ] as BrushText[],
-    copyLink: "Link kopieren",
+    copyLink: "Link zu diesem Portfolio kopieren",
     copyLinkMark: {
-      text: "Link kopieren",
-      width: 117,
-      viewBoxWidth: 168,
+      text: "Link zu diesem Portfolio kopieren",
+      width: 281,
+      viewBoxWidth: 404,
     } as BrushText,
     copied: "Kopiert",
     copiedMark: { text: "Kopiert", width: 66, viewBoxWidth: 95 } as BrushText,
@@ -171,6 +171,7 @@ export const dictionary: Dictionary = {
     process: "Vorgehen",
     decisions: "Zentrale Entscheidungen",
     learnings: "Was ich gelernt habe",
+    next: "Nächste Fallstudie",
   },
 
   comingSoon: {

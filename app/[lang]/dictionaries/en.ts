@@ -208,7 +208,7 @@ export const dictionary = {
     postLimited:
       "That's a few postcards already — you can send another in an hour.",
     wallEmpty: "No postcards on the wall yet.",
-    reviewNote: "It goes up on the wall once I've had a look at it.",
+    reviewNote: "It goes up on the wall straight away.",
     wallLabel: "On the wall",
     flipLabel: "Turn the postcard over",
   },

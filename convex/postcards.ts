@@ -21,6 +21,15 @@ export const RATE_LIMITED = "rate-limited";
 export const TOO_LONG = "too-long";
 
 /**
+ * Off by default: cards go straight to the wall. Set POSTCARD_MODERATION=on to
+ * hold new cards for review instead. The admin queue keeps working either way,
+ * so anything already published can still be taken down.
+ */
+function moderationOn() {
+  return process.env.POSTCARD_MODERATION === "on";
+}
+
+/**
  * approve, remove and listPending are reachable by anyone who knows the
  * deployment URL, and that URL ships to the browser — so they carry a secret.
  */
@@ -114,7 +123,9 @@ export const submit = mutation({
       message,
       signature: args.signature,
       paper: args.paper,
-      status: "pending",
+      // Decided here rather than passed in: submit is a public function, so a
+      // caller must never be able to publish itself.
+      status: moderationOn() ? "pending" : "approved",
       ipHash: args.ipHash,
     });
   },

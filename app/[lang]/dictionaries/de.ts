@@ -216,7 +216,7 @@ export const dictionary: Dictionary = {
     postLimited:
       "Das sind schon ein paar Postkarten — in einer Stunde geht die nächste.",
     wallEmpty: "Noch keine Postkarten an der Wand.",
-    reviewNote: "Sie kommt an die Wand, sobald ich sie gesehen habe.",
+    reviewNote: "Sie kommt sofort an die Wand.",
     wallLabel: "An der Wand",
     flipLabel: "Postkarte umdrehen",
   },

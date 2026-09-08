@@ -45,6 +45,7 @@ export type ComposerCopy = {
   post: string;
   posting: string;
   postFailed: string;
+  postLimited: string;
   reviewNote: string;
   wallLabel: string;
   wallEmpty: string;
@@ -131,7 +132,7 @@ export function PostcardComposer({
   const [step, setStep] = useState<"start" | "compose">("start");
   const [sending, setSending] = useState(false);
   const [missingCity, setMissingCity] = useState(false);
-  const [failed, setFailed] = useState(false);
+  const [failure, setFailure] = useState<"failed" | "limited" | null>(null);
   const cityRef = useRef<HTMLInputElement>(null);
   const padRef = useRef<HTMLDivElement>(null);
   const drawing = useRef(false);
@@ -183,7 +184,7 @@ export function PostcardComposer({
       return;
     }
     setSending(true);
-    setFailed(false);
+    setFailure(null);
     try {
       const res = await fetch("/api/postcards", {
         method: "POST",
@@ -196,9 +197,15 @@ export function PostcardComposer({
           paper,
         }),
       });
+      // Being throttled is not a glitch, so it must not read like one.
+      if (res.status === 429) {
+        setFailure("limited");
+        setSending(false);
+        return;
+      }
       if (!res.ok) throw new Error(String(res.status));
     } catch {
-      setFailed(true);
+      setFailure("failed");
       setSending(false);
       return;
     }
@@ -323,12 +330,12 @@ export function PostcardComposer({
               {copy.cityRequired}
             </span>
           )}
-          {failed && (
+          {failure && (
             <span
               role="alert"
               className="text-seal max-w-[42ch] font-mono text-[10px] leading-[1.6] tracking-[.06em]"
             >
-              {copy.postFailed}
+              {failure === "limited" ? copy.postLimited : copy.postFailed}
             </span>
           )}
           <span className="text-taupe-deep max-w-[42ch] font-mono text-[10px] leading-[1.6] tracking-[.06em]">

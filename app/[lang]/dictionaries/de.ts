@@ -213,6 +213,8 @@ export const dictionary: Dictionary = {
     post: "An die Wand hängen",
     posting: "Wird gesendet…",
     postFailed: "Das hat nicht geklappt. Versuch es gleich nochmal.",
+    postLimited:
+      "Das sind schon ein paar Postkarten — in einer Stunde geht die nächste.",
     wallEmpty: "Noch keine Postkarten an der Wand.",
     reviewNote: "Sie kommt an die Wand, sobald ich sie gesehen habe.",
     wallLabel: "An der Wand",

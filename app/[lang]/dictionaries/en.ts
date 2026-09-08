@@ -205,6 +205,8 @@ export const dictionary = {
     post: "Post it to the wall",
     posting: "Posting…",
     postFailed: "That did not send. Try again in a moment.",
+    postLimited:
+      "That's a few postcards already — you can send another in an hour.",
     wallEmpty: "No postcards on the wall yet.",
     reviewNote: "It goes up on the wall once I've had a look at it.",
     wallLabel: "On the wall",

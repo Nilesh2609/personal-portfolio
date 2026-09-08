@@ -50,3 +50,11 @@ export const CARD_HOVER = {
   transition:
     "rotate 320ms cubic-bezier(.22,.68,.14,1), translate 320ms cubic-bezier(.22,.68,.14,1), scale 320ms cubic-bezier(.22,.68,.14,1), filter 320ms cubic-bezier(.22,.68,.14,1)",
 } as const;
+
+/** Sections rise the same distance and on the same curve as the post-splash entrance. */
+export const REVEAL_MS = 500;
+export const REVEAL_EASING = "cubic-bezier(.2,.7,.2,1)";
+/** Held back a little so a section starts moving once it is properly in view. */
+export const REVEAL_MARGIN = "0px 0px -12% 0px";
+/** Staggers stacked items within a section without the sequence feeling slow. */
+export const REVEAL_STAGGER_MS = 70;

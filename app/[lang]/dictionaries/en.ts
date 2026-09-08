@@ -34,9 +34,18 @@ export const dictionary = {
       viewBoxWidth: 232,
     } as BrushText,
     logs: [
-      { kind: "Event", label: "Graduated M.Sc. UX Management & Design at PFH Göttingen" },
-      { kind: "Wrote", label: "Master's thesis on GDPR compliance in tracking tools" },
-      { kind: "News", label: "Open to product design roles across Germany and Europe" },
+      {
+        kind: "Event",
+        label: "Graduated M.Sc. UX Management & Design at PFH Göttingen",
+      },
+      {
+        kind: "Wrote",
+        label: "Master's thesis on GDPR compliance in tracking tools",
+      },
+      {
+        kind: "News",
+        label: "Open to product design roles across Germany and Europe",
+      },
     ],
     viewAll: "View all",
     viewAllMark: { text: "View all", width: 67, viewBoxWidth: 96 } as BrushText,
@@ -104,7 +113,7 @@ export const dictionary = {
   postcards: {
     title: { text: "Postcards", width: 124, viewBoxWidth: 201 } as BrushText,
     intro:
-      "Postcards from everyone who has passed through — pick your city, sign it, and pin it to the wall.",
+      "Postcards from everyone who has passed through. Let the world know you were here — pick your city, sign it, and pin it to the wall.",
     status: "The first postcards are being printed",
   },
 
@@ -166,6 +175,40 @@ export const dictionary = {
     decisions: "Key decisions",
     learnings: "What I learned",
     next: "Next case study",
+  },
+
+  postcardComposer: {
+    city: "Where you're writing from",
+    cityPlaceholder: "Hamburg",
+    name: "Signed",
+    namePlaceholder: "Your name",
+    reroll: "Again",
+    message: "Share a thought",
+    paper: "Paper",
+    papers: { aged: "Aged", airmail: "Airmail", paravion: "Par avion" },
+    signatureHint: "Sign on the card",
+    signaturePrompt: "Click or tap to sign",
+    clear: "Clear",
+    card: {
+      cityPlaceholder: "Hamburg",
+      namePlaceholder: "Your name",
+      cardLabel: "Postcard",
+      messageHeader: "This space for writing messages",
+      addressLabel: "Address",
+      postmarkLegend: "Par avion",
+      from: "From",
+    },
+    required: "required",
+    cityRequired: "Add where you're writing from before you post.",
+    signReminder: "Don't forget to sign before you post.",
+    start: "Create your postcard",
+    post: "Post it to the wall",
+    posting: "Posting…",
+    postFailed: "That did not send. Try again in a moment.",
+    wallEmpty: "No postcards on the wall yet.",
+    reviewNote: "It goes up on the wall once I've had a look at it.",
+    wallLabel: "On the wall",
+    flipLabel: "Turn the postcard over",
   },
 
   comingSoon: {

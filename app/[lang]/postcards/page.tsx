@@ -1,8 +1,14 @@
 import type { Metadata } from "next";
 import { SiteShell } from "@/components/site-shell";
 import { PageTitle } from "@/components/page-title";
-import { ComingSoon } from "@/components/coming-soon";
+import { PostcardComposer } from "@/components/postcard/composer";
+import type { PostcardData } from "@/components/postcard/postcard";
+import { listApproved } from "@/lib/postcard-store";
+import { stampDate } from "@/lib/postcards";
 import { getDictionary } from "../dictionaries";
+
+/** The wall reflects moderation decisions, so it is never served stale. */
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
   const dict = await getDictionary();
@@ -14,9 +20,23 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function Page() {
   const dict = await getDictionary();
+  const today = stampDate();
+  const stored = await listApproved();
+
+  /** Newest first, so the oldest card carries serial one. */
+  const approved: PostcardData[] = stored.map((card, i) => ({
+    message: card.message,
+    signature: card.signature,
+    name: card.name,
+    city: card.city,
+    paper: card.paper,
+    serial: stored.length - i,
+    date: stampDate(new Date(card.createdAt)),
+    status: "approved",
+  }));
 
   return (
-    <SiteShell currentIndex={3} contentClassName="gap-16">
+    <SiteShell currentIndex={3} contentClassName="gap-14">
       <div className="flex flex-col gap-3">
         <PageTitle title={dict.postcards.title} />
         <p className="text-ink-soft m-0 max-w-[52ch] text-base leading-[1.7] text-pretty">
@@ -24,7 +44,11 @@ export default async function Page() {
         </p>
       </div>
 
-      <ComingSoon heading={dict.comingSoon} status={dict.postcards.status} />
+      <PostcardComposer
+        copy={dict.postcardComposer}
+        today={today}
+        approved={approved}
+      />
     </SiteShell>
   );
 }

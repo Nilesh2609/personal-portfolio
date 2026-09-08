@@ -16,6 +16,8 @@
   --color-ink-soft: #4a423b;
   --color-taupe: #9c8e7e;
   --color-taupe-text: #776c60;
+  /* Clears 4.5:1 on every paper stock, including the aged one. */
+  --color-taupe-deep: #655a4f;
   --color-terracotta: #b07c63;
   --color-terracotta-text: #8f6450;
   --color-olive: #77785c;
@@ -158,6 +160,16 @@
 :root[data-splash="running"] body > main,
 :root[data-splash="running"] body > footer {
   animation: sp-enter 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) 1.15s both;
+}
+
+/* The card re-prints rather than snapping when the stock or picture changes. */
+@keyframes card-print {
+  from {
+    opacity: 0.45;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes sig-reveal {

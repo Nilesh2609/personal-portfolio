@@ -8,7 +8,8 @@ export const dictionary: Dictionary = {
     role: "Produktdesigner & Design Engineer",
     intro:
       "Angetrieben von der Leidenschaft, eine bessere Zukunft zu gestalten — ich glaube, Design schafft Kultur, Kultur prägt Werte, und Werte bestimmen unsere Zukunft.",
-    previously: "Zuletzt @Hotel Rennschuh GmbH — auf der Suche nach dem Nächsten",
+    previously:
+      "Zuletzt @Hotel Rennschuh GmbH — auf der Suche nach dem Nächsten",
   },
 
   contact: { email: "E-Mail", resume: "Lebenslauf", linkedin: "LinkedIn" },
@@ -35,9 +36,19 @@ export const dictionary: Dictionary = {
       viewBoxWidth: 232,
     } as BrushText,
     logs: [
-      { kind: "Event", label: "M.Sc. UX Management & Design an der PFH Göttingen abgeschlossen" },
-      { kind: "Text", label: "Masterarbeit zu DSGVO-Konformität in Tracking-Tools" },
-      { kind: "News", label: "Offen für Rollen im Produktdesign in Deutschland und Europa" },
+      {
+        kind: "Event",
+        label:
+          "M.Sc. UX Management & Design an der PFH Göttingen abgeschlossen",
+      },
+      {
+        kind: "Text",
+        label: "Masterarbeit zu DSGVO-Konformität in Tracking-Tools",
+      },
+      {
+        kind: "News",
+        label: "Offen für Rollen im Produktdesign in Deutschland und Europa",
+      },
     ],
     viewAll: "Alle ansehen",
     viewAllMark: {
@@ -109,7 +120,7 @@ export const dictionary: Dictionary = {
   postcards: {
     title: { text: "Postkarten", width: 150, viewBoxWidth: 244 } as BrushText,
     intro:
-      "Postkarten von allen, die hier vorbeigeschaut haben — Stadt wählen, unterschreiben, an die Wand hängen.",
+      "Postkarten von allen, die hier vorbeigeschaut haben. Zeig der Welt, dass du hier warst — Stadt wählen, unterschreiben, an die Wand hängen.",
     status: "Die ersten Postkarten entstehen gerade",
   },
 
@@ -172,6 +183,40 @@ export const dictionary: Dictionary = {
     decisions: "Zentrale Entscheidungen",
     learnings: "Was ich gelernt habe",
     next: "Nächste Fallstudie",
+  },
+
+  postcardComposer: {
+    city: "Von wo du schreibst",
+    cityPlaceholder: "Hamburg",
+    name: "Unterschrieben",
+    namePlaceholder: "Dein Name",
+    reroll: "Nochmal",
+    message: "Teile einen Gedanken",
+    paper: "Papier",
+    papers: { aged: "Vergilbt", airmail: "Luftpost", paravion: "Par avion" },
+    signatureHint: "Auf der Karte unterschrieben",
+    signaturePrompt: "Zum Unterschreiben tippen",
+    clear: "Löschen",
+    card: {
+      cityPlaceholder: "Hamburg",
+      namePlaceholder: "Dein Name",
+      cardLabel: "Postkarte",
+      messageHeader: "Dieser Raum für Mitteilungen",
+      addressLabel: "Anschrift",
+      postmarkLegend: "Par avion",
+      from: "Von",
+    },
+    required: "Pflichtfeld",
+    cityRequired: "Trag ein, von wo du schreibst, bevor du sie abschickst.",
+    signReminder: "Vergiss nicht zu unterschreiben, bevor du sie abschickst.",
+    start: "Postkarte schreiben",
+    post: "An die Wand hängen",
+    posting: "Wird gesendet…",
+    postFailed: "Das hat nicht geklappt. Versuch es gleich nochmal.",
+    wallEmpty: "Noch keine Postkarten an der Wand.",
+    reviewNote: "Sie kommt an die Wand, sobald ich sie gesehen habe.",
+    wallLabel: "An der Wand",
+    flipLabel: "Postkarte umdrehen",
   },
 
   comingSoon: {

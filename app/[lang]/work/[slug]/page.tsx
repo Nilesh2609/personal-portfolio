@@ -8,13 +8,24 @@ import { LanguageSwitch } from "@/components/language-switch";
 import { BracketLink } from "@/components/ink/bracket-link";
 import { SealStamp } from "@/components/ink/seal-stamp";
 import { PAPER_SHADOW } from "@/lib/constants";
-import { caseStudySlugs, getCaseStudy } from "@/lib/case-studies";
+import {
+  caseStudySlugs,
+  getCaseStudy,
+  getNextCaseStudy,
+} from "@/lib/case-studies";
 import type { Block } from "@/lib/case-studies";
+import {
+  caseStudyTemplateSlugs,
+  getCaseStudyTemplate,
+} from "@/lib/case-study-template";
+import { CaseStudyTemplateBody } from "@/components/case-study/template";
 import { localePath } from "@/lib/i18n";
 import { getDictionary, getLocale } from "../../dictionaries";
 
 export function generateStaticParams() {
-  return caseStudySlugs.map((slug) => ({ slug }));
+  return [...caseStudySlugs, ...caseStudyTemplateSlugs].map((slug) => ({
+    slug,
+  }));
 }
 
 export async function generateMetadata({
@@ -23,6 +34,8 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const [{ slug }, locale] = await Promise.all([params, getLocale()]);
+  const template = getCaseStudyTemplate(locale, slug);
+  if (template) return { title: template.hero?.headline };
   const caseStudy = getCaseStudy(locale, slug);
   if (!caseStudy) return {};
   return { title: caseStudy.title, description: caseStudy.oneLiner };
@@ -84,24 +97,39 @@ export default async function CaseStudyPage({
     getLocale(),
     getDictionary(),
   ]);
+  const w = dict.work;
+  const header = (
+    <div className="flex items-center justify-between gap-4">
+      <Link
+        href={localePath(locale, "/#work")}
+        className="text-seal font-mono text-[11px] tracking-[.16em] uppercase"
+      >
+        {w.back}
+      </Link>
+      <span className="hidden md:block">
+        <LanguageSwitch />
+      </span>
+    </div>
+  );
+
+  const template = getCaseStudyTemplate(locale, slug);
+  if (template) {
+    return (
+      <SiteShell currentIndex={0} contentClassName="gap-14">
+        {header}
+        <CaseStudyTemplateBody page={template} />
+      </SiteShell>
+    );
+  }
+
   const caseStudy = getCaseStudy(locale, slug);
   if (!caseStudy) notFound();
 
-  const w = dict.work;
+  const next = getNextCaseStudy(locale, slug);
 
   return (
     <SiteShell currentIndex={0} contentClassName="gap-12">
-      <div className="flex items-center justify-between gap-4">
-        <Link
-          href={localePath(locale, "/#work")}
-          className="text-seal font-mono text-[11px] tracking-[.16em] uppercase"
-        >
-          {w.back}
-        </Link>
-        <span className="hidden md:block">
-          <LanguageSwitch />
-        </span>
-      </div>
+      {header}
 
       <div className="flex flex-col gap-4">
         <div className="flex flex-wrap items-center gap-3">
@@ -183,6 +211,22 @@ export default async function CaseStudyPage({
           {caseStudy.closing}
         </p>
       )}
+
+      <section className="flex flex-col gap-3">
+        <SectionHeading label={w.next} weight="medium" />
+        <div className="flex max-w-[62ch] flex-col gap-2">
+          <span className="-ml-1 self-start">
+            <BracketLink
+              href={localePath(locale, `/work/${next.slug}`)}
+              label={next.title}
+              labelClassName="font-serif text-[23px] leading-[1.2]"
+            />
+          </span>
+          <span className="text-ink-soft text-base leading-[1.7] text-pretty">
+            {next.oneLiner}
+          </span>
+        </div>
+      </section>
     </SiteShell>
   );
 }

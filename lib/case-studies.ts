@@ -877,3 +877,10 @@ export function getCaseStudy(
 ): CaseStudy | undefined {
   return caseStudies[locale].find((cs) => cs.slug === slug);
 }
+
+/** The reading order onward. Partypop is not a target — it hands off to the first case study. */
+export function getNextCaseStudy(locale: Locale, slug: string): CaseStudy {
+  const index = featuredSlugs.indexOf(slug as (typeof featuredSlugs)[number]);
+  const next = featuredSlugs[(index + 1) % featuredSlugs.length];
+  return caseStudies[locale].find((cs) => cs.slug === next)!;
+}

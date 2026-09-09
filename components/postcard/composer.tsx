@@ -234,7 +234,7 @@ export function PostcardComposer({
   if (step === "start") {
     return (
       <div className="flex flex-col gap-14">
-        <div className="flex flex-col items-start">
+        <div className="flex flex-col items-end">
           <BracketLink
             label={copy.start}
             onClick={() => setStep("compose")}

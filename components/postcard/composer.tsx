@@ -220,7 +220,18 @@ export function PostcardComposer({
 
   const wall = (
     <section className="flex flex-col gap-8">
-      <SectionHeading label={copy.wallLabel} weight="medium" brush />
+      <SectionHeading
+        label={copy.wallLabel}
+        weight="medium"
+        brush
+        trailing={
+          <BracketLink
+            label={copy.start}
+            onClick={() => setStep("compose")}
+            shift={5}
+          />
+        }
+      />
       {approved.length ? (
         <Wall cards={approved} card={copy.card} flipLabel={copy.flipLabel} />
       ) : (
@@ -231,20 +242,7 @@ export function PostcardComposer({
     </section>
   );
 
-  if (step === "start") {
-    return (
-      <div className="flex flex-col gap-14">
-        <div className="flex flex-col items-end">
-          <BracketLink
-            label={copy.start}
-            onClick={() => setStep("compose")}
-            shift={5}
-          />
-        </div>
-        {wall}
-      </div>
-    );
-  }
+  if (step === "start") return wall;
 
   return (
     <div className="flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-14">

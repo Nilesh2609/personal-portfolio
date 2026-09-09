@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { BrushHeading } from "@/components/ink/brush-heading";
 import { BrushUnderline } from "@/components/ink/brush-underline";
+import { PAPER_SHADOW } from "@/lib/constants";
 import type { BrushText } from "@/lib/i18n";
 
 export function ExploreNav({
@@ -20,7 +21,8 @@ export function ExploreNav({
   return (
     <nav
       aria-label={heading.text}
-      className="bg-paper-deep flex flex-col gap-2.5 rounded-[14px] px-[18px] pt-5 pb-4 shadow-[inset_0_0_0_1px_rgba(28,25,23,.09)]"
+      className="bg-paper flex flex-col gap-2.5 px-5 pt-5 pb-4"
+      style={{ filter: `url(#tornPlate) ${PAPER_SHADOW}` }}
     >
       <span className="px-1.5">
         <BrushHeading
@@ -56,7 +58,9 @@ export function ExploreNav({
                 </span>
                 <span
                   className="min-w-0 flex-1 transition-transform"
-                  style={{ transform: active && !current ? "translateX(3px)" : "none" }}
+                  style={{
+                    transform: active && !current ? "translateX(3px)" : "none",
+                  }}
                 >
                   <span className="text-ink relative inline-block pb-1.5 text-[15px]">
                     {item.label}
@@ -70,7 +74,9 @@ export function ExploreNav({
                   aria-hidden="true"
                   className="font-mono text-[13px] transition-transform"
                   style={{
-                    color: active ? "var(--color-ink)" : "var(--color-taupe-text)",
+                    color: active
+                      ? "var(--color-ink)"
+                      : "var(--color-taupe-text)",
                     transform: active && !current ? "translateX(3px)" : "none",
                   }}
                 >

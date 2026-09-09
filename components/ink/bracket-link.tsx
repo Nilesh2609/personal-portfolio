@@ -49,6 +49,68 @@ function Arm({
   );
 }
 
+type MarkProps = {
+  hot: boolean;
+  label: string;
+  labelMark?: BrushText;
+  markScale?: number;
+  labelClassName?: string;
+  armWidth?: number;
+  armHeight?: number;
+  shift?: number;
+};
+
+/**
+ * The brackets and their label, without the interaction — for surfaces where
+ * a parent already carries the link and a nested anchor would be invalid.
+ * `hot` then comes from whatever the reader is actually hovering.
+ */
+export function BracketMark({
+  hot,
+  label,
+  labelMark,
+  markScale = 1,
+  labelClassName = "text-[14px] leading-[1.2]",
+  armWidth = 17,
+  armHeight = 28,
+  shift = 5,
+}: MarkProps) {
+  return (
+    <>
+      <Arm
+        hot={hot}
+        flip={false}
+        width={armWidth}
+        height={armHeight}
+        shift={shift}
+      />
+      {labelMark ? (
+        <BrushHeading
+          text={label}
+          width={
+            typeof labelMark.width === "number"
+              ? `calc(${labelMark.width * markScale}px * var(--bl-scale, 1))`
+              : labelMark.width
+          }
+          viewBoxWidth={labelMark.viewBoxWidth}
+          viewBoxY={12}
+          viewBoxHeight={40}
+          className="inline-block overflow-visible leading-none"
+        />
+      ) : (
+        <span className={labelClassName}>{label}</span>
+      )}
+      <Arm
+        hot={hot}
+        flip={true}
+        width={armWidth}
+        height={armHeight}
+        shift={shift}
+      />
+    </>
+  );
+}
+
 export function BracketLink({
   href,
   onClick,
@@ -87,38 +149,16 @@ export function BracketLink({
     ),
   };
   const inner = (
-    <>
-      <Arm
-        hot={hot}
-        flip={false}
-        width={armWidth}
-        height={armHeight}
-        shift={shift}
-      />
-      {labelMark ? (
-        <BrushHeading
-          text={label}
-          width={
-            typeof labelMark.width === "number"
-              ? `calc(${labelMark.width * markScale}px * var(--bl-scale, 1))`
-              : labelMark.width
-          }
-          viewBoxWidth={labelMark.viewBoxWidth}
-          viewBoxY={12}
-          viewBoxHeight={40}
-          className="inline-block overflow-visible leading-none"
-        />
-      ) : (
-        <span className={labelClassName}>{label}</span>
-      )}
-      <Arm
-        hot={hot}
-        flip={true}
-        width={armWidth}
-        height={armHeight}
-        shift={shift}
-      />
-    </>
+    <BracketMark
+      hot={hot}
+      label={label}
+      labelMark={labelMark}
+      markScale={markScale}
+      labelClassName={labelClassName}
+      armWidth={armWidth}
+      armHeight={armHeight}
+      shift={shift}
+    />
   );
   return href ? (
     <Link href={href} {...shared}>

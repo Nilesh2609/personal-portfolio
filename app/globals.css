@@ -15,13 +15,15 @@
   --color-ink: #1c1917;
   --color-ink-soft: #4a423b;
   --color-taupe: #9c8e7e;
-  --color-taupe-text: #776c60;
+  /* The readable variants: tuned to clear 4.5:1 on canvas and slot,
+     the stocks the page actually sits on, not just on paper. */
+  --color-taupe-text: #695f55;
   /* Clears 4.5:1 on every paper stock, including the aged one. */
   --color-taupe-deep: #655a4f;
   --color-terracotta: #b07c63;
-  --color-terracotta-text: #8f6450;
+  --color-terracotta-text: #7e5846;
   --color-olive: #77785c;
-  --color-olive-text: #6f7056;
+  --color-olive-text: #61624b;
   --color-seal: #9e3b2e;
   --color-slot: #e4daca;
   --color-plate: #eae1d1;

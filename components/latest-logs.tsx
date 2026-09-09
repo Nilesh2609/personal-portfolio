@@ -29,7 +29,7 @@ export function LatestLogs({
   return (
     <section
       aria-label={heading.text}
-      className="relative px-5 pt-5 pb-4 [--ink-mark:var(--color-terracotta)]"
+      className="relative px-5 pt-5 pb-4 [--ink-mark:var(--color-on-ink-mark)]"
       style={{ filter: PAPER_SHADOW }}
     >
       <TornEdge fill="var(--color-ink)" brush tip />
@@ -43,11 +43,11 @@ export function LatestLogs({
           <div className="flex flex-col gap-2 py-2.5">
             <span
               aria-hidden="true"
-              className="text-taupe font-mono text-[11px] leading-none tracking-[.4em]"
+              className="text-on-ink-muted font-mono text-[11px] leading-none tracking-[.4em]"
             >
               · · ·
             </span>
-            <p className="text-taupe m-0 text-sm leading-[1.45] text-pretty">
+            <p className="text-on-ink-soft m-0 text-sm leading-[1.45] text-pretty">
               {empty}
             </p>
           </div>
@@ -68,27 +68,27 @@ export function LatestLogs({
                     className="size-[5px] flex-none rounded-full transition-colors"
                     style={{
                       background: fresh
-                        ? "var(--color-terracotta)"
+                        ? "var(--color-on-ink-mark)"
                         : active
-                          ? "var(--color-paper)"
-                          : "var(--color-taupe)",
+                          ? "var(--color-on-ink)"
+                          : "var(--color-on-ink-muted)",
                     }}
                   />
                   <span
                     className="flex flex-1 items-baseline gap-2 transition-transform"
                     style={{ transform: active ? "translateX(3px)" : "none" }}
                   >
-                    <span className="text-taupe font-mono text-[10px] tracking-[.12em] uppercase">
+                    <span className="text-on-ink-muted font-mono text-[10px] tracking-[.12em] uppercase">
                       {log.kind}
                     </span>
-                    <span className="text-paper relative inline-block pb-1.5 text-sm leading-[1.35]">
+                    <span className="text-on-ink relative inline-block pb-1.5 text-sm leading-[1.35]">
                       {log.label}
                       <BrushUnderline
                         active={active || fresh}
                         color={
                           !active && fresh
                             ? "var(--color-olive)"
-                            : "var(--color-paper)"
+                            : "var(--color-on-ink)"
                         }
                       />
                     </span>

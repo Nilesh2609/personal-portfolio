@@ -28,6 +28,19 @@
   --color-slot: #e4daca;
   --color-plate: #eae1d1;
 
+  /* Black paper. Text steps down from paper rather than up from ink, so a dark
+     sheet keeps the same reading order as a light one. Ratios are against
+     --color-ink; seal red reaches only 2.6:1 on this stock, so the accent
+     here is terracotta. */
+  /* 15.7:1 — body and primary text */
+  --color-on-ink: var(--color-paper);
+  /* 12.8:1 — secondary text, and controls at rest */
+  --color-on-ink-soft: var(--color-slot);
+  /* 5.5:1 — small-caps meta labels, placeholders */
+  --color-on-ink-muted: var(--color-taupe);
+  /* 4.9:1 — accent marks and brackets */
+  --color-on-ink-mark: var(--color-terracotta);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);

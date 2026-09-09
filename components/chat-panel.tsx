@@ -6,7 +6,7 @@ import { BrushRule } from "@/components/ink/brush-rule";
 import { Seal } from "@/components/ink/seal";
 import { TornEdge } from "@/components/ink/torn-edge";
 import { BracketLink } from "@/components/ink/bracket-link";
-import { PAPER_SHADOW } from "@/lib/constants";
+import { INK_EDGE_OPACITY, PAPER_SHADOW } from "@/lib/constants";
 import type { BrushText, Locale } from "@/lib/i18n";
 
 type Message = { role: "bot" | "you"; text: string };
@@ -86,7 +86,8 @@ export function ChatPanel({
 
     const history = [
       ...messages.map((message) => ({
-        role: message.role === "you" ? ("user" as const) : ("assistant" as const),
+        role:
+          message.role === "you" ? ("user" as const) : ("assistant" as const),
         content: message.text,
       })),
       { role: "user" as const, content: question },
@@ -154,12 +155,12 @@ export function ChatPanel({
                     mine && "items-end self-end",
                   )}
                 >
-                  <span className="text-taupe flex items-center gap-1.5 font-mono text-[10px] tracking-[.14em] uppercase">
+                  <span className="text-on-ink-muted flex items-center gap-1.5 font-mono text-[10px] tracking-[.14em] uppercase">
                     {!mine && (
                       <Seal
                         size={9}
                         rotate={-7}
-                        color="var(--color-terracotta)"
+                        color="var(--color-on-ink-mark)"
                       />
                     )}
                     {mine ? copy.you : copy.bot}
@@ -177,7 +178,7 @@ export function ChatPanel({
                       </span>
                     </span>
                   ) : (
-                    <p className="text-paper m-0 text-[15px] leading-[1.6] text-pretty">
+                    <p className="text-on-ink m-0 text-[15px] leading-[1.6] text-pretty">
                       {message.text}
                     </p>
                   )}
@@ -187,8 +188,8 @@ export function ChatPanel({
 
             {thinking && (
               <div className="flex flex-col gap-1.5">
-                <span className="text-taupe flex items-center gap-1.5 font-mono text-[10px] tracking-[.14em] uppercase">
-                  <Seal size={9} rotate={-7} color="var(--color-terracotta)" />
+                <span className="text-on-ink-muted flex items-center gap-1.5 font-mono text-[10px] tracking-[.14em] uppercase">
+                  <Seal size={9} rotate={-7} color="var(--color-on-ink-mark)" />
                   {copy.bot}
                 </span>
                 <span
@@ -199,7 +200,7 @@ export function ChatPanel({
                   {[0, 1, 2].map((i) => (
                     <span
                       key={i}
-                      className="bg-taupe size-[5px] rounded-full"
+                      className="bg-on-ink-muted size-[5px] rounded-full"
                       style={{
                         animation: `chat-dot 1.1s ease-in-out ${i * 0.16}s infinite`,
                       }}
@@ -213,7 +214,7 @@ export function ChatPanel({
 
         {!started && (
           <div className="relative flex flex-col gap-2.5 px-6 pt-3 md:px-9">
-            <span className="text-taupe font-mono text-[10px] tracking-[.14em] uppercase">
+            <span className="text-on-ink-muted font-mono text-[10px] tracking-[.14em] uppercase">
               {copy.promptsLabel}
             </span>
             <div className="flex flex-col items-start gap-2">
@@ -228,12 +229,16 @@ export function ChatPanel({
                   style={{
                     transform: hot === i ? "translateX(3px)" : "none",
                     color:
-                      hot === i ? "var(--color-paper)" : "var(--color-slot)",
+                      hot === i
+                        ? "var(--color-on-ink)"
+                        : "var(--color-on-ink-soft)",
                   }}
                 >
                   <TornEdge
-                    stroke="var(--color-paper)"
-                    strokeOpacity={hot === i ? 0.75 : 0.42}
+                    stroke="var(--color-on-ink)"
+                    strokeOpacity={
+                      hot === i ? INK_EDGE_OPACITY.hot : INK_EDGE_OPACITY.rest
+                    }
                     filter="sheetEdgeSmall"
                   />
                   <span className="relative">{prompt}</span>
@@ -258,12 +263,14 @@ export function ChatPanel({
               onBlur={() => setFocused(false)}
               placeholder={copy.placeholder}
               aria-label={copy.placeholder}
-              className="text-paper placeholder:text-taupe w-full bg-transparent py-1 text-[15px] leading-[1.4] outline-none"
+              className="text-on-ink placeholder:text-on-ink-muted w-full bg-transparent py-1 text-[15px] leading-[1.4] outline-none"
             />
             <span
               className="leading-none transition-colors"
               style={{
-                color: focused ? "var(--color-paper)" : "var(--color-taupe)",
+                color: focused
+                  ? "var(--color-on-ink)"
+                  : "var(--color-on-ink-muted)",
               }}
             >
               <BrushRule weight="medium" />

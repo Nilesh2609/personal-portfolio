@@ -42,14 +42,14 @@ export function Signpost({
       >
         <TornEdge fill="var(--color-ink)" brush tip />
         <span className="relative flex max-w-[62ch] flex-col gap-2">
-          <span className="[--ink-mark:var(--color-terracotta)] -ml-1 inline-flex items-center gap-2 self-start py-1 text-[color:var(--ink-mark)]">
+          <span className="[--ink-mark:var(--color-on-ink-mark)] -ml-1 inline-flex items-center gap-2 self-start py-1 text-[color:var(--ink-mark)]">
             <BracketMark
               hot={hot}
               label={title}
               labelClassName="font-serif text-[23px] leading-[1.2]"
             />
           </span>
-          <span className="text-taupe text-base leading-[1.7] text-pretty">
+          <span className="text-on-ink-soft text-base leading-[1.7] text-pretty">
             {body}
           </span>
         </span>

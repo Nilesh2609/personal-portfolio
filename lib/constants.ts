@@ -60,3 +60,6 @@ export const REVEAL_EASING = "cubic-bezier(.2,.7,.2,1)";
 export const REVEAL_MARGIN = "0px 0px -12% 0px";
 /** Staggers stacked items within a section without the sequence feeling slow. */
 export const REVEAL_STAGGER_MS = 70;
+
+/** Torn-edge outlines on black paper: readable at rest, brighter under the cursor. */
+export const INK_EDGE_OPACITY = { rest: 0.42, hot: 0.75 } as const;

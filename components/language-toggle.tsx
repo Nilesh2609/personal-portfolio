@@ -3,7 +3,13 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { DEFAULT_LOCALE, LOCALES, type BrushText, type Locale } from "@/lib/i18n";
+import {
+  DEFAULT_LOCALE,
+  LOCALES,
+  stripLocale,
+  type BrushText,
+  type Locale,
+} from "@/lib/i18n";
 import { BrushHeading } from "@/components/ink/brush-heading";
 import { cn } from "@/lib/utils";
 
@@ -40,14 +46,6 @@ function Arm({
   );
 }
 
-function stripLocale(pathname: string): string {
-  for (const locale of LOCALES) {
-    if (pathname === `/${locale}`) return "/";
-    if (pathname.startsWith(`/${locale}/`)) return pathname.slice(locale.length + 1);
-  }
-  return pathname;
-}
-
 export function LanguageToggle({
   locale,
   labels,
@@ -72,12 +70,18 @@ export function LanguageToggle({
       aria-label={ariaLabel}
     >
       {LOCALES.map((code, i) => {
-        const href = code === DEFAULT_LOCALE ? bare : `/${code}${bare === "/" ? "" : bare}`;
+        const href =
+          code === DEFAULT_LOCALE
+            ? bare
+            : `/${code}${bare === "/" ? "" : bare}`;
         const selected = code === locale;
         return (
           <span
             key={code}
-            className={cn("inline-flex items-center", compact ? "gap-2" : "gap-4")}
+            className={cn(
+              "inline-flex items-center",
+              compact ? "gap-2" : "gap-4",
+            )}
           >
             {i > 0 && (
               <span

@@ -15,10 +15,13 @@ import { getDictionary, getLocale } from "@/app/[lang]/dictionaries";
 export async function SiteShell({
   currentIndex,
   contentClassName,
+  sidebar,
   children,
 }: {
   currentIndex: number;
   contentClassName?: string;
+  /** Replaces the desktop panels. The mobile menu keeps the site nav either way. */
+  sidebar?: ReactNode;
   children: ReactNode;
 }) {
   const [dict, locale] = await Promise.all([getDictionary(), getLocale()]);
@@ -68,7 +71,7 @@ export async function SiteShell({
       <main className="mx-auto w-full max-w-(--page-max) px-4 md:px-8">
         <div className="grid grid-cols-1 items-start gap-11 pt-6 pb-26 md:pt-8 lg:grid-cols-[340px_15px_1fr]">
           <div className="hidden flex-col gap-[46px] md:flex lg:sticky lg:top-8">
-            {panels}
+            {sidebar ?? panels}
           </div>
 
           <VerticalRule className="hidden lg:block" />

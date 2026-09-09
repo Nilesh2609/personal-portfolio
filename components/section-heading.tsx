@@ -18,7 +18,7 @@ export function SectionHeading({
       <span
         className={
           brush
-            ? "text-seal font-brush text-[19px] leading-none [filter:url(#brktRoughSmall)]"
+            ? "text-seal font-brush text-[24px] leading-none [filter:url(#brktRoughSmall)]"
             : "text-taupe-text font-mono text-[11px] tracking-[.16em] uppercase"
         }
       >

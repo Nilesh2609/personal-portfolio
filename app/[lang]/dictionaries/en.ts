@@ -149,7 +149,10 @@ export const dictionary = {
   },
 
   work: {
-    back: "← back to work",
+    back: "back to work",
+    contents: "On this page",
+    readAsk: "Want to read this case study in German?",
+    readAction: "Auf Deutsch lesen",
     problem: "Problem",
     approach: "Approach",
     outcome: "Outcome",

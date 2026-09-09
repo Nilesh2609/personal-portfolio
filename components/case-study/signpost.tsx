@@ -30,7 +30,7 @@ export function Signpost({
 
   return (
     <section className="flex flex-col gap-4">
-      <SectionHeading label={label} weight="medium" />
+      <SectionHeading label={label} weight="medium" brush />
       <Link
         href={href}
         onMouseEnter={() => setHot(true)}

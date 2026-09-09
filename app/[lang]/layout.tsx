@@ -21,7 +21,7 @@ const newsreader = Newsreader({
 const nunito = Nunito_Sans({
   variable: "--font-nunito",
   subsets: ["latin"],
-  weight: ["300", "400", "600"],
+  weight: ["300", "400", "600", "700"],
 });
 
 const dmMono = DM_Mono({

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { cn } from "@/lib/utils";
 import { REVEAL_EASING, REVEAL_MARGIN, REVEAL_MS } from "@/lib/constants";
 
 type Phase = "idle" | "armed" | "shown";
@@ -14,10 +15,12 @@ export function Reveal({
   children,
   delay = 0,
   className,
+  id,
 }: {
   children: ReactNode;
   delay?: number;
   className?: string;
+  id?: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const [phase, setPhase] = useState<Phase>("idle");
@@ -42,7 +45,8 @@ export function Reveal({
   return (
     <div
       ref={ref}
-      className={className}
+      id={id}
+      className={cn(id && "scroll-mt-10", className)}
       style={
         phase === "armed"
           ? { opacity: 0 }

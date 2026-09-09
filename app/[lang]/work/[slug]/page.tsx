@@ -18,8 +18,10 @@ import type { Block } from "@/lib/case-studies";
 import {
   caseStudyTemplateSlugs,
   getCaseStudyTemplate,
+  getContents,
 } from "@/lib/case-study-template";
 import { CaseStudyTemplateBody } from "@/components/case-study/template";
+import { CaseStudyRail } from "@/components/case-study/rail";
 import { localePath } from "@/lib/i18n";
 import { getDictionary, getLocale } from "../../dictionaries";
 
@@ -133,8 +135,25 @@ export default async function CaseStudyPage({
   const template = getCaseStudyTemplate(locale, slug);
   if (template) {
     return (
-      <SiteShell currentIndex={0} contentClassName="gap-14">
-        {header}
+      <SiteShell
+        currentIndex={0}
+        contentClassName="gap-14 md:pt-4"
+        sidebar={
+          <CaseStudyRail
+            locale={locale}
+            backHref={localePath(locale, "/#work")}
+            backLabel={w.back}
+            heading={w.contents}
+            items={getContents(template)}
+            ask={w.readAsk}
+            action={w.readAction}
+          />
+        }
+      >
+        {/* The rail carries the way back where it is shown; this is its stand-in. */}
+        <span className="-ml-1 self-start md:hidden">
+          <BracketLink href={localePath(locale, "/#work")} label={w.back} />
+        </span>
         <CaseStudyTemplateBody page={template} />
         {signposts}
       </SiteShell>

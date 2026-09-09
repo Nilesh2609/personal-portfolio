@@ -187,7 +187,7 @@ export const dictionary: Dictionary = {
     exploreLabel: "Bevor du gehst",
     exploreTitle: "Postkarten",
     exploreBody:
-      "Wähl deine Stadt, unterschreib sie und häng sie an die Wand — lass die Welt wissen, dass du hier warst.",
+      "Lass die Welt wissen, dass du hier warst — wähl deine Stadt, unterschreib sie und häng sie an die Wand.",
   },
 
   postcardComposer: {

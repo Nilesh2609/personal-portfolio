@@ -179,7 +179,7 @@ export const dictionary = {
     exploreLabel: "Before you go",
     exploreTitle: "Postcards",
     exploreBody:
-      "Pick your city, sign it, and pin it to the wall — let the world know you passed through.",
+      "Let the world know you passed through — pick your city, sign it, and pin it to the wall.",
   },
 
   postcardComposer: {

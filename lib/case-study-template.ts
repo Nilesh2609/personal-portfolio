@@ -288,9 +288,10 @@ export const placeholderTemplate: CaseStudyTemplate = {
  * until real content replaces it locale by locale. Structure is load-bearing
  * here: section counts and copy lengths match what the real page will carry,
  * so the layout being reviewed is the layout that ships.
+ * The cover is the one real asset each page keeps.
  */
-const hotelRennschuhLorem: CaseStudyTemplate = {
-  slug: "hotel-rennschuh",
+const loremCaseStudy = (slug: string, cover: string): CaseStudyTemplate => ({
+  slug,
   hero: {
     headline: "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do",
     chips: ["Lorem ipsum", "Dolor sit amet", "Consectetur", "Adipiscing"],
@@ -298,7 +299,7 @@ const hotelRennschuhLorem: CaseStudyTemplate = {
     media: {
       kind: "image",
       ratio: "3/2",
-      src: "/cover-hotel-rennschuh.webp",
+      src: cover,
       alt: "Lorem ipsum dolor sit amet",
     },
   },
@@ -480,11 +481,18 @@ const hotelRennschuhLorem: CaseStudyTemplate = {
     line: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
     signOff: "Lorem · ipsum dolor",
   },
-};
+});
+
+/** Every case study reads the same scaffold until real copy replaces it. */
+const loremCaseStudies = [
+  loremCaseStudy("hotel-rennschuh", "/cover-hotel-rennschuh.webp"),
+  loremCaseStudy("leadflo", "/cover-leadflo.webp"),
+  loremCaseStudy("tam-calculator", "/cover-tam-calculator.webp"),
+];
 
 export const caseStudyTemplates: Record<Locale, CaseStudyTemplate[]> = {
-  en: [placeholderTemplate, hotelRennschuhLorem],
-  de: [placeholderTemplate, hotelRennschuhLorem],
+  en: [placeholderTemplate, ...loremCaseStudies],
+  de: [placeholderTemplate, ...loremCaseStudies],
 };
 
 export function getCaseStudyTemplate(

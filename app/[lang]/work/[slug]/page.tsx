@@ -7,6 +7,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { LanguageSwitch } from "@/components/language-switch";
 import { BracketLink } from "@/components/ink/bracket-link";
 import { SealStamp } from "@/components/ink/seal-stamp";
+import { TornEdge } from "@/components/ink/torn-edge";
 import { PAPER_SHADOW } from "@/lib/constants";
 import {
   caseStudySlugs,
@@ -112,20 +113,27 @@ export default async function CaseStudyPage({
   );
 
   const next = getNextCaseStudy(locale, slug);
+  /** The black sheet the chat sits on, cut down to a footer. */
   const nextUp = (
-    <section className="flex flex-col gap-3">
-      <SectionHeading label={w.next} weight="medium" />
-      <div className="flex max-w-[62ch] flex-col gap-2">
-        <span className="-ml-1 self-start">
-          <BracketLink
-            href={localePath(locale, `/work/${next.slug}`)}
-            label={next.title}
-            labelClassName="font-serif text-[23px] leading-[1.2]"
-          />
-        </span>
-        <span className="text-ink-soft text-base leading-[1.7] text-pretty">
-          {next.oneLiner}
-        </span>
+    <section
+      className="relative flex flex-col px-6 py-7 md:px-9 md:py-8"
+      style={{ filter: PAPER_SHADOW }}
+    >
+      <TornEdge fill="var(--color-ink)" brush tip />
+      <div className="relative flex flex-col gap-4">
+        <SectionHeading label={w.next} weight="medium" tone="paper" />
+        <div className="flex max-w-[62ch] flex-col gap-2">
+          <span className="-ml-1 self-start [--ink-mark:var(--color-terracotta)]">
+            <BracketLink
+              href={localePath(locale, `/work/${next.slug}`)}
+              label={next.title}
+              labelClassName="font-serif text-[23px] leading-[1.2]"
+            />
+          </span>
+          <span className="text-taupe text-base leading-[1.7] text-pretty">
+            {next.oneLiner}
+          </span>
+        </div>
       </div>
     </section>
   );

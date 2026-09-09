@@ -11,12 +11,15 @@ import type { BrushText } from "@/lib/i18n";
 export function LatestLogs({
   heading,
   logs,
+  empty,
   viewAll,
   viewAllMark,
   viewAllHref,
 }: {
   heading: BrushText;
   logs: { kind: string; label: string }[];
+  /** Required, so an empty log can never render as a blank sheet. */
+  empty: string;
   viewAll: string;
   viewAllMark: BrushText;
   viewAllHref: string;
@@ -36,51 +39,65 @@ export function LatestLogs({
           width={heading.width}
           viewBoxWidth={heading.viewBoxWidth}
         />
-        <ul className="flex flex-col gap-px">
-          {logs.map((log, i) => {
-            const active = hot === i;
-            const fresh = i === 0;
-            return (
-              <li
-                key={log.label}
-                onMouseEnter={() => setHot(i)}
-                onMouseLeave={() => setHot((v) => (v === i ? -1 : v))}
-                className="flex items-center gap-3 py-2.5"
-              >
-                <span
-                  aria-hidden="true"
-                  className="size-[5px] flex-none rounded-full transition-colors"
-                  style={{
-                    background: fresh
-                      ? "var(--color-terracotta)"
-                      : active
-                        ? "var(--color-paper)"
-                        : "var(--color-taupe)",
-                  }}
-                />
-                <span
-                  className="flex flex-1 items-baseline gap-2 transition-transform"
-                  style={{ transform: active ? "translateX(3px)" : "none" }}
+        {logs.length === 0 ? (
+          <div className="flex flex-col gap-2 py-2.5">
+            <span
+              aria-hidden="true"
+              className="text-taupe font-mono text-[11px] leading-none tracking-[.4em]"
+            >
+              · · ·
+            </span>
+            <p className="text-taupe m-0 text-sm leading-[1.45] text-pretty">
+              {empty}
+            </p>
+          </div>
+        ) : (
+          <ul className="flex flex-col gap-px">
+            {logs.map((log, i) => {
+              const active = hot === i;
+              const fresh = i === 0;
+              return (
+                <li
+                  key={log.label}
+                  onMouseEnter={() => setHot(i)}
+                  onMouseLeave={() => setHot((v) => (v === i ? -1 : v))}
+                  className="flex items-center gap-3 py-2.5"
                 >
-                  <span className="text-taupe font-mono text-[10px] tracking-[.12em] uppercase">
-                    {log.kind}
+                  <span
+                    aria-hidden="true"
+                    className="size-[5px] flex-none rounded-full transition-colors"
+                    style={{
+                      background: fresh
+                        ? "var(--color-terracotta)"
+                        : active
+                          ? "var(--color-paper)"
+                          : "var(--color-taupe)",
+                    }}
+                  />
+                  <span
+                    className="flex flex-1 items-baseline gap-2 transition-transform"
+                    style={{ transform: active ? "translateX(3px)" : "none" }}
+                  >
+                    <span className="text-taupe font-mono text-[10px] tracking-[.12em] uppercase">
+                      {log.kind}
+                    </span>
+                    <span className="text-paper relative inline-block pb-1.5 text-sm leading-[1.35]">
+                      {log.label}
+                      <BrushUnderline
+                        active={active || fresh}
+                        color={
+                          !active && fresh
+                            ? "var(--color-olive)"
+                            : "var(--color-paper)"
+                        }
+                      />
+                    </span>
                   </span>
-                  <span className="text-paper relative inline-block pb-1.5 text-sm leading-[1.35]">
-                    {log.label}
-                    <BrushUnderline
-                      active={active || fresh}
-                      color={
-                        !active && fresh
-                          ? "var(--color-olive)"
-                          : "var(--color-paper)"
-                      }
-                    />
-                  </span>
-                </span>
-              </li>
-            );
-          })}
-        </ul>
+                </li>
+              );
+            })}
+          </ul>
+        )}
         <div className="pt-1">
           <BracketLink
             href={viewAllHref}

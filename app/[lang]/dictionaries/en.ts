@@ -33,20 +33,9 @@ export const dictionary = {
       width: 142,
       viewBoxWidth: 232,
     } as BrushText,
-    logs: [
-      {
-        kind: "Event",
-        label: "Graduated M.Sc. UX Management & Design at PFH Göttingen",
-      },
-      {
-        kind: "Wrote",
-        label: "Master's thesis on GDPR compliance in tracking tools",
-      },
-      {
-        kind: "News",
-        label: "Open to product design roles across Germany and Europe",
-      },
-    ],
+    logsEmpty:
+      "Nothing logged yet — the first journal entries are being written.",
+    logs: [] as { kind: string; label: string }[],
     viewAll: "View all",
     viewAllMark: { text: "View all", width: 67, viewBoxWidth: 96 } as BrushText,
     homeLabel: "home",

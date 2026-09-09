@@ -35,21 +35,9 @@ export const dictionary: Dictionary = {
       width: 142,
       viewBoxWidth: 232,
     } as BrushText,
-    logs: [
-      {
-        kind: "Event",
-        label:
-          "M.Sc. UX Management & Design an der PFH Göttingen abgeschlossen",
-      },
-      {
-        kind: "Text",
-        label: "Masterarbeit zu DSGVO-Konformität in Tracking-Tools",
-      },
-      {
-        kind: "News",
-        label: "Offen für Rollen im Produktdesign in Deutschland und Europa",
-      },
-    ],
+    logsEmpty:
+      "Noch nichts protokolliert — die ersten Journal-Einträge entstehen gerade.",
+    logs: [],
     viewAll: "Alle ansehen",
     viewAllMark: {
       text: "Alle ansehen",

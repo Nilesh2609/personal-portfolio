@@ -23,9 +23,8 @@ import { localePath } from "@/lib/i18n";
 import { getDictionary, getLocale } from "../../dictionaries";
 
 export function generateStaticParams() {
-  return [...caseStudySlugs, ...caseStudyTemplateSlugs].map((slug) => ({
-    slug,
-  }));
+  const slugs = new Set<string>([...caseStudySlugs, ...caseStudyTemplateSlugs]);
+  return [...slugs].map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({
@@ -112,20 +111,38 @@ export default async function CaseStudyPage({
     </div>
   );
 
+  const next = getNextCaseStudy(locale, slug);
+  const nextUp = (
+    <section className="flex flex-col gap-3">
+      <SectionHeading label={w.next} weight="medium" />
+      <div className="flex max-w-[62ch] flex-col gap-2">
+        <span className="-ml-1 self-start">
+          <BracketLink
+            href={localePath(locale, `/work/${next.slug}`)}
+            label={next.title}
+            labelClassName="font-serif text-[23px] leading-[1.2]"
+          />
+        </span>
+        <span className="text-ink-soft text-base leading-[1.7] text-pretty">
+          {next.oneLiner}
+        </span>
+      </div>
+    </section>
+  );
+
   const template = getCaseStudyTemplate(locale, slug);
   if (template) {
     return (
       <SiteShell currentIndex={0} contentClassName="gap-14">
         {header}
         <CaseStudyTemplateBody page={template} />
+        {nextUp}
       </SiteShell>
     );
   }
 
   const caseStudy = getCaseStudy(locale, slug);
   if (!caseStudy) notFound();
-
-  const next = getNextCaseStudy(locale, slug);
 
   return (
     <SiteShell currentIndex={0} contentClassName="gap-12">
@@ -212,21 +229,7 @@ export default async function CaseStudyPage({
         </p>
       )}
 
-      <section className="flex flex-col gap-3">
-        <SectionHeading label={w.next} weight="medium" />
-        <div className="flex max-w-[62ch] flex-col gap-2">
-          <span className="-ml-1 self-start">
-            <BracketLink
-              href={localePath(locale, `/work/${next.slug}`)}
-              label={next.title}
-              labelClassName="font-serif text-[23px] leading-[1.2]"
-            />
-          </span>
-          <span className="text-ink-soft text-base leading-[1.7] text-pretty">
-            {next.oneLiner}
-          </span>
-        </div>
-      </section>
+      {nextUp}
     </SiteShell>
   );
 }

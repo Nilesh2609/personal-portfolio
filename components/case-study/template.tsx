@@ -7,8 +7,8 @@ import {
   BODY,
   Chip,
   LeadInBlocks,
-  SUB_HEADING,
   SectionShell,
+  StatementHeading,
 } from "@/components/case-study/primitives";
 import { REVEAL_STAGGER_MS } from "@/lib/constants";
 import type { CaseStudyTemplate } from "@/lib/case-study-template";
@@ -29,6 +29,11 @@ export function CaseStudyTemplateBody({ page }: { page: CaseStudyTemplate }) {
                 <Chip key={chip} label={chip} />
               ))}
             </div>
+            {page.hero.lead && (
+              <p className="text-ink-soft m-0 max-w-[60ch] text-[19px] leading-[1.6] text-pretty">
+                {page.hero.lead}
+              </p>
+            )}
           </div>
           {page.hero.media && (
             <MediaPlate media={page.hero.media} sizes="100vw" priority />
@@ -39,16 +44,16 @@ export function CaseStudyTemplateBody({ page }: { page: CaseStudyTemplate }) {
       {page.details && (
         <Reveal>
           <SectionShell label={page.details.label}>
-            <dl className="m-0 flex flex-col">
+            <dl className="m-0 grid grid-cols-1 gap-x-8 gap-y-7 sm:grid-cols-2 lg:grid-cols-4">
               {page.details.rows.map((row) => (
                 <div
                   key={row.label}
-                  className="border-border grid grid-cols-1 gap-1 border-b py-4 first:pt-0 sm:grid-cols-[160px_1fr] sm:gap-8"
+                  className="flex flex-col-reverse justify-end gap-2"
                 >
-                  <dt className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase sm:pt-1">
+                  <dt className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
                     {row.label}
                   </dt>
-                  <dd className="text-ink-soft m-0 max-w-[52ch] text-base leading-[1.7] text-pretty">
+                  <dd className="text-ink font-serif m-0 text-[19px] leading-[1.35] font-light text-pretty">
                     {row.value}
                   </dd>
                 </div>
@@ -108,6 +113,7 @@ export function CaseStudyTemplateBody({ page }: { page: CaseStudyTemplate }) {
           <SectionShell
             label={page.context.label}
             heading={page.context.heading}
+            emphasis={page.context.emphasis}
           >
             <div className="flex max-w-[62ch] flex-col gap-4">
               {page.context.body.map((paragraph) => (
@@ -125,6 +131,7 @@ export function CaseStudyTemplateBody({ page }: { page: CaseStudyTemplate }) {
           <SectionShell
             label={page.problem.label}
             heading={page.problem.heading}
+            emphasis={page.problem.emphasis}
           >
             <div className="flex max-w-[62ch] flex-col gap-4">
               <p className={BODY}>{page.problem.body}</p>
@@ -145,8 +152,16 @@ export function CaseStudyTemplateBody({ page }: { page: CaseStudyTemplate }) {
 
       {page.goals && (
         <Reveal>
-          <SectionShell label={page.goals.label} heading={page.goals.heading}>
-            <LeadInBlocks items={page.goals.items} />
+          <SectionShell
+            label={page.goals.label}
+            heading={page.goals.heading}
+            emphasis={page.goals.emphasis}
+          >
+            <div className="flex flex-wrap items-center gap-2.5">
+              {page.goals.pillars.map((pillar) => (
+                <Chip key={pillar} label={pillar} />
+              ))}
+            </div>
           </SectionShell>
         </Reveal>
       )}
@@ -156,7 +171,7 @@ export function CaseStudyTemplateBody({ page }: { page: CaseStudyTemplate }) {
           <SectionShell
             label={page.process.label}
             heading={page.process.heading}
-            className="gap-6"
+            emphasis={page.process.emphasis}
           >
             {page.process.media && (
               <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
@@ -175,7 +190,7 @@ export function CaseStudyTemplateBody({ page }: { page: CaseStudyTemplate }) {
           <SectionShell
             label={page.solution.label}
             heading={page.solution.heading}
-            className="gap-6"
+            emphasis={page.solution.emphasis}
           >
             {page.solution.media && <MediaPlate media={page.solution.media} />}
           </SectionShell>
@@ -189,16 +204,21 @@ export function CaseStudyTemplateBody({ page }: { page: CaseStudyTemplate }) {
       )}
 
       {page.deepDives && (
-        <section className="flex flex-col gap-10">
+        <section className="flex flex-col gap-12">
           <SectionHeading label={page.deepDives.label} weight="medium" />
           {page.deepDives.items.map((dive) => (
             <Reveal key={dive.label} className="flex flex-col gap-4">
               <span className="text-taupe-text font-mono text-[10px] tracking-[.16em] uppercase">
                 {dive.label}
               </span>
-              <h3 className={SUB_HEADING}>{dive.headline}</h3>
+              <div className="flex flex-col gap-1">
+                <StatementHeading as="h3" text={dive.headline} />
+                <span className="text-taupe-deep font-serif text-[21px] leading-[1.35] font-light italic text-pretty">
+                  {dive.benefit}
+                </span>
+              </div>
               <p className={`${BODY} max-w-[62ch]`}>{dive.body}</p>
-              <MediaPlate media={dive.media} />
+              {dive.media && <MediaPlate media={dive.media} />}
             </Reveal>
           ))}
         </section>

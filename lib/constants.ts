@@ -6,11 +6,13 @@ export const SOCIAL_LINKS = {
   resume: "/resume.pdf",
 } as const;
 
+export const POSTCARDS_PATH = "/postcards";
+
 export const EXPLORE_PATHS = [
   "/#work",
   "/about",
   "/experiments",
-  "/postcards",
+  POSTCARDS_PATH,
   "/journal",
   "/chat",
 ] as const;

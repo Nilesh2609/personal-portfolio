@@ -175,6 +175,11 @@ export const dictionary = {
     decisions: "Key decisions",
     learnings: "What I learned",
     next: "Next case study",
+    nextLead: "See how ",
+    exploreLabel: "Before you go",
+    exploreTitle: "Postcards",
+    exploreBody:
+      "Pick your city, sign it, and pin it to the wall — let the world know you passed through.",
   },
 
   postcardComposer: {

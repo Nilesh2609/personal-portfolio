@@ -183,6 +183,11 @@ export const dictionary: Dictionary = {
     decisions: "Zentrale Entscheidungen",
     learnings: "Was ich gelernt habe",
     next: "Nächste Fallstudie",
+    nextLead: "Sieh dir an: ",
+    exploreLabel: "Bevor du gehst",
+    exploreTitle: "Postkarten",
+    exploreBody:
+      "Wähl deine Stadt, unterschreib sie und häng sie an die Wand — lass die Welt wissen, dass du hier warst.",
   },
 
   postcardComposer: {

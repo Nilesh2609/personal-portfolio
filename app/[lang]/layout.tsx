@@ -10,6 +10,7 @@ import { SITE_NAME } from "@/lib/constants";
 import { LOCALES } from "@/lib/i18n";
 import { InkFilters } from "@/components/ink/filters";
 import { Footer } from "@/components/footer";
+import { WipBanner } from "@/components/wip-banner";
 import { getDictionary } from "./dictionaries";
 
 const newsreader = Newsreader({
@@ -57,6 +58,7 @@ export default async function RootLayout({
     >
       <body className="bg-canvas flex min-h-full flex-col">
         <InkFilters />
+        <WipBanner />
         {children}
         <Footer />
       </body>

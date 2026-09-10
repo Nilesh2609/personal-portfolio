@@ -2,6 +2,7 @@ import type { BrushText } from "@/lib/i18n";
 
 export const dictionary = {
   tagline: "Product designer who ships the whole thing.",
+  wipBanner: "This website is a work in progress",
 
   profile: {
     role: "Product designer & design engineer",

@@ -1,5 +1,8 @@
 import type { Locale } from "@/lib/i18n";
-import type { CaseStudyTemplate } from "@/lib/case-study-template";
+import type {
+  CaseStudyTemplate,
+  SummaryBlock,
+} from "@/lib/case-study-template";
 import { caseStudyEntries, sideProjectEntries } from "@/lib/projects";
 
 export type Block = { label: string; body: string };
@@ -26,8 +29,7 @@ export interface SideProjectPage {
   role: string[];
   timeline?: string;
   skills: string[];
-  overview: string;
-  challenge: string;
+  summary: SummaryBlock[];
   decisions: Block[];
   learnings?: Block[];
 }

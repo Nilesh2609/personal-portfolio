@@ -21,7 +21,6 @@ type Labels = {
   timeline: string;
   skills: string;
   overview: string;
-  challenge: string;
   decisions: string;
   learnings: string;
 };
@@ -107,12 +106,7 @@ export function SideProjectBody({
             </Plate>
           </div>
           <Plate className="gap-5">
-            <TitledBlocks
-              blocks={[
-                { label: labels.overview, body: page.overview },
-                { label: labels.challenge, body: page.challenge },
-              ]}
-            />
+            <TitledBlocks blocks={page.summary} />
           </Plate>
         </div>
       </Reveal>

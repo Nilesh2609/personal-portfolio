@@ -20,10 +20,23 @@ export const entry: SideProjectEntry = {
     lead: "An AI-powered terminal that answers questions about my work, skills and background. By pulling from a knowledge base of markdown files, nileshai lets recruiters, collaborators and curious strangers ask instead of scroll.",
     role: ["Solo — designer + vibe coder"],
     skills: ["Cursor", "React", "TypeScript", "Vercel"],
-    overview:
-      "nileshai is a personal portfolio chatbot built as an interactive terminal, with an aesthetic borrowed from Alien Isolation. Visitors ask about my work, skills and background, and it answers from a knowledge base of markdown files. It has operator modes and an exportable chat log, and the same knowledge base now powers the chatbot on this site.",
-    challenge:
-      "Standard portfolio sites are passive. Visitors scroll past the work instead of engaging with it, and a recruiter and a collaborator get exactly the same page even though they want different things.",
+    summary: [
+      {
+        label: "Problem",
+        name: "Passive Portfolios",
+        body: "Standard portfolio sites are passive. Visitors scroll past the work instead of engaging with it, and a recruiter and a collaborator get exactly the same page even though they want different things.",
+      },
+      {
+        label: "Solution",
+        name: "A Terminal That Answers",
+        body: "I designed and built an interactive terminal, with an aesthetic borrowed from Alien Isolation, that answers questions about my work, skills and background from a knowledge base of markdown files. Operator modes tune each answer to whoever is asking.",
+      },
+      {
+        label: "Result",
+        name: "A Portfolio That Talks Back",
+        body: "nileshai is live, with operator modes and an exportable chat log. Its knowledge base now also powers the chatbot on this site.",
+      },
+    ],
     decisions: [
       {
         label: "A Terminal, Not a Chat Window",

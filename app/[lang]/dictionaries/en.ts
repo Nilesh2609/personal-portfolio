@@ -164,7 +164,6 @@ export const dictionary = {
     skills: "stack",
     impact: "Impact",
     overview: "Overview",
-    challenge: "The challenge",
     process: "Process",
     decisions: "Key decisions",
     learnings: "What I learned",

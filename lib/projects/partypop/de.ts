@@ -23,10 +23,23 @@ export const entry: SideProjectEntry = {
     lead: "Ein Party-Planer für beschäftigte Eltern. Aus 10 kurzen Fragen macht Partypop in unter einer Minute Checkliste, Einkaufsliste, Tagesablauf und lokale Dienstleister-Ideen — vom „wir sollten was machen“ bis zum Partytag.",
     role: ["Allein — Design + Vibe Coding"],
     skills: ["Cursor", "Claude Code", "Convex", "Clerk", "GitHub", "Vercel"],
-    overview:
-      "Partypop ist eine App für Eltern, die Kindergeburtstage organisieren. Eltern beantworten 10 kurze Fragen zu Motto, Datum, Gästezahl und Budget und bekommen einen maßgeschneiderten Plan, den sie abhaken, anpassen und teilen können — alles in Echtzeit aktualisiert. Ich habe die App durchgängig mit KI-gestützten Werkzeugen gestaltet und gebaut.",
-    challenge:
-      "Einen Kindergeburtstag zu organisieren heißt, Gästelisten, Motto, Dienstleister und Zeitplan gleichzeitig zu jonglieren. Für genau diese Aufgabe gab es kein Werkzeug, also begann jede Party mit einer leeren Seite.",
+    summary: [
+      {
+        label: "Problem",
+        name: "Planen auf leerer Seite",
+        body: "Einen Kindergeburtstag zu organisieren heißt, Gästelisten, Motto, Dienstleister und Zeitplan gleichzeitig zu jonglieren. Für genau diese Aufgabe gab es kein Werkzeug, also begann jede Party mit einer leeren Seite.",
+      },
+      {
+        label: "Lösung",
+        name: "Zehn Fragen, ein Plan",
+        body: "Ich habe Partypop durchgängig mit KI-gestützten Werkzeugen gestaltet und gebaut. Eltern beantworten 10 kurze Fragen zu Motto, Datum, Gästezahl und Budget und bekommen einen maßgeschneiderten Plan, den sie abhaken, anpassen und teilen können.",
+      },
+      {
+        label: "Ergebnis",
+        name: "Ein Plan in unter einer Minute",
+        body: "Partypop ist live. Eltern kommen in unter einer Minute von der leeren Seite zu einem Plan, den sie teilen können — und der sich in Echtzeit aktualisiert, während sie abhaken und anpassen.",
+      },
+    ],
     decisions: [
       {
         label: "Geführt statt leere Seite",

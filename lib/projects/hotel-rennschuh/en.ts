@@ -7,8 +7,8 @@ export const entry: CaseStudyEntry = {
     meta: "Working student",
     title: "Hotel Rennschuh",
     oneLiner:
-      "I rebuilt a 4-star hotel's booking journey and coached its team on conversion, growing online bookings by 36%.",
-    highlight: "growing online bookings by 36%",
+      "I redesigned a local hotel's website and booking journey that consistently delivered NPS >50.",
+    highlight: "NPS >50",
     tags: ["0→1", "Booking flow", "Handed off"],
     cover: "/cover-hotel-rennschuh.webp",
     viewed: true,

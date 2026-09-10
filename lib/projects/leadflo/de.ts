@@ -7,8 +7,7 @@ export const entry: CaseStudyEntry = {
     meta: "Internes Produkt",
     title: "LeadFlo",
     oneLiner:
-      "Ich habe fünf Vertriebstools zu einem Arbeitsbereich vereint — BDRs erstellen Kampagnen jetzt bis zu 35 % schneller.",
-    highlight: "bis zu 35 % schneller",
+      "Ich habe LeadFlo gestaltet, einen einzigen Arbeitsbereich, in dem BDRs eine Kampagne von der Zielgruppe bis zum Reporting führen.",
     tags: ["Vertriebsprozess", "Designsystem", "Veröffentlicht"],
     cover: "/cover-leadflo.webp",
     viewed: false,

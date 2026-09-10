@@ -7,7 +7,7 @@ export const entry: CaseStudyEntry = {
     meta: "In-house product",
     title: "TAM Calculator",
     oneLiner:
-      "I designed a market sizing calculator that cuts data discovery from 4 weeks to under 1 for PMs, RevOps and Finance.",
+      "I designed a calculator app for a data company that cuts data discovery from 4 weeks to under 1.",
     highlight: "from 4 weeks to under 1",
     tags: ["Market sizing", "Research", "Shipped"],
     cover: "/cover-tam-calculator.webp",

@@ -7,8 +7,7 @@ export const entry: CaseStudyEntry = {
     meta: "In-house product",
     title: "LeadFlo",
     oneLiner:
-      "I unified five sales tools into one workspace, so BDRs set up campaigns up to 35% faster.",
-    highlight: "up to 35% faster",
+      "I designed LeadFlo, a single workspace where BDRs take a campaign from targeting to reporting in one place.",
     tags: ["Sales workflow", "Design system", "Shipped"],
     cover: "/cover-leadflo.webp",
     viewed: false,

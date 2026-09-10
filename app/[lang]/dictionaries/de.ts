@@ -120,6 +120,7 @@ export const dictionary: Dictionary = {
   },
 
   chat: {
+    title: { text: "Chatbot", width: 92, viewBoxWidth: 150 } as BrushText,
     label: "Mit Bot chatten",
     updated: "Wissen zuletzt aktualisiert · 15. Mai",
     headlineBefore: "Hey — ich bin Nileshs persönlicher ",

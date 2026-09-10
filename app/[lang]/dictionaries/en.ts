@@ -114,6 +114,7 @@ export const dictionary = {
   },
 
   chat: {
+    title: { text: "Chatbot", width: 92, viewBoxWidth: 150 } as BrushText,
     label: "Chat with bot",
     updated: "Last Knowledge updated · 15 May",
     headlineBefore: "Hey — I'm Nilesh's personal ",

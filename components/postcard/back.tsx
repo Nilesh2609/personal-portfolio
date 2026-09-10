@@ -1,4 +1,5 @@
 import { Postmark } from "@/components/ink/postmark";
+import { serialNo } from "@/lib/postcards";
 import { Stamp } from "@/components/postcard/stamps";
 
 /** Classic postcard anatomy: correspondence left, address right. */
@@ -206,7 +207,7 @@ export function PostcardBack({
         letterSpacing="1.6"
         fill="var(--color-taupe-deep)"
       >
-        NO. {String(serial).padStart(4, "0")}
+        {serialNo(serial)}
       </text>
     </>
   );

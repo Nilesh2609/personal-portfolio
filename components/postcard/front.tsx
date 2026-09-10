@@ -1,3 +1,4 @@
+import { serialNo } from "@/lib/postcards";
 import { CARD_W } from "@/components/postcard/frame";
 
 /** Rules that bracket the place name, kept clear of the printed frame. */
@@ -11,12 +12,15 @@ const RULE_RIGHT = CARD_W - RULE_X;
 export function PostcardFront({
   city,
   label,
+  serial,
   written,
   name,
   namePlaceholder,
 }: {
   city: string;
   label: string;
+  /** Printed beside the label, so a card announces its number on the face. */
+  serial: number;
   /** False while the city is still only a placeholder, so it prints faint. */
   written: boolean;
   name: string;
@@ -33,7 +37,7 @@ export function PostcardFront({
         letterSpacing="3.4"
         fill="var(--color-taupe-deep)"
       >
-        {label.toUpperCase()}
+        {label.toUpperCase()} · {serialNo(serial)}
       </text>
 
       <g stroke="var(--color-taupe)" strokeWidth=".9" opacity=".55">

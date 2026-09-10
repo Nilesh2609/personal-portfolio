@@ -199,6 +199,7 @@ export const dictionary = {
     cityRequired: "Add where you're writing from before you post.",
     signReminder: "Don't forget to sign before you post.",
     start: "Create your postcard",
+    backToWall: "← back to the wall",
     post: "Post it to the wall",
     posting: "Posting…",
     postFailed: "That did not send. Try again in a moment.",

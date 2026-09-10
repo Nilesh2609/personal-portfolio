@@ -108,3 +108,8 @@ export function stampDate(date = new Date()) {
   const p = (n: number) => String(n).padStart(2, "0");
   return `${p(date.getDate())}·${p(date.getMonth() + 1)}·${p(date.getFullYear() % 100)}`;
 }
+
+/** The card's number, printed the way a serial is stamped: NO. 0007. */
+export function serialNo(serial: number) {
+  return `NO. ${String(serial).padStart(4, "0")}`;
+}

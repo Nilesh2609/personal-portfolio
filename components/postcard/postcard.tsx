@@ -8,6 +8,7 @@ import {
   PaperBase,
   PERF,
 } from "@/components/postcard/frame";
+import { serialNo } from "@/lib/postcards";
 import type { PaperId, PostcardStatus } from "@/lib/postcards";
 
 export { CARD_H, CARD_W };
@@ -57,7 +58,7 @@ export function Postcard({
       role="img"
       aria-label={
         face === "front"
-          ? `${copy.cardLabel}, ${written || copy.cityPlaceholder}`
+          ? `${copy.cardLabel} ${serialNo(data.serial)}, ${written || copy.cityPlaceholder}`
           : `${copy.cardLabel}, ${copy.from} ${data.name || copy.namePlaceholder}`
       }
     >
@@ -70,6 +71,7 @@ export function Postcard({
           <PostcardFront
             city={written || copy.cityPlaceholder}
             label={copy.cardLabel}
+            serial={data.serial}
             written={Boolean(written)}
             name={data.name}
             namePlaceholder={copy.namePlaceholder}

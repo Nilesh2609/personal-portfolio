@@ -206,6 +206,7 @@ export const dictionary: Dictionary = {
     cityRequired: "Trag ein, von wo du schreibst, bevor du sie abschickst.",
     signReminder: "Vergiss nicht zu unterschreiben, bevor du sie abschickst.",
     start: "Postkarte schreiben",
+    backToWall: "← zurück zur Wand",
     post: "An die Wand hängen",
     posting: "Wird gesendet…",
     postFailed: "Das hat nicht geklappt. Versuch es gleich nochmal.",

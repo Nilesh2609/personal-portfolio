@@ -15,7 +15,7 @@ export const experiments: Record<Locale, Experiment[]> = {
       slug: "partypop",
       title: "Partypop",
       caption:
-        "I built a party planner that turns ten questions into a full plan: checklist, shopping list, vendors — in under a minute.",
+        "I built a party planner that turns 10 quick questions into a complete plan in under a minute.",
       highlight: "in under a minute",
       tags: ["Side project", "Cursor", "Idea Browser", "Live"],
       cover: "/cover-partypop.webp",
@@ -24,7 +24,7 @@ export const experiments: Record<Locale, Experiment[]> = {
       slug: "nileshai",
       title: "nileshai",
       caption:
-        "I built the terminal that answers as me, taking on a persona based on the role you pick.",
+        "I built a terminal that answers questions about my work, tuning each answer to whoever is asking.",
       tags: ["Side project", "Claude Code", "Live"],
       cover: "/cover-nileshai.webp",
     },
@@ -34,7 +34,7 @@ export const experiments: Record<Locale, Experiment[]> = {
       slug: "partypop",
       title: "Partypop",
       caption:
-        "Ich habe einen Party-Planer gebaut, der aus zehn Fragen einen kompletten Plan macht: Checkliste, Einkaufsliste, Dienstleister — in unter einer Minute.",
+        "Ich habe einen Party-Planer gebaut, der aus 10 kurzen Fragen in unter einer Minute einen kompletten Plan macht.",
       highlight: "in unter einer Minute",
       tags: ["Nebenprojekt", "Cursor", "Idea Browser", "Live"],
       cover: "/cover-partypop.webp",
@@ -43,7 +43,7 @@ export const experiments: Record<Locale, Experiment[]> = {
       slug: "nileshai",
       title: "nileshai",
       caption:
-        "Ich habe das Terminal gebaut, das als ich antwortet — in einer Persona, die zur Rolle passt, die du wählst.",
+        "Ich habe ein Terminal gebaut, das Fragen zu meiner Arbeit beantwortet und jede Antwort auf die fragende Person ausrichtet.",
       tags: ["Nebenprojekt", "Claude Code", "Live"],
       cover: "/cover-nileshai.webp",
     },

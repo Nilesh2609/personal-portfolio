@@ -1,7 +1,8 @@
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import { SectionHeading } from "@/components/section-heading";
 import { Statement } from "@/components/ink/statement";
+import { Seal } from "@/components/ink/seal";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { PAPER_SHADOW, REVEAL_STAGGER_MS } from "@/lib/constants";
 import { Reveal } from "@/components/case-study/reveal";
@@ -156,6 +157,88 @@ export function LeadInBlocks({ items }: { items: LeadInBlock[] }) {
     <div className="flex max-w-[62ch] flex-col gap-5">
       {items.map((item, i) => (
         <Reveal key={item.lead} delay={i * REVEAL_STAGGER_MS}>
+          <p className={BODY}>
+            <span className="text-ink font-bold">{item.lead}</span>
+            {" — "}
+            {item.body}
+          </p>
+        </Reveal>
+      ))}
+    </div>
+  );
+}
+
+/** Label-and-value rows, each value set above its label, parted by hairlines. */
+export function DetailList({
+  rows,
+}: {
+  rows: { label: string; value: string }[];
+}) {
+  return (
+    <dl className="m-0 flex flex-col gap-4">
+      {rows.map((row, i) => (
+        <Fragment key={row.label}>
+          {i > 0 && <Hairline />}
+          <div className="flex flex-col-reverse gap-1">
+            <dt className="text-seal font-brush text-[18px] leading-none [filter:url(#brktRoughSmall)]">
+              {row.label}
+            </dt>
+            <dd className="text-ink font-serif m-0 text-[19px] leading-[1.35] font-light text-pretty">
+              {row.value}
+            </dd>
+          </div>
+        </Fragment>
+      ))}
+    </dl>
+  );
+}
+
+/** Named passages stacked inside one plate, parted by hairlines. */
+export function TitledBlocks({
+  blocks,
+}: {
+  blocks: { label: string; name?: string; body: string }[];
+}) {
+  return (
+    <>
+      {blocks.map((block, i) => (
+        <Fragment key={block.label}>
+          {i > 0 && <Hairline />}
+          <div className="flex flex-col gap-2.5">
+            <BlockTitle label={block.label} name={block.name} />
+            <p className={BODY}>{block.body}</p>
+          </div>
+        </Fragment>
+      ))}
+    </>
+  );
+}
+
+const COLUMNS = ["sm:grid-cols-1", "sm:grid-cols-2", "sm:grid-cols-3"];
+
+/**
+ * Short points laid side by side, each under a wax seal. The run takes as
+ * many columns as it has points, up to three, so two never leave a gap.
+ */
+export function MarkedColumns({
+  items,
+}: {
+  items: { mark?: string; lead: string; body: string }[];
+}) {
+  return (
+    <div
+      className={cn(
+        "grid grid-cols-1 gap-9 sm:gap-8",
+        COLUMNS[Math.min(items.length, COLUMNS.length) - 1],
+      )}
+    >
+      {items.map((item, i) => (
+        <Reveal
+          key={item.lead}
+          delay={i * REVEAL_STAGGER_MS}
+          className="flex flex-col gap-4"
+        >
+          {item.mark && <Seal size={26} rotate={-5} label={item.mark} />}
           <p className={BODY}>
             <span className="text-ink font-bold">{item.lead}</span>
             {" — "}

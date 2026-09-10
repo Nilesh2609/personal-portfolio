@@ -1,26 +1,27 @@
+import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
-import Link from "next/link";
-import Image from "next/image";
 import type { Metadata } from "next";
 import { SiteShell } from "@/components/site-shell";
-import { SectionHeading } from "@/components/section-heading";
-import { LanguageSwitch } from "@/components/language-switch";
 import { BracketLink } from "@/components/ink/bracket-link";
-import { SealStamp } from "@/components/ink/seal-stamp";
 import { Signpost } from "@/components/case-study/signpost";
-import { PAPER_SHADOW, POSTCARDS_PATH } from "@/lib/constants";
+import { POSTCARDS_PATH } from "@/lib/constants";
 import {
   caseStudySlugs,
   getCaseStudy,
   getNextCaseStudy,
+  getSideProject,
 } from "@/lib/case-studies";
-import type { Block } from "@/lib/case-studies";
 import {
   caseStudyTemplateSlugs,
   getCaseStudyTemplate,
   getContents,
+  type ContentsEntry,
 } from "@/lib/case-study-template";
 import { CaseStudyTemplateBody } from "@/components/case-study/template";
+import {
+  SideProjectBody,
+  getSideProjectContents,
+} from "@/components/case-study/side-project";
 import { CaseStudyRail } from "@/components/case-study/rail";
 import { localePath } from "@/lib/i18n";
 import { getDictionary, getLocale } from "../../dictionaries";
@@ -43,52 +44,6 @@ export async function generateMetadata({
   return { title: caseStudy.title, description: caseStudy.oneLiner };
 }
 
-function MetaColumn({ label, items }: { label: string; items: string[] }) {
-  return (
-    <div className="flex flex-col gap-2">
-      <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
-        {label}
-      </span>
-      <ul className="text-ink-soft m-0 flex list-none flex-col gap-1 p-0 text-[14px] leading-[1.5]">
-        {items.map((item) => (
-          <li key={item}>{item}</li>
-        ))}
-      </ul>
-    </div>
-  );
-}
-
-function Prose({ label, body }: { label: string; body: string }) {
-  return (
-    <section className="flex flex-col gap-3">
-      <SectionHeading label={label} weight="medium" />
-      <p className="text-ink-soft m-0 max-w-[62ch] text-base leading-[1.7] text-pretty">
-        {body}
-      </p>
-    </section>
-  );
-}
-
-function Blocks({ label, blocks }: { label: string; blocks: Block[] }) {
-  return (
-    <section className="flex flex-col gap-5">
-      <SectionHeading label={label} weight="medium" />
-      <div className="flex max-w-[62ch] flex-col gap-5">
-        {blocks.map((block) => (
-          <div key={block.label} className="flex flex-col gap-1.5">
-            <span className="text-ink font-serif text-[19px] leading-[1.3]">
-              {block.label}
-            </span>
-            <p className="text-ink-soft m-0 text-base leading-[1.7] text-pretty">
-              {block.body}
-            </p>
-          </div>
-        ))}
-      </div>
-    </section>
-  );
-}
-
 export default async function CaseStudyPage({
   params,
 }: {
@@ -100,23 +55,30 @@ export default async function CaseStudyPage({
     getDictionary(),
   ]);
   const w = dict.work;
-  const header = (
-    <div className="flex items-center justify-between gap-4">
-      <Link
-        href={localePath(locale, "/#work")}
-        className="text-seal font-mono text-[11px] tracking-[.16em] uppercase"
-      >
-        {w.back}
-      </Link>
-      <span className="hidden md:block">
-        <LanguageSwitch />
-      </span>
-    </div>
-  );
-
+  const backHref = localePath(locale, "/#work");
   const next = getNextCaseStudy(locale, slug);
-  const signposts = (
-    <>
+
+  const withRail = (contents: ContentsEntry[], body: ReactNode) => (
+    <SiteShell
+      currentIndex={0}
+      contentClassName="gap-14 md:pt-4"
+      sidebar={
+        <CaseStudyRail
+          locale={locale}
+          backHref={backHref}
+          backLabel={w.back}
+          heading={w.contents}
+          items={contents}
+          ask={w.readAsk}
+          action={w.readAction}
+        />
+      }
+    >
+      {/* The rail carries the way back where it is shown; this is its stand-in. */}
+      <span className="-ml-1 self-start md:hidden">
+        <BracketLink href={backHref} label={w.back} />
+      </span>
+      {body}
       <Signpost
         label={w.next}
         href={localePath(locale, `/work/${next.slug}`)}
@@ -129,126 +91,21 @@ export default async function CaseStudyPage({
         title={w.exploreTitle}
         body={w.exploreBody}
       />
-    </>
+    </SiteShell>
   );
 
   const template = getCaseStudyTemplate(locale, slug);
   if (template) {
-    return (
-      <SiteShell
-        currentIndex={0}
-        contentClassName="gap-14 md:pt-4"
-        sidebar={
-          <CaseStudyRail
-            locale={locale}
-            backHref={localePath(locale, "/#work")}
-            backLabel={w.back}
-            heading={w.contents}
-            items={getContents(template)}
-            ask={w.readAsk}
-            action={w.readAction}
-          />
-        }
-      >
-        {/* The rail carries the way back where it is shown; this is its stand-in. */}
-        <span className="-ml-1 self-start md:hidden">
-          <BracketLink href={localePath(locale, "/#work")} label={w.back} />
-        </span>
-        <CaseStudyTemplateBody page={template} />
-        {signposts}
-      </SiteShell>
+    return withRail(
+      getContents(template),
+      <CaseStudyTemplateBody page={template} />,
     );
   }
 
-  const caseStudy = getCaseStudy(locale, slug);
-  if (!caseStudy) notFound();
-
-  return (
-    <SiteShell currentIndex={0} contentClassName="gap-12">
-      {header}
-
-      <div className="flex flex-col gap-4">
-        <div className="flex flex-wrap items-center gap-3">
-          <SealStamp label={caseStudy.meta} />
-          <span className="text-taupe-text font-mono text-[10px] tracking-[.12em] uppercase">
-            {caseStudy.metric}
-          </span>
-        </div>
-        <h1 className="font-serif m-0 max-w-[22ch] text-[46px] leading-[1.08] font-light tracking-[-.015em] text-pretty">
-          {caseStudy.headline}
-        </h1>
-        <p className="text-ink-soft m-0 max-w-[60ch] text-[19px] leading-[1.6] text-pretty">
-          {caseStudy.lead}
-        </p>
-        {caseStudy.link && (
-          <span className="mt-1 self-start">
-            <BracketLink
-              label={caseStudy.link.label}
-              href={caseStudy.link.href}
-            />
-          </span>
-        )}
-      </div>
-
-      {caseStudy.cover && (
-        <div
-          className="bg-slot relative aspect-3/2 w-full overflow-hidden"
-          style={{ filter: `url(#tornPlate) ${PAPER_SHADOW}` }}
-        >
-          <Image
-            src={caseStudy.cover}
-            alt={caseStudy.title}
-            fill
-            sizes="(max-width: 768px) 100vw, 70vw"
-            className="object-cover"
-            priority
-          />
-        </div>
-      )}
-
-      <div className="grid grid-cols-2 gap-x-8 gap-y-7 md:grid-cols-4">
-        <MetaColumn label={w.role} items={caseStudy.role} />
-        <MetaColumn label={w.team} items={caseStudy.team} />
-        <MetaColumn label={w.timeline} items={[caseStudy.timeline]} />
-        <MetaColumn label={w.skills} items={caseStudy.skills} />
-      </div>
-
-      {caseStudy.stats && (
-        <section className="flex flex-col gap-5">
-          <SectionHeading label={w.impact} weight="medium" />
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
-            {caseStudy.stats.map((stat) => (
-              <div key={stat.label} className="flex flex-col gap-1">
-                <span className="text-seal font-serif text-[34px] leading-none">
-                  {stat.value}
-                </span>
-                <span className="text-taupe-text font-mono text-[10px] tracking-[.14em] uppercase">
-                  {stat.label}
-                </span>
-              </div>
-            ))}
-          </div>
-        </section>
-      )}
-
-      <Prose label={w.overview} body={caseStudy.overview} />
-      <Prose label={w.challenge} body={caseStudy.challenge} />
-      {caseStudy.process && (
-        <Blocks label={w.process} blocks={caseStudy.process} />
-      )}
-      <Blocks label={w.decisions} blocks={caseStudy.decisions} />
-      {caseStudy.outcomes && (
-        <Blocks label={w.outcome} blocks={caseStudy.outcomes} />
-      )}
-      <Blocks label={w.learnings} blocks={caseStudy.learnings} />
-
-      {caseStudy.closing && (
-        <p className="text-taupe-text m-0 max-w-[62ch] font-mono text-[12px] leading-[1.7] tracking-[.04em]">
-          {caseStudy.closing}
-        </p>
-      )}
-
-      {signposts}
-    </SiteShell>
+  const side = getSideProject(locale, slug);
+  if (!side) notFound();
+  return withRail(
+    getSideProjectContents(side.page, w),
+    <SideProjectBody card={side.card} page={side.page} labels={w} />,
   );
 }

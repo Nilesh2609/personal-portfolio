@@ -159,6 +159,7 @@ export const dictionary: Dictionary = {
   work: {
     back: "zurück zur Arbeit",
     contents: "Auf dieser Seite",
+    details: "Details",
     readAsk: "Lieber auf Englisch lesen?",
     readAction: "Read in English",
     problem: "Problem",
@@ -167,7 +168,7 @@ export const dictionary: Dictionary = {
     role: "Rolle",
     team: "Team",
     timeline: "Zeitraum",
-    skills: "Skills",
+    skills: "Stack",
     impact: "Wirkung",
     overview: "Überblick",
     challenge: "Die Herausforderung",

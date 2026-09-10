@@ -2,7 +2,6 @@ import { Fragment } from "react";
 import { cn } from "@/lib/utils";
 import { SectionHeading } from "@/components/section-heading";
 import { SignatureMark } from "@/components/ink/signature-mark";
-import { Seal } from "@/components/ink/seal";
 import { SealStamp } from "@/components/ink/seal-stamp";
 import { VerticalRule } from "@/components/ink/vertical-rule";
 import { Reveal } from "@/components/case-study/reveal";
@@ -10,14 +9,15 @@ import { MediaPlate } from "@/components/case-study/media-plate";
 import {
   BODY,
   BlockTitle,
-  Hairline,
+  DetailList,
   LeadInBlocks,
+  MarkedColumns,
   Plate,
   SplitRow,
   SplitSection,
   StatementHeading,
+  TitledBlocks,
 } from "@/components/case-study/primitives";
-import { REVEAL_STAGGER_MS } from "@/lib/constants";
 import { SECTION_IDS } from "@/lib/case-study-template";
 import type { CaseStudyTemplate } from "@/lib/case-study-template";
 
@@ -61,21 +61,7 @@ export function CaseStudyTemplateBody({ page }: { page: CaseStudyTemplate }) {
                 {page.details && (
                   <Plate>
                     <BlockTitle label={page.details.label} />
-                    <dl className="m-0 flex flex-col gap-4">
-                      {page.details.rows.map((row, i) => (
-                        <Fragment key={row.label}>
-                          {i > 0 && <Hairline />}
-                          <div className="flex flex-col-reverse gap-1">
-                            <dt className="text-seal font-brush text-[18px] leading-none [filter:url(#brktRoughSmall)]">
-                              {row.label}
-                            </dt>
-                            <dd className="text-ink font-serif m-0 text-[19px] leading-[1.35] font-light text-pretty">
-                              {row.value}
-                            </dd>
-                          </div>
-                        </Fragment>
-                      ))}
-                    </dl>
+                    <DetailList rows={page.details.rows} />
                   </Plate>
                 )}
               </div>
@@ -88,15 +74,7 @@ export function CaseStudyTemplateBody({ page }: { page: CaseStudyTemplate }) {
                   !page.product && !page.details && "lg:col-span-2",
                 )}
               >
-                {page.summary.map((block, i) => (
-                  <Fragment key={block.label}>
-                    {i > 0 && <Hairline />}
-                    <div className="flex flex-col gap-2.5">
-                      <BlockTitle label={block.label} name={block.name} />
-                      <p className={BODY}>{block.body}</p>
-                    </div>
-                  </Fragment>
-                ))}
+                <TitledBlocks blocks={page.summary} />
               </Plate>
             )}
           </div>
@@ -270,24 +248,7 @@ export function CaseStudyTemplateBody({ page }: { page: CaseStudyTemplate }) {
               weight="medium"
               brush
             />
-            <div className="grid grid-cols-1 gap-9 sm:grid-cols-3 sm:gap-8">
-              {page.reflections.items.map((item, i) => (
-                <Reveal
-                  key={item.lead}
-                  delay={i * REVEAL_STAGGER_MS}
-                  className="flex flex-col gap-4"
-                >
-                  {item.mark && (
-                    <Seal size={26} rotate={-5} label={item.mark} />
-                  )}
-                  <p className={BODY}>
-                    <span className="text-ink font-bold">{item.lead}</span>
-                    {" — "}
-                    {item.body}
-                  </p>
-                </Reveal>
-              ))}
-            </div>
+            <MarkedColumns items={page.reflections.items} />
           </section>
         </Reveal>
       )}

@@ -232,7 +232,7 @@ export function InkFilters() {
           <feDisplacementMap
             in="SourceGraphic"
             in2="tn"
-            scale="2.4"
+            scale="1.2"
             xChannelSelector="R"
             yChannelSelector="G"
           />
@@ -308,7 +308,7 @@ export function InkFilters() {
           <feDisplacementMap
             in="SourceGraphic"
             in2="tn"
-            scale="1"
+            scale="0.5"
             xChannelSelector="R"
             yChannelSelector="G"
           />

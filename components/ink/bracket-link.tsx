@@ -89,7 +89,7 @@ export function BracketMark({
           text={label}
           width={
             typeof labelMark.width === "number"
-              ? `calc(${labelMark.width * markScale}px * var(--bl-scale, 1))`
+              ? `calc(${labelMark.width * markScale}px * var(--bl-scale, 1) * var(--brush-scale, 1))`
               : labelMark.width
           }
           viewBoxWidth={labelMark.viewBoxWidth}

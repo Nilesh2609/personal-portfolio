@@ -61,11 +61,9 @@ export default async function About() {
                 />
               </div>
             </div>
-            <BrushHeading
-              text={a.portraitCaption.text}
-              width={a.portraitCaption.width}
-              viewBoxWidth={a.portraitCaption.viewBoxWidth}
-            />
+            <p className="text-seal font-brush m-0 px-1 text-[21px] leading-[1.15] text-pretty [filter:url(#brktRoughSmall)]">
+              {a.portraitCaption}
+            </p>
           </div>
 
           <div className="flex flex-col gap-[22px] md:text-right">

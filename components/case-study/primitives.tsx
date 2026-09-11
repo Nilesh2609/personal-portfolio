@@ -95,7 +95,7 @@ export function StatementHeading({
       <Statement
         text={text}
         highlight={emphasis}
-        markClassName="text-seal font-brush text-[1.2em] [filter:url(#brktRoughText)]"
+        markClassName="text-seal font-brush text-[1.2em] [font-size-adjust:none] [filter:url(#brktRoughText)]"
       />
     </Tag>
   );

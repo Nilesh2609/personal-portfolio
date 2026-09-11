@@ -92,7 +92,7 @@ export function CaseStudyTemplateBody({ page }: { page: CaseStudyTemplate }) {
                     <VerticalRule className="mx-7 hidden min-h-0 sm:block" />
                   )}
                   <div className="flex flex-1 flex-col gap-2.5">
-                    <span className="text-seal font-brush text-[54px] leading-none [filter:url(#brktRoughText)] md:text-[66px]">
+                    <span className="text-seal font-brush text-[54px] leading-none [font-size-adjust:none] [filter:url(#brktRoughText)] md:text-[66px]">
                       {metric.figure}
                     </span>
                     <span className="text-ink font-serif text-[21px] leading-[1.25] text-pretty">

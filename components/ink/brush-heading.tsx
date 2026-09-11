@@ -25,7 +25,15 @@ export function BrushHeading({
       <svg
         viewBox={`0 ${viewBoxY} ${viewBoxWidth} ${viewBoxHeight}`}
         aria-hidden="true"
-        style={{ display: "block", width, height: "auto", overflow: "visible" }}
+        style={{
+          display: "block",
+          width:
+            typeof width === "number"
+              ? `calc(${width}px * var(--brush-scale, 1))`
+              : width,
+          height: "auto",
+          overflow: "visible",
+        }}
       >
         <text
           x={centered ? viewBoxWidth / 2 : 2}
@@ -33,6 +41,10 @@ export function BrushHeading({
           textAnchor={centered ? "middle" : undefined}
           filter="url(#brktRoughText)"
           fill="var(--ink-mark, var(--color-seal))"
+          stroke="var(--ink-mark, var(--color-seal))"
+          strokeWidth={0.25}
+          strokeLinejoin="round"
+          paintOrder="stroke"
           style={{ fontFamily: "var(--font-brush), cursive", fontSize }}
         >
           {text}

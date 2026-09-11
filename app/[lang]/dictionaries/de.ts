@@ -84,11 +84,7 @@ export const dictionary: Dictionary = {
     close:
       "Wohnhaft in Göttingen, mit gültiger deutscher Arbeitserlaubnis und einem M.Sc. in UX Management & Design der PFH. Offen für Rollen in Produkt, UX und Design Engineering in Deutschland und Europa — ein Umzug ist jederzeit möglich.",
     portraitLabel: "Nilesh in den bayerischen Alpen",
-    portraitCaption: {
-      text: "Sonne tanken in Bayern ✦ Aug. 2026",
-      width: "min(100%, 260px)",
-      viewBoxWidth: 456,
-    } as BrushText,
+    portraitCaption: "Sonne tanken in Bayern ✦ Aug. 2026",
     favourites: {
       text: "Ein paar Favoriten",
       width: 172,

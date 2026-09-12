@@ -17,7 +17,7 @@ export const experiments: Record<Locale, Experiment[]> = {
       caption:
         "I built a party planner that turns 10 quick questions into a complete plan in under a minute.",
       highlight: "in under a minute",
-      tags: ["Side project", "Cursor", "Idea Browser", "Live"],
+      tags: ["Side project", "Cursor", "Interaction design"],
       cover: "/cover-partypop.webp",
     },
     {
@@ -25,7 +25,7 @@ export const experiments: Record<Locale, Experiment[]> = {
       title: "nileshai",
       caption:
         "I built a terminal that answers questions about my work, tuning each answer to whoever is asking.",
-      tags: ["Side project", "Claude Code", "Live"],
+      tags: ["Side project", "Claude Code", "Product concept"],
       cover: "/cover-nileshai.webp",
     },
   ],
@@ -36,7 +36,7 @@ export const experiments: Record<Locale, Experiment[]> = {
       caption:
         "Ich habe einen Party-Planer gebaut, der aus 10 kurzen Fragen in unter einer Minute einen kompletten Plan macht.",
       highlight: "in unter einer Minute",
-      tags: ["Nebenprojekt", "Cursor", "Idea Browser", "Live"],
+      tags: ["Nebenprojekt", "Cursor", "Interaktionsdesign"],
       cover: "/cover-partypop.webp",
     },
     {
@@ -44,7 +44,7 @@ export const experiments: Record<Locale, Experiment[]> = {
       title: "nileshai",
       caption:
         "Ich habe ein Terminal gebaut, das Fragen zu meiner Arbeit beantwortet und jede Antwort auf die fragende Person ausrichtet.",
-      tags: ["Nebenprojekt", "Claude Code", "Live"],
+      tags: ["Nebenprojekt", "Claude Code", "Produktkonzept"],
       cover: "/cover-nileshai.webp",
     },
   ],

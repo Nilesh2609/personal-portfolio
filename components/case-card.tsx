@@ -6,7 +6,12 @@ import Link from "next/link";
 import { BrushUnderline } from "@/components/ink/brush-underline";
 import { Seal } from "@/components/ink/seal";
 import { Statement } from "@/components/ink/statement";
-import { CARD_HOVER, CARD_TILTS, PAPER_SHADOW } from "@/lib/constants";
+import {
+  CARD_HOVER,
+  CARD_TILTS,
+  PAPER_SHADOW,
+  TAG_SEPARATOR,
+} from "@/lib/constants";
 import type { CaseStudy } from "@/lib/case-studies";
 
 export function CaseCard({
@@ -77,12 +82,16 @@ export function CaseCard({
           <BrushUnderline active={hot} color="var(--color-seal)" />
         </span>
         <div
-          className="text-seal font-brush -mt-0.5 flex flex-wrap items-center gap-2.5 text-[18px] leading-none"
+          className="text-seal font-brush -mt-0.5 flex flex-wrap items-baseline gap-1.5 text-[18px] leading-none"
           style={{ filter: "url(#brktRoughSmall)" }}
         >
           {caseStudy.tags.map((tag, i) => (
-            <span key={tag} className="inline-flex items-center gap-2.5">
-              {i > 0 && <span aria-hidden="true">∙</span>}
+            <span key={tag} className="inline-flex items-baseline gap-1.5">
+              {i > 0 && (
+                <span aria-hidden="true" className={TAG_SEPARATOR.className}>
+                  {TAG_SEPARATOR.mark}
+                </span>
+              )}
               <span>{tag}</span>
             </span>
           ))}

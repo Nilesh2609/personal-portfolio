@@ -8,7 +8,7 @@ export const entry: CaseStudyEntry = {
     title: "LeadFlo",
     oneLiner:
       "Ich habe LeadFlo gestaltet, einen einzigen Arbeitsbereich, in dem BDRs eine Kampagne von der Zielgruppe bis zum Reporting führen.",
-    tags: ["Vertriebsprozess", "Designsystem", "Veröffentlicht"],
+    tags: ["Digitalisierung", "Designsystem", "Übergabe"],
     cover: "/cover-leadflo.webp",
     viewed: false,
   },

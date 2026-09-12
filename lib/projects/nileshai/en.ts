@@ -8,7 +8,7 @@ export const entry: SideProjectEntry = {
     title: "nileshai",
     oneLiner:
       "I built a terminal that answers questions about my work, tuning each answer to whoever is asking.",
-    tags: ["Side project", "Claude Code", "Live"],
+    tags: ["Side project", "Claude Code", "Product concept"],
     cover: "/cover-nileshai.webp",
     viewed: false,
   },

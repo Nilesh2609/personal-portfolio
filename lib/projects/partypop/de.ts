@@ -9,7 +9,7 @@ export const entry: SideProjectEntry = {
     oneLiner:
       "Ich habe einen Party-Planer gebaut, der aus 10 kurzen Fragen in unter einer Minute einen kompletten Plan macht.",
     highlight: "in unter einer Minute",
-    tags: ["Nebenprojekt", "Cursor", "Idea Browser", "Live"],
+    tags: ["Nebenprojekt", "Cursor", "Interaktionsdesign"],
     cover: "/cover-partypop.webp",
     viewed: false,
   },

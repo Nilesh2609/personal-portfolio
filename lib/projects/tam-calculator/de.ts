@@ -9,7 +9,7 @@ export const entry: CaseStudyEntry = {
     oneLiner:
       "Ich habe eine Rechner-App für ein Datenunternehmen gestaltet, die die Datenrecherche von vier Wochen auf unter eine verkürzt.",
     highlight: "von vier Wochen auf unter eine",
-    tags: ["Marktdimensionierung", "Nutzerforschung", "Veröffentlicht"],
+    tags: ["0 → 1", "Interne Plattform", "Veröffentlicht"],
     cover: "/cover-tam-calculator.webp",
     viewed: false,
   },

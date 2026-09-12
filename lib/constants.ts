@@ -40,6 +40,12 @@ export const PAPER_SHADOW =
 /** Five values so the pattern never lines up with a two- or four-column grid. */
 export const CARD_TILTS = [-1.3, 0.9, -0.5, 1.2, -0.9];
 
+/** Parts the tags on a card. The brush face has no ✦, so the fallback font sets it high — drop it onto the lettering. */
+export const TAG_SEPARATOR = {
+  mark: "✦",
+  className: "relative top-[.16em]",
+} as const;
+
 /** Hovering lifts the print off the page: it straightens, rises, and throws a longer shadow. */
 export const CARD_HOVER = {
   /** Fraction of the resting tilt kept while hovered — not zero, so it never looks machine-set. */

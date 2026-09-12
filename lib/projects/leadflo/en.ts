@@ -8,7 +8,7 @@ export const entry: CaseStudyEntry = {
     title: "LeadFlo",
     oneLiner:
       "I designed LeadFlo, a single workspace where BDRs take a campaign from targeting to reporting in one place.",
-    tags: ["Sales workflow", "Design system", "Shipped"],
+    tags: ["Digitalization", "Design system", "Hand-off"],
     cover: "/cover-leadflo.webp",
     viewed: false,
   },

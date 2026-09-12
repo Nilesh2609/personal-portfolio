@@ -9,7 +9,7 @@ export const entry: CaseStudyEntry = {
     oneLiner:
       "I redesigned a local hotel's website and booking journey that consistently delivered NPS >50.",
     highlight: "NPS >50",
-    tags: ["0→1", "Booking flow", "Handed off"],
+    tags: ["Modernization", "Founding Designer", "Live"],
     cover: "/cover-hotel-rennschuh.webp",
     viewed: true,
   },

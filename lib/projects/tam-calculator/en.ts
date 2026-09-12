@@ -9,7 +9,7 @@ export const entry: CaseStudyEntry = {
     oneLiner:
       "I designed a calculator app for a data company that cuts data discovery from 4 weeks to under 1.",
     highlight: "from 4 weeks to under 1",
-    tags: ["Market sizing", "Research", "Shipped"],
+    tags: ["0 → 1", "Internal platform", "Shipped"],
     cover: "/cover-tam-calculator.webp",
     viewed: false,
   },

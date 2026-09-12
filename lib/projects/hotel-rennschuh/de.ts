@@ -9,7 +9,7 @@ export const entry: CaseStudyEntry = {
     oneLiner:
       "Ich habe Website und Buchungsstrecke eines lokalen Hotels neu gestaltet — dauerhaft mit einem NPS über 50.",
     highlight: "NPS über 50",
-    tags: ["0→1", "Buchungsstrecke", "Übergeben"],
+    tags: ["Modernisierung", "Founding Designer", "Live"],
     cover: "/cover-hotel-rennschuh.webp",
     viewed: true,
   },

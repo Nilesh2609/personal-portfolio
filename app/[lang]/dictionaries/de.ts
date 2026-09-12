@@ -1,4 +1,5 @@
 import type { BrushText } from "@/lib/i18n";
+import { cursor } from "./cursor/de";
 import type { Dictionary } from "./en";
 
 export const dictionary: Dictionary = {
@@ -83,60 +84,7 @@ export const dictionary: Dictionary = {
 
   home: { caseImage: "Fallstudien-Bild" },
 
-  cursor: {
-    caseStudy: {
-      base: "Fallstudie lesen",
-      returning: "Nochmal lesen",
-      alt: "Nur zu",
-      allSeen: "Du hast alle gesehen",
-      pickOne: "Such dir eine aus",
-    },
-    experiment: "Sieh, was draus wurde",
-    nav: [
-      "Alles, was ich gemacht habe",
-      "Die längere Version von mir",
-      "Herumprobieren",
-      "Schreib mir eine",
-      "Woran ich gerade bin",
-      "Frag ihn was",
-    ],
-    contact: {
-      email: "Sag hallo",
-      resume: "Öffnet ein PDF",
-      linkedin: "Vernetzen, schätze ich",
-    },
-    eggs: { email: "Schreib mir einfach", resume: "Lass dir Zeit" },
-    copyLink: "Für den Gruppenchat",
-    viewAll: "Kommt bald",
-    nextJob: "Lass uns reden",
-    weekend: "Anscheinend am Arbeiten",
-    previously: "Gute Leute",
-    clocks: {
-      "Europe/Berlin": "Hier bin ich",
-      "Asia/Kolkata": "Da komme ich her",
-    },
-    timeThere: [
-      "Dort ist Morgen",
-      "Dort ist Nachmittag",
-      "Dort ist Abend",
-      "Dort schläft man noch",
-    ],
-    everyoneAsleep: "Alle schlafen",
-    tryIt: {
-      nileshai: "Stell ihm eine Frage",
-      partypop: "Plan eine Party",
-    },
-    back: "Zurück zur Arbeit",
-    notFound: "Hier ist nichts",
-    copyright: ["Läuft noch", "Nicht wirklich", "Meistens", "Ja, wirklich"],
-    name: "Das bin ich",
-    stillHere: "Noch da?",
-    idle: "Du hast das Papier gefunden",
-    idleAgain: "Okay, das reicht",
-    banner: "Wird es immer sein",
-    logsEmpty: "Noch nichts",
-    youreHere: "Du bist hier",
-  },
+  cursor,
 
   about: {
     hello: { text: "Hallo", width: 66, viewBoxWidth: 107 } as BrushText,

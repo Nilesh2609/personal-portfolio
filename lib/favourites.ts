@@ -7,6 +7,8 @@ export interface Favourite {
   credit?: string;
   contain?: boolean;
   mat?: string;
+  /** Hover label for this card; falls back to its tab's default. */
+  cursorLabel?: string;
 }
 
 export const favourites: Record<Locale, Favourite[][]> = {
@@ -32,6 +34,7 @@ export const favourites: Record<Locale, Favourite[][]> = {
         image: "/book-doet.jpg",
         mat: "var(--color-ink)",
         contain: true,
+        cursorLabel: "Still right",
       },
       {
         title: "100 Things Every Designer Needs to Know About People",
@@ -39,6 +42,7 @@ export const favourites: Record<Locale, Favourite[][]> = {
         image: "/book-100things.jpg",
         mat: "var(--color-seal)",
         contain: true,
+        cursorLabel: "The one I actually use",
       },
     ],
     [
@@ -167,6 +171,7 @@ export const favourites: Record<Locale, Favourite[][]> = {
         image: "/book-doet.jpg",
         mat: "var(--color-ink)",
         contain: true,
+        cursorLabel: "Hat immer noch recht",
       },
       {
         title: "100 Things Every Designer Needs to Know About People",
@@ -174,6 +179,7 @@ export const favourites: Record<Locale, Favourite[][]> = {
         image: "/book-100things.jpg",
         mat: "var(--color-seal)",
         contain: true,
+        cursorLabel: "Das nutze ich wirklich",
       },
     ],
     [

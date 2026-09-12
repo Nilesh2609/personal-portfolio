@@ -14,12 +14,17 @@ export function Favourites({
   categories,
   groups,
   imageLabel,
+  tabCursorLabels,
+  itemCursorLabels,
 }: {
   heading: BrushText;
   ariaLabel: string;
   categories: string[];
   groups: Favourite[][];
   imageLabel: string;
+  tabCursorLabels: string[];
+  /** Per tab, for items without a cursorLabel of their own. */
+  itemCursorLabels: string[];
 }) {
   const [selected, setSelected] = useState(0);
   const [hot, setHot] = useState(-1);
@@ -50,6 +55,7 @@ export function Favourites({
                   type="button"
                   role="tab"
                   aria-selected={sel}
+                  data-cursor-label={tabCursorLabels[i]}
                   onClick={() => setSelected(i)}
                   onMouseEnter={() => setHot(i)}
                   onMouseLeave={() => setHot((v) => (v === i ? -1 : v))}
@@ -79,6 +85,7 @@ export function Favourites({
         {groups[selected].map((fav, i) => (
           <div
             key={fav.title}
+            data-cursor-label={fav.cursorLabel ?? itemCursorLabels[selected]}
             onMouseEnter={() => setPlate(i)}
             onMouseLeave={() => setPlate((v) => (v === i ? -1 : v))}
             className="flex flex-col gap-3.5"

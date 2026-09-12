@@ -45,6 +45,7 @@ export default async function About() {
         <div className="grid grid-cols-1 items-center gap-11 md:grid-cols-2">
           <div className="flex flex-col gap-3">
             <div
+              data-cursor-label={dict.cursor.about.portrait}
               className="bg-paper -rotate-[1.6deg] p-2.5 pb-9 sm:p-3.5 sm:pb-12"
               style={{
                 filter: `url(#tornPlate) ${PAPER_SHADOW}`,
@@ -61,7 +62,10 @@ export default async function About() {
                 />
               </div>
             </div>
-            <p className="text-seal font-brush m-0 px-1 text-[21px] leading-[1.15] text-pretty [filter:url(#brktRoughSmall)]">
+            <p
+              data-cursor-label={dict.cursor.about.caption}
+              className="text-seal font-brush m-0 px-1 text-[21px] leading-[1.15] text-pretty [filter:url(#brktRoughSmall)]"
+            >
               {a.portraitCaption}
             </p>
           </div>
@@ -86,6 +90,8 @@ export default async function About() {
         categories={a.categories}
         groups={favourites[locale]}
         imageLabel={a.imageLabel}
+        tabCursorLabels={dict.cursor.about.tabs}
+        itemCursorLabels={dict.cursor.about.items}
       />
     </SiteShell>
   );

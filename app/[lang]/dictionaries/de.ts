@@ -217,6 +217,11 @@ export const dictionary: Dictionary = {
     cityRequired: "Trag ein, von wo du schreibst, bevor du sie abschickst.",
     signReminder: "Vergiss nicht zu unterschreiben, bevor du sie abschickst.",
     start: "Postkarte schreiben",
+    startMark: {
+      text: "Postkarte schreiben",
+      width: 171,
+      viewBoxWidth: 244,
+    } as BrushText,
     backToWall: "← zurück zur Wand",
     post: "An die Wand hängen",
     posting: "Wird gesendet…",

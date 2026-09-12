@@ -37,17 +37,18 @@ export default async function Page() {
 
   return (
     <SiteShell currentIndex={3} contentClassName="gap-14">
-      <div className="flex flex-col gap-3">
-        <PageTitle title={dict.postcards.title} />
-        <p className="text-ink-soft m-0 max-w-[52ch] text-base leading-[1.7] text-pretty">
-          {dict.postcards.intro}
-        </p>
-      </div>
-
       <PostcardComposer
         copy={dict.postcardComposer}
         today={today}
         approved={approved}
+        intro={
+          <>
+            <PageTitle title={dict.postcards.title} />
+            <p className="text-ink-soft m-0 max-w-[52ch] text-base leading-[1.7] text-pretty">
+              {dict.postcards.intro}
+            </p>
+          </>
+        }
       />
     </SiteShell>
   );

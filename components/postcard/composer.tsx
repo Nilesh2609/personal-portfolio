@@ -1,7 +1,8 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { cn } from "@/lib/utils";
+import type { BrushText } from "@/lib/i18n";
 import { BracketLink } from "@/components/ink/bracket-link";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { SectionHeading } from "@/components/section-heading";
@@ -42,6 +43,7 @@ export type ComposerCopy = {
   cityRequired: string;
   signReminder: string;
   start: string;
+  startMark: BrushText;
   backToWall: string;
   post: string;
   posting: string;
@@ -121,11 +123,14 @@ export function PostcardComposer({
   copy,
   today,
   approved,
+  intro,
 }: {
   copy: ComposerCopy;
   today: string;
   /** Already moderated, so safe to show. Pending cards never reach here. */
   approved: PostcardData[];
+  /** The page title and intro. The button to start a postcard sits right under it. */
+  intro: ReactNode;
 }) {
   const [city, setCity] = useState("");
   const [name, setName] = useState("");
@@ -223,18 +228,7 @@ export function PostcardComposer({
 
   const wall = (
     <section className="flex flex-col gap-8">
-      <SectionHeading
-        label={copy.wallLabel}
-        weight="medium"
-        brush
-        trailing={
-          <BracketLink
-            label={copy.start}
-            onClick={() => setStep("compose")}
-            shift={5}
-          />
-        }
-      />
+      <SectionHeading label={copy.wallLabel} weight="medium" brush />
       {approved.length ? (
         <Wall cards={approved} card={copy.card} flipLabel={copy.flipLabel} />
       ) : (
@@ -245,225 +239,253 @@ export function PostcardComposer({
     </section>
   );
 
-  if (step === "start") return wall;
+  const head = (
+    <div className="flex flex-col gap-3">
+      {intro}
+      {step === "start" && (
+        <div className="-ml-1 self-start pt-3">
+          <BracketLink
+            label={copy.start}
+            labelMark={copy.startMark}
+            onClick={() => setStep("compose")}
+            markScale={1.15}
+            armWidth={20}
+            armHeight={32}
+            shift={6}
+          />
+        </div>
+      )}
+    </div>
+  );
+
+  if (step === "start")
+    return (
+      <>
+        {head}
+        {wall}
+      </>
+    );
 
   return (
-    <div className="flex flex-col gap-7">
-      {/* Leaves the draft alone, so stepping out to the wall costs nothing. */}
-      <div className="-ml-1 self-start">
-        <BracketLink
-          label={copy.backToWall}
-          onClick={() => setStep("start")}
-          shift={5}
-        />
-      </div>
+    <>
+      {head}
+      <div className="flex flex-col gap-7">
+        {/* Leaves the draft alone, so stepping out to the wall costs nothing. */}
+        <div className="-ml-1 self-start">
+          <BracketLink
+            label={copy.backToWall}
+            onClick={() => setStep("start")}
+            shift={5}
+          />
+        </div>
 
-      <div className="flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-14">
-        <div className="flex w-full flex-col gap-5 lg:max-w-[440px]">
-          <div style={{ filter: PAPER_SHADOW }}>
-            <Postcard
-              data={data}
-              face="front"
-              id="preview-front"
-              copy={copy.card}
-            />
-          </div>
-
-          {/* Signing happens on the back, where the writing is. */}
-          <div className="relative">
+        <div className="flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-14">
+          <div className="flex w-full flex-col gap-5 lg:max-w-[440px]">
             <div style={{ filter: PAPER_SHADOW }}>
               <Postcard
                 data={data}
-                face="back"
-                id="preview-back"
+                face="front"
+                id="preview-front"
                 copy={copy.card}
               />
             </div>
-            <div
-              ref={padRef}
-              onPointerDown={(e) => {
-                e.currentTarget.setPointerCapture(e.pointerId);
-                const at = point(e);
-                if (!at) return;
-                drawing.current = true;
-                addStroke(`M ${at}`);
-              }}
-              onPointerMove={(e) => {
-                if (!drawing.current) return;
-                const at = point(e);
-                if (at) addStroke(`L ${at}`);
-              }}
-              onPointerUp={() => {
-                drawing.current = false;
-              }}
-              style={PAD_BOX}
-              tabIndex={0}
-              aria-label={copy.signaturePrompt}
-              className="hover:bg-seal/[.03] absolute cursor-crosshair touch-none transition-colors duration-150"
-            >
-              {!signature && (
-                <span
-                  className="text-taupe-deep pointer-events-none absolute font-mono text-[10px] tracking-[.12em] uppercase"
-                  style={{ left: "4%", top: "70%" }}
+
+            {/* Signing happens on the back, where the writing is. */}
+            <div className="relative">
+              <div style={{ filter: PAPER_SHADOW }}>
+                <Postcard
+                  data={data}
+                  face="back"
+                  id="preview-back"
+                  copy={copy.card}
+                />
+              </div>
+              <div
+                ref={padRef}
+                onPointerDown={(e) => {
+                  e.currentTarget.setPointerCapture(e.pointerId);
+                  const at = point(e);
+                  if (!at) return;
+                  drawing.current = true;
+                  addStroke(`M ${at}`);
+                }}
+                onPointerMove={(e) => {
+                  if (!drawing.current) return;
+                  const at = point(e);
+                  if (at) addStroke(`L ${at}`);
+                }}
+                onPointerUp={() => {
+                  drawing.current = false;
+                }}
+                style={PAD_BOX}
+                tabIndex={0}
+                aria-label={copy.signaturePrompt}
+                className="hover:bg-seal/[.03] absolute cursor-crosshair touch-none transition-colors duration-150"
+              >
+                {!signature && (
+                  <span
+                    className="text-taupe-deep pointer-events-none absolute font-mono text-[10px] tracking-[.12em] uppercase"
+                    style={{ left: "4%", top: "70%" }}
+                  >
+                    {copy.signaturePrompt}
+                  </span>
+                )}
+              </div>
+            </div>
+
+            <div className="flex items-center justify-between gap-4">
+              <span className="text-taupe-deep font-mono text-[10px] leading-[1.6] tracking-[.06em]">
+                {signature ? copy.signatureHint : copy.signReminder}
+              </span>
+              {signature && (
+                <button
+                  type="button"
+                  onClick={() => setSignature("")}
+                  className="text-seal font-mono text-[10px] tracking-[.12em] uppercase"
                 >
-                  {copy.signaturePrompt}
-                </span>
+                  {copy.clear}
+                </button>
               )}
             </div>
-          </div>
 
-          <div className="flex items-center justify-between gap-4">
-            <span className="text-taupe-deep font-mono text-[10px] leading-[1.6] tracking-[.06em]">
-              {signature ? copy.signatureHint : copy.signReminder}
-            </span>
-            {signature && (
-              <button
-                type="button"
-                onClick={() => setSignature("")}
-                className="text-seal font-mono text-[10px] tracking-[.12em] uppercase"
-              >
-                {copy.clear}
-              </button>
-            )}
-          </div>
-
-          <div className="flex flex-col items-start gap-2 pt-1">
-            <BracketLink
-              label={sending ? copy.posting : copy.post}
-              onClick={post}
-              shift={5}
-              cursorLabel={copy.cursor.send}
-            />
-            {missingCity && (
-              <span
-                role="alert"
-                className="text-seal max-w-[42ch] font-mono text-[10px] leading-[1.6] tracking-[.06em]"
-              >
-                {copy.cityRequired}
+            <div className="flex flex-col items-start gap-2 pt-1">
+              <BracketLink
+                label={sending ? copy.posting : copy.post}
+                onClick={post}
+                shift={5}
+                cursorLabel={copy.cursor.send}
+              />
+              {missingCity && (
+                <span
+                  role="alert"
+                  className="text-seal max-w-[42ch] font-mono text-[10px] leading-[1.6] tracking-[.06em]"
+                >
+                  {copy.cityRequired}
+                </span>
+              )}
+              {failure && (
+                <span
+                  role="alert"
+                  className="text-seal max-w-[42ch] font-mono text-[10px] leading-[1.6] tracking-[.06em]"
+                >
+                  {failure === "limited" ? copy.postLimited : copy.postFailed}
+                </span>
+              )}
+              <span className="text-taupe-deep max-w-[42ch] font-mono text-[10px] leading-[1.6] tracking-[.06em]">
+                {copy.reviewNote}
               </span>
-            )}
-            {failure && (
-              <span
-                role="alert"
-                className="text-seal max-w-[42ch] font-mono text-[10px] leading-[1.6] tracking-[.06em]"
-              >
-                {failure === "limited" ? copy.postLimited : copy.postFailed}
-              </span>
-            )}
-            <span className="text-taupe-deep max-w-[42ch] font-mono text-[10px] leading-[1.6] tracking-[.06em]">
-              {copy.reviewNote}
-            </span>
+            </div>
           </div>
-        </div>
 
-        <div className="flex w-full flex-col gap-7 lg:max-w-[380px]">
-          <label className="flex flex-col gap-1">
-            <Label required={copy.required}>{copy.city}</Label>
-            <input
-              ref={cityRef}
-              value={city}
-              maxLength={MAX_CITY}
-              required
-              aria-invalid={missingCity}
-              onChange={(e) => {
-                setCity(e.target.value);
-                if (missingCity) setMissingCity(false);
-              }}
-              data-cursor-label={copy.cursor.city}
-              placeholder={copy.cityPlaceholder}
-              className={FIELD}
-            />
-            <Divider />
-          </label>
-
-          <div className="flex flex-col gap-1">
-            <Label>{copy.name}</Label>
-            <div className="flex items-center gap-3">
+          <div className="flex w-full flex-col gap-7 lg:max-w-[380px]">
+            <label className="flex flex-col gap-1">
+              <Label required={copy.required}>{copy.city}</Label>
               <input
-                value={name}
-                maxLength={MAX_NAME}
-                onChange={(e) => setName(e.target.value)}
-                placeholder={copy.namePlaceholder}
+                ref={cityRef}
+                value={city}
+                maxLength={MAX_CITY}
+                required
+                aria-invalid={missingCity}
+                onChange={(e) => {
+                  setCity(e.target.value);
+                  if (missingCity) setMissingCity(false);
+                }}
+                data-cursor-label={copy.cursor.city}
+                placeholder={copy.cityPlaceholder}
                 className={FIELD}
               />
-              <button
-                type="button"
-                onClick={() => setName(generateName())}
-                title={copy.reroll}
-                className="text-seal hover:text-ink flex shrink-0 items-center p-1.5 transition-colors duration-150"
-              >
-                <span className="sr-only">{copy.reroll}</span>
-                <RerollIcon />
-              </button>
-            </div>
-            <Divider />
-          </div>
+              <Divider />
+            </label>
 
-          <label className="flex flex-col gap-1">
-            <span className="flex items-baseline justify-between gap-3">
-              <Label>{copy.message}</Label>
-              <span
-                className={cn(
-                  "font-mono text-[10px] tracking-[.08em] tabular-nums",
-                  MAX_MESSAGE - message.length <= 15
-                    ? "text-seal"
-                    : "text-taupe-deep",
-                )}
-              >
-                {message.length}/{MAX_MESSAGE}
-              </span>
-            </span>
-            <textarea
-              value={message}
-              maxLength={MAX_MESSAGE}
-              rows={2}
-              onChange={(e) => setMessage(e.target.value)}
-              className={cn(FIELD, "resize-none")}
-            />
-            <Divider />
-          </label>
-
-          <div className="flex flex-col gap-2.5">
-            <Label>{copy.paper}</Label>
-            <div className="flex gap-4">
-              {PAPER_IDS.map((option) => (
+            <div className="flex flex-col gap-1">
+              <Label>{copy.name}</Label>
+              <div className="flex items-center gap-3">
+                <input
+                  value={name}
+                  maxLength={MAX_NAME}
+                  onChange={(e) => setName(e.target.value)}
+                  placeholder={copy.namePlaceholder}
+                  className={FIELD}
+                />
                 <button
-                  key={option}
                   type="button"
-                  onClick={() => setPaper(option)}
-                  data-cursor-label={copy.cursor.paper}
-                  className="flex flex-col items-center gap-1.5"
+                  onClick={() => setName(generateName())}
+                  title={copy.reroll}
+                  className="text-seal hover:text-ink flex shrink-0 items-center p-1.5 transition-colors duration-150"
                 >
-                  <span
-                    className="size-9"
-                    style={{
-                      outline:
-                        paper === option
-                          ? "1.5px solid var(--color-seal)"
-                          : "none",
-                      outlineOffset: 3,
-                    }}
-                  >
-                    <PaperSwatch paper={option} />
-                  </span>
-                  <span
-                    className="font-mono text-[9px] tracking-[.1em] uppercase"
-                    style={{
-                      color:
-                        paper === option
-                          ? "var(--color-ink)"
-                          : "var(--color-taupe-deep)",
-                    }}
-                  >
-                    {copy.papers[option]}
-                  </span>
+                  <span className="sr-only">{copy.reroll}</span>
+                  <RerollIcon />
                 </button>
-              ))}
+              </div>
+              <Divider />
             </div>
-            <Divider />
+
+            <label className="flex flex-col gap-1">
+              <span className="flex items-baseline justify-between gap-3">
+                <Label>{copy.message}</Label>
+                <span
+                  className={cn(
+                    "font-mono text-[10px] tracking-[.08em] tabular-nums",
+                    MAX_MESSAGE - message.length <= 15
+                      ? "text-seal"
+                      : "text-taupe-deep",
+                  )}
+                >
+                  {message.length}/{MAX_MESSAGE}
+                </span>
+              </span>
+              <textarea
+                value={message}
+                maxLength={MAX_MESSAGE}
+                rows={2}
+                onChange={(e) => setMessage(e.target.value)}
+                className={cn(FIELD, "resize-none")}
+              />
+              <Divider />
+            </label>
+
+            <div className="flex flex-col gap-2.5">
+              <Label>{copy.paper}</Label>
+              <div className="flex gap-4">
+                {PAPER_IDS.map((option) => (
+                  <button
+                    key={option}
+                    type="button"
+                    onClick={() => setPaper(option)}
+                    data-cursor-label={copy.cursor.paper}
+                    className="flex flex-col items-center gap-1.5"
+                  >
+                    <span
+                      className="size-9"
+                      style={{
+                        outline:
+                          paper === option
+                            ? "1.5px solid var(--color-seal)"
+                            : "none",
+                        outlineOffset: 3,
+                      }}
+                    >
+                      <PaperSwatch paper={option} />
+                    </span>
+                    <span
+                      className="font-mono text-[9px] tracking-[.1em] uppercase"
+                      style={{
+                        color:
+                          paper === option
+                            ? "var(--color-ink)"
+                            : "var(--color-taupe-deep)",
+                      }}
+                    >
+                      {copy.papers[option]}
+                    </span>
+                  </button>
+                ))}
+              </div>
+              <Divider />
+            </div>
           </div>
         </div>
       </div>
-    </div>
+    </>
   );
 }

@@ -212,6 +212,11 @@ export const dictionary = {
     cityRequired: "Add where you're writing from before you post.",
     signReminder: "Don't forget to sign before you post.",
     start: "Create your postcard",
+    startMark: {
+      text: "Create your postcard",
+      width: 176,
+      viewBoxWidth: 252,
+    } as BrushText,
     backToWall: "← back to the wall",
     post: "Post it to the wall",
     posting: "Posting…",

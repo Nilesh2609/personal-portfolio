@@ -54,8 +54,7 @@ export const cursor: CursorLabels = {
   logsEmpty: "Noch nichts",
   youreHere: "Du bist hier",
   about: {
-    portrait: "Bayern, August",
-    caption: "Guter Tag war das",
+    portrait: "Guter Tag war das",
     tabs: [
       "Was ich gelesen habe",
       "Was ich immer wieder schaue",

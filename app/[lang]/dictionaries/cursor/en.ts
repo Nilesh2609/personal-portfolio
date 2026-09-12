@@ -54,8 +54,8 @@ export const cursor = {
   logsEmpty: "Nothing yet",
   youreHere: "You're here",
   about: {
-    portrait: "Bavaria, August",
-    caption: "Good day, that",
+    /** The portrait and its caption together. */
+    portrait: "Good day, that",
     /** One per favourites tab, in the order of about.categories. */
     tabs: [
       "What I've read",

@@ -37,7 +37,7 @@ export function MobileHeader({
   }
 
   return (
-    <header className="bg-canvas/95 supports-backdrop-filter:backdrop-blur-sm sticky top-0 z-40 md:hidden">
+    <header className="bg-canvas/95 supports-backdrop-filter:backdrop-blur-sm sticky top-(--wip-h) z-40 md:hidden">
       <div className="flex h-14 items-center justify-between gap-3 px-4">
         <Link href={homeHref} aria-label={homeLabel} className="flex items-center">
           <NameMark width={100} />

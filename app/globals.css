@@ -72,6 +72,10 @@
   --radius: 0.125rem;
   /* Brush labels drawn as SVG are sized by width; this grows them all at once. */
   --brush-scale: 1.2;
+  /* The work in progress strip sticks above every page; sticky headers and
+     anchor jumps start below it. */
+  --wip-h: 44px;
+  scroll-padding-top: var(--wip-h);
 
   --background: var(--color-paper);
   --foreground: var(--color-ink);

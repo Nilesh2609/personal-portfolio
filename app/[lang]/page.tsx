@@ -4,7 +4,11 @@ import { CaseCard } from "@/components/case-card";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { LanguageSwitch } from "@/components/language-switch";
 import { LocalClock } from "@/components/local-clock";
-import { caseStudies, featuredSlugs } from "@/lib/case-studies";
+import {
+  caseStudies,
+  caseStudySlugs,
+  featuredSlugs,
+} from "@/lib/case-studies";
 import { CLOCKS } from "@/lib/constants";
 import { getDictionary, getLocale } from "./dictionaries";
 
@@ -19,6 +23,7 @@ export default async function Home() {
           <LocalClock
             label={CLOCKS[0].label}
             timeZone={CLOCKS[0].timeZone}
+            cursorLabel={dict.cursor.clocks[CLOCKS[0].timeZone]}
             className="text-taupe-text font-mono text-[11px] tracking-[.16em] whitespace-nowrap uppercase"
           />
           <span className="text-ink flex-1 leading-none">
@@ -43,11 +48,8 @@ export default async function Home() {
                 caseStudy={caseStudy}
                 imageLabel={dict.home.caseImage}
                 index={i}
-                cursorLabel={
-                  caseStudy.kind === "case"
-                    ? dict.cursor.caseStudy
-                    : dict.cursor.sideProject
-                }
+                cursorLabels={dict.cursor.caseStudy}
+                allSlugs={caseStudySlugs}
               />
             ))}
         </div>

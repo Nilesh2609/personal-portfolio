@@ -51,6 +51,8 @@ export type ComposerCopy = {
   wallLabel: string;
   wallEmpty: string;
   flipLabel: string;
+  /** Hover labels for the city field, the paper options and the send button. */
+  cursor: { city: string; paper: string; send: string };
 };
 
 /** The overlay covers the whole card, so a signature can go anywhere on it. */
@@ -330,6 +332,7 @@ export function PostcardComposer({
               label={sending ? copy.posting : copy.post}
               onClick={post}
               shift={5}
+              cursorLabel={copy.cursor.send}
             />
             {missingCity && (
               <span
@@ -366,6 +369,7 @@ export function PostcardComposer({
                 setCity(e.target.value);
                 if (missingCity) setMissingCity(false);
               }}
+              data-cursor-label={copy.cursor.city}
               placeholder={copy.cityPlaceholder}
               className={FIELD}
             />
@@ -427,6 +431,7 @@ export function PostcardComposer({
                   key={option}
                   type="button"
                   onClick={() => setPaper(option)}
+                  data-cursor-label={copy.cursor.paper}
                   className="flex flex-col items-center gap-1.5"
                 >
                   <span

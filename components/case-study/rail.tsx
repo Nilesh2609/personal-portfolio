@@ -13,6 +13,7 @@ export function CaseStudyRail({
   locale,
   backHref,
   backLabel,
+  backCursorLabel,
   heading,
   items,
   ask,
@@ -21,6 +22,7 @@ export function CaseStudyRail({
   locale: Locale;
   backHref: string;
   backLabel: string;
+  backCursorLabel: string;
   heading: string;
   items: ContentsEntry[];
   ask: string;
@@ -29,7 +31,11 @@ export function CaseStudyRail({
   return (
     <div className="flex flex-col gap-6">
       <span className="-ml-1 self-start">
-        <BracketLink href={backHref} label={backLabel} />
+        <BracketLink
+          href={backHref}
+          label={backLabel}
+          cursorLabel={backCursorLabel}
+        />
       </span>
       <Contents heading={heading} items={items} />
       <LanguagePrompt ask={ask} action={action} to={otherLocale(locale)} />

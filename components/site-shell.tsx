@@ -28,6 +28,7 @@ export async function SiteShell({
   const items = dict.nav.items.map((label, i) => ({
     label,
     href: localePath(locale, EXPLORE_PATHS[i]),
+    cursorLabel: dict.cursor.nav[i],
   }));
 
   const panels = (
@@ -45,6 +46,8 @@ export async function SiteShell({
         viewAll={dict.nav.viewAll}
         viewAllMark={dict.nav.viewAllMark}
         viewAllHref={localePath(locale, "/journal")}
+        viewAllCursorLabel={dict.cursor.viewAll}
+        emptyCursorLabel={dict.cursor.logsEmpty}
       />
     </>
   );
@@ -54,6 +57,7 @@ export async function SiteShell({
       <MobileHeader
         homeHref={localePath(locale, "/")}
         homeLabel={`${SITE_NAME} — ${dict.nav.homeLabel}`}
+        nameCursorLabel={dict.cursor.name}
         menuLabel={dict.nav.menu}
         closeLabel={dict.nav.close}
         languageSwitch={<LanguageSwitch compact />}
@@ -61,6 +65,7 @@ export async function SiteShell({
           <LocalClock
             label={CLOCKS[0].label}
             timeZone={CLOCKS[0].timeZone}
+            cursorLabel={dict.cursor.clocks[CLOCKS[0].timeZone]}
             className="text-taupe-text font-mono text-[10px] tracking-[.14em] whitespace-nowrap uppercase"
           />
         }

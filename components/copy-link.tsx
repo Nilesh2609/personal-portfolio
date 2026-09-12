@@ -10,11 +10,13 @@ export function CopyLink({
   mark,
   doneLabel,
   doneMark,
+  cursorLabel,
 }: {
   label: string;
   mark: BrushText;
   doneLabel: string;
   doneMark: BrushText;
+  cursorLabel: string;
 }) {
   const [done, setDone] = useState(false);
 
@@ -35,6 +37,7 @@ export function CopyLink({
       labelMark={done ? doneMark : mark}
       markScale={0.9}
       shift={4}
+      cursorLabel={cursorLabel}
     />
   );
 }

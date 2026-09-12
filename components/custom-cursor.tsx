@@ -1,42 +1,37 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { CUSTOM_CURSOR } from "@/lib/constants";
+import { HoverMemory, LABELLED } from "@/lib/cursor-labels";
+import { crumpledTransform, cursorTransitions } from "@/lib/cursor-motion";
+import { useMediaQuery } from "@/lib/use-media-query";
 
 /**
  * The site's cursor: a paper ball that opens out into a torn strip over
- * elements carrying data-cursor-label. One fixed element follows the pointer,
+ * labelled elements (see HoverMemory). One fixed element follows the pointer,
  * and the ball and the strip inside it share its origin. Only on
  * hover-capable pointers; with reduced motion the strip swaps in without
- * animating.
+ * animating, and the long-hover and idle notes are skipped.
  */
-export function CustomCursor() {
+export function CustomCursor({
+  stillHere,
+  idle,
+  idleAgain,
+}: {
+  stillHere: string;
+  idle: string;
+  idleAgain: string;
+}) {
   const cursorRef = useRef<HTMLSpanElement>(null);
   const ballRef = useRef<HTMLSpanElement>(null);
   const slotRef = useRef<HTMLSpanElement>(null);
   const stripRef = useRef<HTMLSpanElement>(null);
   const wordsRef = useRef<HTMLSpanElement>(null);
   const refreshRef = useRef<(() => void) | null>(null);
-  const [enabled, setEnabled] = useState(false);
-  const [reduced, setReduced] = useState(false);
+  const enabled = useMediaQuery(CUSTOM_CURSOR.hoverQuery);
+  const reduced = useMediaQuery(CUSTOM_CURSOR.reducedMotionQuery);
   const pathname = usePathname();
-
-  useEffect(() => {
-    const hover = window.matchMedia(CUSTOM_CURSOR.hoverQuery);
-    const motion = window.matchMedia(CUSTOM_CURSOR.reducedMotionQuery);
-    const sync = () => {
-      setEnabled(hover.matches);
-      setReduced(motion.matches);
-    };
-    sync();
-    hover.addEventListener("change", sync);
-    motion.addEventListener("change", sync);
-    return () => {
-      hover.removeEventListener("change", sync);
-      motion.removeEventListener("change", sync);
-    };
-  }, []);
 
   useEffect(() => {
     refreshRef.current?.();
@@ -53,22 +48,30 @@ export function CustomCursor() {
       rootAttribute,
       labelAttribute,
       textFieldSelector,
-      ballSize,
       edge,
       lerp,
       easing,
-      open,
       close,
-      crumpleTilt,
       ballOpenScale,
+      longHoverMs,
+      crossfadeMs,
+      idleMs,
     } = CUSTOM_CURSOR;
     const root = document.documentElement;
     const pointer = { x: 0, y: 0 };
     const drawn = { x: 0, y: 0 };
+    const memory = new HoverMemory();
     let seen = false;
+    /** undefined makes the next show() look again, as after a focus change. */
+    let hovered: Element | null | undefined = null;
     let text = "";
     let frame = 0;
     let closedAt = -Infinity;
+    let lingerTimer = 0;
+    let swapTimer = 0;
+    let restTimer = 0;
+    let lingered = false;
+    let resting = false;
 
     /**
      * Centres the strip on the ball, pushed back inside the viewport near an
@@ -90,27 +93,14 @@ export function CustomCursor() {
       strip!.style.transformOrigin = `${drawn.x - left}px center`;
     }
 
-    /** The strip squeezed down to the ball's footprint and tipped, as it sits before it opens. */
-    function crumpled() {
-      const x = Math.min(1, ballSize / strip!.offsetWidth);
-      const y = Math.min(1, ballSize / strip!.offsetHeight);
-      return `rotate(${crumpleTilt}deg) scale(${x}, ${y})`;
-    }
+    const crumpled = () =>
+      crumpledTransform(strip!.offsetWidth, strip!.offsetHeight);
 
     function pose(opened: boolean) {
-      if (reduced) {
-        strip!.style.transition = "none";
-        ball!.style.transition = "none";
-        words!.style.transition = "none";
-      } else {
-        const timing = opened ? open : close;
-        const fadeDelay = opened ? 0 : close.stripMs - close.fadeMs;
-        const ballDelay = opened ? 0 : close.ballDelayMs;
-        const wordsDelay = opened ? open.wordsDelayMs : 0;
-        strip!.style.transition = `transform ${timing.stripMs}ms ${easing}, opacity ${timing.fadeMs}ms ${easing} ${fadeDelay}ms`;
-        ball!.style.transition = `transform ${timing.ballMs}ms ${easing} ${ballDelay}ms, opacity ${timing.ballMs}ms ${easing} ${ballDelay}ms`;
-        words!.style.transition = `opacity ${timing.wordsMs}ms ${easing} ${wordsDelay}ms`;
-      }
+      const transitions = cursorTransitions(opened);
+      strip!.style.transition = reduced ? "none" : transitions.strip;
+      ball!.style.transition = reduced ? "none" : transitions.ball;
+      words!.style.transition = reduced ? "none" : transitions.words;
       strip!.style.transform = opened ? "rotate(0deg) scale(1, 1)" : crumpled();
       strip!.style.opacity = opened ? "1" : "0";
       ball!.style.transform = `scale(${opened ? ballOpenScale : 1})`;
@@ -128,29 +118,69 @@ export function CustomCursor() {
       frame = settled ? 0 : requestAnimationFrame(tick);
     }
 
-    function show(target: Element | null) {
-      const inField = !!target?.closest(textFieldSelector);
-      cursor!.style.opacity = seen && !inField ? "1" : "0";
-      const next = inField
-        ? ""
-        : (target?.closest(`[${labelAttribute}]`)?.getAttribute(labelAttribute) ??
-          "");
-      if (next === text) return;
+    /** Sets the words and opens the strip out of the ball, or just swaps the words if it is already open. */
+    function unfurl(label: string) {
       const opening = !text;
-      text = next;
-      if (!next) {
-        closedAt = performance.now();
-        return pose(false);
-      }
-      words!.textContent = next;
-      if (!opening) return;
+      text = label;
+      words!.textContent = label;
       place();
+      if (!opening) return;
       if (performance.now() - closedAt > close.stripMs) {
         strip!.style.transition = "none";
         strip!.style.transform = crumpled();
         void strip!.offsetWidth;
       }
       pose(true);
+    }
+
+    function fold() {
+      if (!text) return;
+      text = "";
+      lingered = false;
+      closedAt = performance.now();
+      pose(false);
+    }
+
+    /** Cross-fades the words to a nudge after a long hover on one element. */
+    function linger() {
+      lingered = true;
+      words!.style.transition = `opacity ${crossfadeMs}ms ${easing}`;
+      words!.style.opacity = "0";
+      swapTimer = window.setTimeout(() => {
+        words!.textContent = stillHere;
+        words!.style.opacity = "1";
+        place();
+      }, crossfadeMs);
+    }
+
+    /** A cursor left still over nothing labelled turns up a strip of its own. */
+    function rest() {
+      const under = document.elementFromPoint(pointer.x, pointer.y);
+      if (!seen || hovered || under?.closest(textFieldSelector)) return;
+      resting = true;
+      unfurl(memory.rest(idle, idleAgain));
+    }
+
+    function show(target: Element | null) {
+      const field = target?.closest(textFieldSelector);
+      const typing =
+        !!field &&
+        (!field.hasAttribute(labelAttribute) || document.activeElement === field);
+      cursor!.style.opacity = seen && !typing ? "1" : "0";
+      const host = typing ? null : (target?.closest(LABELLED) ?? null);
+      if (host === hovered) return;
+      hovered = host;
+      resting = false;
+      clearTimeout(lingerTimer);
+      clearTimeout(swapTimer);
+      const next = host ? memory.hover(host) : "";
+      if (!next) return fold();
+      if (lingered) {
+        lingered = false;
+        words!.style.opacity = "1";
+      }
+      unfurl(next);
+      if (!reduced) lingerTimer = window.setTimeout(linger, longHoverMs);
     }
 
     function onMove(event: PointerEvent) {
@@ -163,34 +193,59 @@ export function CustomCursor() {
         drawn.y = pointer.y;
         place();
       }
+      clearTimeout(restTimer);
+      if (resting) {
+        resting = false;
+        fold();
+      }
       show(event.target as Element);
+      if (!reduced) restTimer = window.setTimeout(rest, idleMs);
       if (!frame) frame = requestAnimationFrame(tick);
     }
 
     const refresh = () => {
       if (seen) show(document.elementFromPoint(pointer.x, pointer.y));
     };
+    const onFocusChange = () => {
+      hovered = undefined;
+      refresh();
+    };
+    const onClick = (event: MouseEvent) => {
+      const host = (event.target as Element).closest?.(LABELLED);
+      if (host) memory.click(host);
+    };
     const onLeave = () => {
       seen = false;
+      clearTimeout(restTimer);
+      hovered = undefined;
       show(null);
     };
 
     root.setAttribute(rootAttribute, "");
     pose(false);
     document.addEventListener("pointermove", onMove, { passive: true });
+    document.addEventListener("click", onClick, true);
+    document.addEventListener("focusin", onFocusChange);
+    document.addEventListener("focusout", onFocusChange);
     window.addEventListener("scroll", refresh, { passive: true });
     root.addEventListener("mouseleave", onLeave);
     refreshRef.current = refresh;
     return () => {
       document.removeEventListener("pointermove", onMove);
+      document.removeEventListener("click", onClick, true);
+      document.removeEventListener("focusin", onFocusChange);
+      document.removeEventListener("focusout", onFocusChange);
       window.removeEventListener("scroll", refresh);
       root.removeEventListener("mouseleave", onLeave);
       cancelAnimationFrame(frame);
+      clearTimeout(lingerTimer);
+      clearTimeout(swapTimer);
+      clearTimeout(restTimer);
       refreshRef.current = null;
       root.removeAttribute(rootAttribute);
       cursor.style.opacity = "0";
     };
-  }, [enabled, reduced]);
+  }, [enabled, reduced, stillHere, idle, idleAgain]);
 
   if (!enabled) return null;
 

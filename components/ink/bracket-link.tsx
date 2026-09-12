@@ -125,6 +125,8 @@ export function BracketLink({
   gap = "gap-2",
   disabled = false,
   cursorLabel,
+  newTab = false,
+  cursorEgg,
 }: {
   href?: string;
   onClick?: () => void;
@@ -139,6 +141,10 @@ export function BracketLink({
   disabled?: boolean;
   /** The label that trails the cursor while it is over this link. */
   cursorLabel?: string;
+  /** Opens the link in a new tab, for links that leave the site. */
+  newTab?: boolean;
+  /** A hover-count easter egg: which kind, and what it says. */
+  cursorEgg?: { kind: string; label: string };
 }) {
   const [hot, setHot] = useState(false);
   const shared = {
@@ -168,12 +174,24 @@ export function BracketLink({
     <Link
       href={href}
       data-cursor-label={cursorLabel}
+      data-cursor-egg={cursorEgg?.kind}
+      data-cursor-label-egg={cursorEgg?.label}
+      target={newTab ? "_blank" : undefined}
+      rel={newTab ? "noopener noreferrer" : undefined}
       {...shared}
     >
       {inner}
     </Link>
   ) : (
-    <button type="button" onClick={onClick} disabled={disabled} {...shared}>
+    <button
+      type="button"
+      onClick={onClick}
+      disabled={disabled}
+      data-cursor-label={cursorLabel}
+      data-cursor-egg={cursorEgg?.kind}
+      data-cursor-label-egg={cursorEgg?.label}
+      {...shared}
+    >
       {inner}
     </button>
   );

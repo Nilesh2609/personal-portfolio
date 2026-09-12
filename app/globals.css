@@ -143,6 +143,10 @@
   ) {
     cursor: text;
   }
+  /* A labelled field shows the drawn cursor and its label until it is focused for typing. */
+  [data-custom-cursor] :is(input, textarea)[data-cursor-label]:not(:focus) {
+    cursor: none;
+  }
 }
 
 @keyframes draw-down {

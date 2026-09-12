@@ -9,21 +9,33 @@ import { Statement } from "@/components/ink/statement";
 import {
   CARD_HOVER,
   CARD_TILTS,
+  CUSTOM_CURSOR,
   PAPER_SHADOW,
   TAG_SEPARATOR,
 } from "@/lib/constants";
 import type { CaseStudy } from "@/lib/case-studies";
+import { VISITED_WORK_LABEL_FN } from "@/lib/cursor-labels";
 
 export function CaseCard({
   caseStudy,
   imageLabel,
   index,
-  cursorLabel,
+  cursorLabels,
+  allSlugs,
 }: {
   caseStudy: CaseStudy;
   imageLabel: string;
   index: number;
-  cursorLabel: string;
+  /** First visit, already read, all read, from the second hover, and after looking at two cards without picking. */
+  cursorLabels: {
+    base: string;
+    returning: string;
+    allSeen: string;
+    alt: string;
+    pickOne: string;
+  };
+  /** Every case study slug, so the card can tell when all of them have been read. */
+  allSlugs: readonly string[];
 }) {
   const [hot, setHot] = useState(false);
   const tilt = CARD_TILTS[index % CARD_TILTS.length];
@@ -31,7 +43,15 @@ export function CaseCard({
   return (
     <Link
       href={`/work/${caseStudy.slug}`}
-      data-cursor-label={cursorLabel}
+      data-cursor-label={cursorLabels.base}
+      data-cursor-label-fn={VISITED_WORK_LABEL_FN}
+      data-cursor-label-return={cursorLabels.returning}
+      data-cursor-label-alt={cursorLabels.alt}
+      data-cursor-slug={caseStudy.slug}
+      data-cursor-slugs={JSON.stringify(allSlugs)}
+      data-cursor-label-all-seen={cursorLabels.allSeen}
+      data-cursor-egg={CUSTOM_CURSOR.eggs.caseStudy}
+      data-cursor-label-egg={cursorLabels.pickOne}
       onMouseEnter={() => setHot(true)}
       onMouseLeave={() => setHot(false)}
       onFocus={() => setHot(true)}

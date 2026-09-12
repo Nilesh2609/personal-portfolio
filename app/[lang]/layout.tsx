@@ -51,7 +51,7 @@ export default async function RootLayout({
   children,
   params,
 }: LayoutProps<"/[lang]">) {
-  const { lang } = await params;
+  const [{ lang }, dict] = await Promise.all([params, getDictionary()]);
   return (
     <html
       lang={lang}
@@ -62,7 +62,11 @@ export default async function RootLayout({
         <WipBanner />
         {children}
         <Footer />
-        <CustomCursor />
+        <CustomCursor
+          stillHere={dict.cursor.stillHere}
+          idle={dict.cursor.idle}
+          idleAgain={dict.cursor.idleAgain}
+        />
       </body>
     </html>
   );

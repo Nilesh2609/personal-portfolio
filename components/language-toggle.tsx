@@ -11,6 +11,7 @@ import {
   type Locale,
 } from "@/lib/i18n";
 import { BrushHeading } from "@/components/ink/brush-heading";
+import { greetingLabelFn } from "@/lib/cursor-labels";
 import { cn } from "@/lib/utils";
 
 const ARM =
@@ -52,12 +53,15 @@ export function LanguageToggle({
   marks,
   ariaLabel,
   compact = false,
+  hereLabel,
 }: {
   locale: Locale;
   labels: Record<Locale, string>;
   marks: Record<Locale, BrushText>;
   ariaLabel: string;
   compact?: boolean;
+  /** Shown on the button for the language already in use, instead of its greeting. */
+  hereLabel: string;
 }) {
   const pathname = usePathname();
   const [hot, setHot] = useState<Locale | null>(null);
@@ -96,6 +100,8 @@ export function LanguageToggle({
             <Link
               href={href}
               hrefLang={code}
+              data-cursor-label={selected ? hereLabel : undefined}
+              data-cursor-label-fn={selected ? undefined : greetingLabelFn(code)}
               aria-current={selected ? "true" : undefined}
               onMouseEnter={() => setHot(code)}
               onMouseLeave={() => setHot((v) => (v === code ? null : v))}

@@ -13,7 +13,7 @@ export function ExploreNav({
   currentIndex = -1,
 }: {
   heading: BrushText;
-  items: { label: string; href: string }[];
+  items: { label: string; href: string; cursorLabel: string }[];
   currentIndex?: number;
 }) {
   const [hot, setHot] = useState(-1);
@@ -39,6 +39,7 @@ export function ExploreNav({
             <li key={item.href}>
               <Link
                 href={item.href}
+                data-cursor-label={item.cursorLabel}
                 aria-current={current ? "page" : undefined}
                 onMouseEnter={() => setHot(i)}
                 onMouseLeave={() => setHot((v) => (v === i ? -1 : v))}

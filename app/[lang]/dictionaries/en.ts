@@ -8,7 +8,11 @@ export const dictionary = {
     role: "Product designer & design engineer",
     intro:
       "Driven by the passion for designing a better future — I believe design creates culture, culture shapes values, and values determine our future.",
-    previously: "Previously @Hotel Rennschuh GmbH — looking for my next job",
+    /** The lead-in and the call to action carry their own hover labels; the call to action links to email. */
+    previously: {
+      lead: "Previously @Hotel Rennschuh GmbH",
+      cta: "looking for my next job",
+    },
   },
 
   contact: { email: "Email", resume: "Résumé", linkedin: "LinkedIn" },
@@ -65,16 +69,72 @@ export const dictionary = {
     copiedMark: { text: "Copied", width: 51, viewBoxWidth: 73 } as BrushText,
     elsewhere: "Elsewhere",
     time: "Time",
-    copyright:
-      "© Nilesh Suvarna 2026 · all rights reserved · human generated work · created in Germany",
+    /** Kept in parts so each can carry its own hover label; shown joined with " · ". */
+    copyright: [
+      "© Nilesh Suvarna 2026",
+      "all rights reserved",
+      "human generated work",
+      "created in Germany",
+    ],
   },
 
   home: { caseImage: "case study image" },
 
   cursor: {
-    caseStudy: "Read the case study",
-    sideProject: "See the project",
-    tryIt: "Open the live app",
+    caseStudy: {
+      base: "Read case study",
+      returning: "Read it again",
+      alt: "Go on",
+      allSeen: "You've seen them all",
+      pickOne: "Pick one",
+    },
+    experiment: "See what it became",
+    nav: [
+      "Everything I've made",
+      "The longer me",
+      "Playing around",
+      "Leave me one",
+      "What I'm up to",
+      "Ask it something",
+    ],
+    contact: {
+      email: "Say hello",
+      resume: "Opens a PDF",
+      linkedin: "Connect, I guess",
+    },
+    eggs: { email: "Just email me", resume: "Take your time" },
+    copyLink: "For the group chat",
+    viewAll: "Coming soon",
+    nextJob: "Let's talk",
+    weekend: "Working, apparently",
+    previously: "Good people",
+    /** Cities shown by name; the rest say what time of day it is there. */
+    clocks: {
+      "Europe/Berlin": "Where I am",
+      "Asia/Kolkata": "Where I'm from",
+    } as Record<string, string>,
+    timeThere: [
+      "Morning there",
+      "Afternoon there",
+      "Evening there",
+      "Still asleep there",
+    ],
+    everyoneAsleep: "Everyone's asleep",
+    tryIt: {
+      nileshai: "Go ask it something",
+      partypop: "Go plan a party",
+    } as Record<string, string>,
+    back: "Back to the work",
+    notFound: "Nothing here",
+    /** One per copyright part. "Ja, wirklich" is German on purpose, in both languages. */
+    copyright: ["Still going", "Not really", "Mostly", "Ja, wirklich"],
+    name: "That's me",
+    stillHere: "Still here?",
+    idle: "You found the paper",
+    idleAgain: "Okay, that's enough",
+    banner: "Always will be",
+    logsEmpty: "Nothing yet",
+    youreHere: "You're here",
   },
 
   about: {
@@ -216,6 +276,11 @@ export const dictionary = {
     reviewNote: "It goes up on the wall straight away.",
     wallLabel: "On the wall",
     flipLabel: "Turn the postcard over",
+    cursor: {
+      city: "Pick your city",
+      paper: "Nicer paper",
+      send: "Post it",
+    },
   },
 
   comingSoon: {

@@ -23,6 +23,7 @@ import {
   getSideProjectContents,
 } from "@/components/case-study/side-project";
 import { CaseStudyRail } from "@/components/case-study/rail";
+import { RecordVisit } from "@/components/case-study/record-visit";
 import { localePath } from "@/lib/i18n";
 import { getDictionary, getLocale } from "../../dictionaries";
 
@@ -67,6 +68,7 @@ export default async function CaseStudyPage({
           locale={locale}
           backHref={backHref}
           backLabel={w.back}
+          backCursorLabel={dict.cursor.back}
           heading={w.contents}
           items={contents}
           ask={w.readAsk}
@@ -74,9 +76,14 @@ export default async function CaseStudyPage({
         />
       }
     >
+      <RecordVisit slug={slug} />
       {/* The rail carries the way back where it is shown; this is its stand-in. */}
       <span className="-ml-1 self-start md:hidden">
-        <BracketLink href={backHref} label={w.back} />
+        <BracketLink
+          href={backHref}
+          label={w.back}
+          cursorLabel={dict.cursor.back}
+        />
       </span>
       {body}
       <Signpost
@@ -110,7 +117,7 @@ export default async function CaseStudyPage({
       card={side.card}
       page={side.page}
       labels={w}
-      linkCursorLabel={dict.cursor.tryIt}
+      linkCursorLabel={dict.cursor.tryIt[slug]}
     />,
   );
 }

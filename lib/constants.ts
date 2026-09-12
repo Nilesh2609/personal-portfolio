@@ -70,6 +70,9 @@ export const REVEAL_STAGGER_MS = 70;
 /** Torn-edge outlines on black paper: readable at rest, brighter under the cursor. */
 export const INK_EDGE_OPACITY = { rest: 0.42, hot: 0.75 } as const;
 
+/** localStorage key holding the case study slugs this browser has opened. */
+export const VISITED_WORK_KEY = "visited-work";
+
 /** The paper-ball cursor that unfolds into a torn strip. Drawn by CustomCursor; globals.css hides the native pointer. */
 export const CUSTOM_CURSOR = {
   hoverQuery: "(hover: hover)",
@@ -77,6 +80,28 @@ export const CUSTOM_CURSOR = {
   /** Set on <html> while the drawn cursor is mounted, so the native one is only hidden when there is a replacement. */
   rootAttribute: "data-custom-cursor",
   labelAttribute: "data-cursor-label",
+  /** Names a function in cursorLabelFns, for labels worked out when the pointer arrives. */
+  labelFnAttribute: "data-cursor-label-fn",
+  /** Replaces the label from the second hover on the same element in one page session. */
+  labelAltAttribute: "data-cursor-label-alt",
+  /** Inputs read by the label functions in cursorLabelFns. */
+  returnLabelAttribute: "data-cursor-label-return",
+  slugAttribute: "data-cursor-slug",
+  zoneAttribute: "data-cursor-zone",
+  slotsAttribute: "data-cursor-slots",
+  allSeenLabelAttribute: "data-cursor-label-all-seen",
+  nightLabelAttribute: "data-cursor-label-night",
+  weekendLabelAttribute: "data-cursor-label-weekend",
+  slugsAttribute: "data-cursor-slugs",
+  /** Marks an element for a hover-count easter egg; what it says goes in data-cursor-label-egg. */
+  eggAttribute: "data-cursor-egg",
+  eggLabelAttribute: "data-cursor-label-egg",
+  eggs: { email: "email", resume: "resume", caseStudy: "case-study" },
+  /** A hover this long on one element swaps its label for a nudge. */
+  longHoverMs: 4000,
+  crossfadeMs: 180,
+  /** A pointer left this still over nothing labelled turns up the strip on its own. */
+  idleMs: 6000,
   /** Fields that keep the native caret; the drawn cursor hides over them. */
   textFieldSelector:
     'input:not([type="checkbox"], [type="radio"], [type="button"], [type="submit"], [type="range"], [type="color"], [type="file"]), textarea, [contenteditable="true"]',

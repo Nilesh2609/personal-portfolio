@@ -34,7 +34,7 @@ export default async function Experiments() {
             imageLabel={dict.experiments.imageLabel}
             index={i}
             href={localePath(locale, `/work/${experiment.slug}`)}
-            cursorLabel={dict.cursor.sideProject}
+            cursorLabel={dict.cursor.experiment}
           />
         ))}
       </div>

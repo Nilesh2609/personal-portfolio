@@ -23,6 +23,7 @@ export default async function NotFound() {
       </p>
       <Link
         href={localePath(locale, "/")}
+        data-cursor-label={dict.cursor.notFound}
         className="text-seal font-mono text-[11px] tracking-[.16em] uppercase"
       >
         {nf.back}

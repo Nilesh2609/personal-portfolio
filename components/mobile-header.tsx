@@ -16,6 +16,7 @@ import { BrushRule } from "@/components/ink/brush-rule";
 export function MobileHeader({
   homeHref,
   homeLabel,
+  nameCursorLabel,
   menuLabel,
   closeLabel,
   languageSwitch,
@@ -24,6 +25,7 @@ export function MobileHeader({
 }: {
   homeHref: string;
   homeLabel: string;
+  nameCursorLabel: string;
   menuLabel: string;
   closeLabel: string;
   languageSwitch: ReactNode;
@@ -39,7 +41,12 @@ export function MobileHeader({
   return (
     <header className="bg-canvas/95 supports-backdrop-filter:backdrop-blur-sm sticky top-(--wip-h) z-40 md:hidden">
       <div className="flex h-14 items-center justify-between gap-3 px-4">
-        <Link href={homeHref} aria-label={homeLabel} className="flex items-center">
+        <Link
+          href={homeHref}
+          aria-label={homeLabel}
+          data-cursor-label={nameCursorLabel}
+          className="flex items-center"
+        >
           <NameMark width={100} />
         </Link>
 

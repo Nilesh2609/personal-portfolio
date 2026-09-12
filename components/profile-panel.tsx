@@ -3,7 +3,8 @@ import { SignatureMark } from "@/components/ink/signature-mark";
 import { NameMark } from "@/components/ink/name-mark";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { BracketLink } from "@/components/ink/bracket-link";
-import { SITE_NAME, SOCIAL_LINKS } from "@/lib/constants";
+import { CUSTOM_CURSOR, SITE_NAME, SOCIAL_LINKS } from "@/lib/constants";
+import { WEEKEND_LABEL_FN } from "@/lib/cursor-labels";
 import { localePath } from "@/lib/i18n";
 import { getDictionary, getLocale } from "@/app/[lang]/dictionaries";
 
@@ -14,16 +15,21 @@ export async function ProfilePanel() {
       label: dict.contact.email,
       mark: dict.contactMarks.email,
       href: `mailto:${SOCIAL_LINKS.email}`,
+      cursorLabel: dict.cursor.contact.email,
+      cursorEgg: { kind: CUSTOM_CURSOR.eggs.email, label: dict.cursor.eggs.email },
     },
     {
       label: dict.contact.resume,
       mark: dict.contactMarks.resume,
       href: SOCIAL_LINKS.resume,
+      cursorLabel: dict.cursor.contact.resume,
+      cursorEgg: { kind: CUSTOM_CURSOR.eggs.resume, label: dict.cursor.eggs.resume },
     },
     {
       label: dict.contact.linkedin,
       mark: dict.contactMarks.linkedin,
       href: SOCIAL_LINKS.linkedin,
+      cursorLabel: dict.cursor.contact.linkedin,
     },
   ];
 
@@ -34,6 +40,7 @@ export async function ProfilePanel() {
           href={localePath(locale, "/")}
           className="flex items-center gap-2.5"
           aria-label={`${SITE_NAME} — ${dict.nav.homeLabel}`}
+          data-cursor-label={dict.cursor.name}
         >
           <SignatureMark id="side" height={26} />
           <NameMark width={188} />
@@ -46,7 +53,18 @@ export async function ProfilePanel() {
         {dict.profile.intro}
       </p>
       <span className="text-[14px] italic" style={{ color: "#6f6459" }}>
-        {dict.profile.previously}
+        <span data-cursor-label={dict.cursor.previously}>
+          {dict.profile.previously.lead}
+        </span>
+        {" — "}
+        <a
+          href={`mailto:${SOCIAL_LINKS.email}`}
+          data-cursor-label={dict.cursor.nextJob}
+          data-cursor-label-fn={WEEKEND_LABEL_FN}
+          data-cursor-label-weekend={dict.cursor.weekend}
+        >
+          {dict.profile.previously.cta}
+        </a>
       </span>
       <div className="text-ink -my-1 leading-none">
         <BrushRule weight="heavy" />
@@ -58,6 +76,8 @@ export async function ProfilePanel() {
             href={link.href}
             label={link.label}
             labelMark={link.mark}
+            cursorLabel={link.cursorLabel}
+            cursorEgg={link.cursorEgg}
           />
         ))}
       </div>

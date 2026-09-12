@@ -15,6 +15,8 @@ export function LatestLogs({
   viewAll,
   viewAllMark,
   viewAllHref,
+  viewAllCursorLabel,
+  emptyCursorLabel,
 }: {
   heading: BrushText;
   logs: { kind: string; label: string }[];
@@ -23,6 +25,8 @@ export function LatestLogs({
   viewAll: string;
   viewAllMark: BrushText;
   viewAllHref: string;
+  viewAllCursorLabel: string;
+  emptyCursorLabel: string;
 }) {
   const [hot, setHot] = useState(-1);
 
@@ -43,6 +47,7 @@ export function LatestLogs({
           <div className="flex flex-col gap-2 py-2.5">
             <span
               aria-hidden="true"
+              data-cursor-label={emptyCursorLabel}
               className="text-on-ink-muted font-mono text-[11px] leading-none tracking-[.4em]"
             >
               · · ·
@@ -107,6 +112,7 @@ export function LatestLogs({
             armWidth={16}
             armHeight={26}
             shift={6}
+            cursorLabel={viewAllCursorLabel}
           />
         </div>
       </div>

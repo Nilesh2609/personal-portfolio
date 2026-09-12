@@ -9,8 +9,10 @@ export const dictionary: Dictionary = {
     role: "Produktdesigner & Design Engineer",
     intro:
       "Angetrieben von der Leidenschaft, eine bessere Zukunft zu gestalten — ich glaube, Design schafft Kultur, Kultur prägt Werte, und Werte bestimmen unsere Zukunft.",
-    previously:
-      "Zuletzt @Hotel Rennschuh GmbH — auf der Suche nach dem Nächsten",
+    previously: {
+      lead: "Zuletzt @Hotel Rennschuh GmbH",
+      cta: "auf der Suche nach dem Nächsten",
+    },
   },
 
   contact: { email: "E-Mail", resume: "Lebenslauf", linkedin: "LinkedIn" },
@@ -71,16 +73,69 @@ export const dictionary: Dictionary = {
     copiedMark: { text: "Kopiert", width: 66, viewBoxWidth: 95 } as BrushText,
     elsewhere: "Anderswo",
     time: "Zeit",
-    copyright:
-      "© Nilesh Suvarna 2026 · alle Rechte vorbehalten · von Hand gemacht · erstellt in Deutschland",
+    copyright: [
+      "© Nilesh Suvarna 2026",
+      "alle Rechte vorbehalten",
+      "von Hand gemacht",
+      "erstellt in Deutschland",
+    ],
   },
 
   home: { caseImage: "Fallstudien-Bild" },
 
   cursor: {
-    caseStudy: "Fallstudie lesen",
-    sideProject: "Projekt ansehen",
-    tryIt: "Live-App öffnen",
+    caseStudy: {
+      base: "Fallstudie lesen",
+      returning: "Nochmal lesen",
+      alt: "Nur zu",
+      allSeen: "Du hast alle gesehen",
+      pickOne: "Such dir eine aus",
+    },
+    experiment: "Sieh, was draus wurde",
+    nav: [
+      "Alles, was ich gemacht habe",
+      "Die längere Version von mir",
+      "Herumprobieren",
+      "Schreib mir eine",
+      "Woran ich gerade bin",
+      "Frag ihn was",
+    ],
+    contact: {
+      email: "Sag hallo",
+      resume: "Öffnet ein PDF",
+      linkedin: "Vernetzen, schätze ich",
+    },
+    eggs: { email: "Schreib mir einfach", resume: "Lass dir Zeit" },
+    copyLink: "Für den Gruppenchat",
+    viewAll: "Kommt bald",
+    nextJob: "Lass uns reden",
+    weekend: "Anscheinend am Arbeiten",
+    previously: "Gute Leute",
+    clocks: {
+      "Europe/Berlin": "Hier bin ich",
+      "Asia/Kolkata": "Da komme ich her",
+    },
+    timeThere: [
+      "Dort ist Morgen",
+      "Dort ist Nachmittag",
+      "Dort ist Abend",
+      "Dort schläft man noch",
+    ],
+    everyoneAsleep: "Alle schlafen",
+    tryIt: {
+      nileshai: "Stell ihm eine Frage",
+      partypop: "Plan eine Party",
+    },
+    back: "Zurück zur Arbeit",
+    notFound: "Hier ist nichts",
+    copyright: ["Läuft noch", "Nicht wirklich", "Meistens", "Ja, wirklich"],
+    name: "Das bin ich",
+    stillHere: "Noch da?",
+    idle: "Du hast das Papier gefunden",
+    idleAgain: "Okay, das reicht",
+    banner: "Wird es immer sein",
+    logsEmpty: "Noch nichts",
+    youreHere: "Du bist hier",
   },
 
   about: {
@@ -224,6 +279,11 @@ export const dictionary: Dictionary = {
     reviewNote: "Sie kommt sofort an die Wand.",
     wallLabel: "An der Wand",
     flipLabel: "Postkarte umdrehen",
+    cursor: {
+      city: "Wähl deine Stadt",
+      paper: "Schöneres Papier",
+      send: "Aufhängen",
+    },
   },
 
   comingSoon: {

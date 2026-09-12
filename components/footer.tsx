@@ -1,8 +1,14 @@
+import { Fragment } from "react";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { BracketLink } from "@/components/ink/bracket-link";
 import { LocalClock } from "@/components/local-clock";
 import { CopyLink } from "@/components/copy-link";
-import { SOCIAL_LINKS, CLOCKS, EXPLORE_PATHS } from "@/lib/constants";
+import {
+  SOCIAL_LINKS,
+  CLOCKS,
+  CUSTOM_CURSOR,
+  EXPLORE_PATHS,
+} from "@/lib/constants";
 import { localePath } from "@/lib/i18n";
 import { getDictionary, getLocale } from "@/app/[lang]/dictionaries";
 
@@ -12,22 +18,28 @@ export async function Footer() {
     label,
     mark: dict.footer.pages[i],
     href: localePath(locale, EXPLORE_PATHS[i]),
+    cursorLabel: dict.cursor.nav[i],
   }));
   const elsewhere = [
     {
       label: dict.contact.email,
       mark: dict.contactMarks.email,
       href: `mailto:${SOCIAL_LINKS.email}`,
+      cursorLabel: dict.cursor.contact.email,
+      cursorEgg: { kind: CUSTOM_CURSOR.eggs.email, label: dict.cursor.eggs.email },
     },
     {
       label: dict.contact.linkedin,
       mark: dict.contactMarks.linkedin,
       href: SOCIAL_LINKS.linkedin,
+      cursorLabel: dict.cursor.contact.linkedin,
     },
     {
       label: dict.contact.resume,
       mark: dict.contactMarks.resume,
       href: SOCIAL_LINKS.resume,
+      cursorLabel: dict.cursor.contact.resume,
+      cursorEgg: { kind: CUSTOM_CURSOR.eggs.resume, label: dict.cursor.eggs.resume },
     },
   ];
 
@@ -82,6 +94,7 @@ export async function Footer() {
                       labelMark={page.mark}
                       markScale={0.9}
                       shift={4}
+                      cursorLabel={page.cursorLabel}
                     />
                   </span>
                 ))}
@@ -99,6 +112,8 @@ export async function Footer() {
                     labelMark={link.mark}
                     markScale={0.9}
                     shift={4}
+                    cursorLabel={link.cursorLabel}
+                    cursorEgg={link.cursorEgg}
                   />
                 </span>
               ))}
@@ -108,6 +123,7 @@ export async function Footer() {
                   mark={dict.footer.copyLinkMark}
                   doneLabel={dict.footer.copied}
                   doneMark={dict.footer.copiedMark}
+                  cursorLabel={dict.cursor.copyLink}
                 />
               </span>
             </div>
@@ -120,6 +136,9 @@ export async function Footer() {
                   key={clock.timeZone}
                   label={clock.label}
                   timeZone={clock.timeZone}
+                  cursorLabel={dict.cursor.clocks[clock.timeZone]}
+                  cursorSlots={dict.cursor.timeThere}
+                  cursorNight={dict.cursor.everyoneAsleep}
                   className="text-seal font-brush self-start py-0.5 text-[22px] leading-none [filter:url(#brktRoughSmall)]"
                 />
               ))}
@@ -132,7 +151,12 @@ export async function Footer() {
         </div>
         <div className="flex items-end justify-center pt-6">
           <span className="text-taupe-text font-mono text-[11px] tracking-[.1em] text-pretty text-center sm:text-[10px]">
-            {dict.footer.copyright}
+            {dict.footer.copyright.map((part, i) => (
+              <Fragment key={part}>
+                {i > 0 && " · "}
+                <span data-cursor-label={dict.cursor.copyright[i]}>{part}</span>
+              </Fragment>
+            ))}
           </span>
         </div>
       </div>

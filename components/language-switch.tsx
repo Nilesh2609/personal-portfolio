@@ -10,6 +10,7 @@ export async function LanguageSwitch({ compact = false }: { compact?: boolean })
       marks={dict.language.marks}
       ariaLabel={dict.language.label}
       compact={compact}
+      hereLabel={dict.cursor.youreHere}
     />
   );
 }

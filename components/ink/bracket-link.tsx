@@ -95,6 +95,7 @@ export function BracketMark({
           viewBoxWidth={labelMark.viewBoxWidth}
           viewBoxY={12}
           viewBoxHeight={40}
+          strokeWidth={0}
           className="inline-block overflow-visible leading-none"
         />
       ) : (

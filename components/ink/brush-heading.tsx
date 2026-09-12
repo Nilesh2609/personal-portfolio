@@ -7,6 +7,7 @@ export function BrushHeading({
   fontSize = 36,
   baseline = 36,
   centered = false,
+  strokeWidth = 0.25,
   className = "block leading-none",
 }: {
   text: string;
@@ -17,6 +18,7 @@ export function BrushHeading({
   fontSize?: number;
   baseline?: number;
   centered?: boolean;
+  strokeWidth?: number;
   className?: string;
 }) {
   return (
@@ -42,7 +44,7 @@ export function BrushHeading({
           filter="url(#brktRoughText)"
           fill="var(--ink-mark, var(--color-seal))"
           stroke="var(--ink-mark, var(--color-seal))"
-          strokeWidth={0.25}
+          strokeWidth={strokeWidth}
           strokeLinejoin="round"
           paintOrder="stroke"
           style={{ fontFamily: "var(--font-brush), cursive", fontSize }}

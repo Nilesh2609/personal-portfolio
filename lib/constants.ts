@@ -7,6 +7,9 @@ export const SOCIAL_LINKS = {
     "https://docs.google.com/document/d/1f7O_lPE4H_WWewNV0y0-saXPUUGzFUj5s2rgRUdEj4c/edit?usp=sharing",
 } as const;
 
+/** Links to other sites always open in a new tab, so the portfolio stays open behind them. */
+export const EXTERNAL_HREF = /^https?:\/\//;
+
 export const POSTCARDS_PATH = "/postcards";
 
 export const EXPLORE_PATHS = [

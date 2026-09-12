@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
+import { EXTERNAL_HREF } from "@/lib/constants";
 import { BrushHeading } from "@/components/ink/brush-heading";
 import type { BrushText } from "@/lib/i18n";
 
@@ -125,7 +126,6 @@ export function BracketLink({
   gap = "gap-2",
   disabled = false,
   cursorLabel,
-  newTab = false,
   cursorEgg,
 }: {
   href?: string;
@@ -141,8 +141,6 @@ export function BracketLink({
   disabled?: boolean;
   /** The label that trails the cursor while it is over this link. */
   cursorLabel?: string;
-  /** Opens the link in a new tab, for links that leave the site. */
-  newTab?: boolean;
   /** A hover-count easter egg: which kind, and what it says. */
   cursorEgg?: { kind: string; label: string };
 }) {
@@ -170,14 +168,15 @@ export function BracketLink({
       shift={shift}
     />
   );
+  const external = href !== undefined && EXTERNAL_HREF.test(href);
   return href ? (
     <Link
       href={href}
       data-cursor-label={cursorLabel}
       data-cursor-egg={cursorEgg?.kind}
       data-cursor-label-egg={cursorEgg?.label}
-      target={newTab ? "_blank" : undefined}
-      rel={newTab ? "noopener noreferrer" : undefined}
+      target={external ? "_blank" : undefined}
+      rel={external ? "noopener noreferrer" : undefined}
       {...shared}
     >
       {inner}

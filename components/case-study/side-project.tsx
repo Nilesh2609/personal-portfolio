@@ -163,7 +163,6 @@ export function SideProjectBody({
                 href={page.link.href}
                 label={page.link.label}
                 cursorLabel={linkCursorLabel}
-                newTab
               />
             </span>
           )}

@@ -169,9 +169,12 @@ export const dictionary: Dictionary = {
     impact: "Wirkung",
     overview: "Überblick",
     process: "Vorgehen",
+    // TODO(de): translate the idea, steps and takeaway labels.
+    idea: "The idea",
     why: "Warum ich es gebaut habe",
+    steps: "How it works",
     decisions: "Zentrale Entscheidungen",
-    learnings: "Was ich gelernt habe",
+    takeaway: "What I took from it",
     next: "Nächste Fallstudie",
     nextLead: "Sieh dir an: ",
     exploreLabel: "Bevor du gehst",

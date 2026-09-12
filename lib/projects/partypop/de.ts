@@ -5,7 +5,7 @@ export const entry: SideProjectEntry = {
     slug: "partypop",
     kind: "side",
     meta: "Nebenprojekt",
-    title: "Partypop",
+    title: "partypop",
     oneLiner:
       "Ich habe einen Party-Planer gebaut, der aus 10 kurzen Fragen in unter einer Minute einen kompletten Plan macht.",
     highlight: "in unter einer Minute",
@@ -13,45 +13,47 @@ export const entry: SideProjectEntry = {
     cover: "/cover-partypop.webp",
     viewed: false,
   },
+  // TODO(de): translate this page. It carries the English copy until then.
   page: {
-    headline: "Die Überforderung aus der Kinderparty nehmen",
-    link: {
-      label: "Partypop ansehen",
-      href: "https://party-pop-nine.vercel.app/",
+    headline: "My First Build",
+    link: { label: "Try it", href: "https://party-pop-nine.vercel.app/" },
+    lead: "An AI that turns a budget and a theme into a kids' party plan. My first time designing something and then building it myself.",
+    role: ["Just me, designing and vibe coding"],
+    skills: ["Cursor", "Convex", "Clerk", "Perplexity", "Vercel"],
+    details: [{ label: "status", value: "Live" }],
+    idea: {
+      heading: "A birthday party is a multi-week project nobody scheduled.",
+      body: [
+        "Pinterest boards, WhatsApp RSVPs, vendor calls, a shopping list living in three places. Parents make fifty decisions before the cake is even ordered and still forget something. PartyPop takes a budget and a theme and gives back a plan you can actually act on — real local options, researched, not a mood board.",
+      ],
     },
-    lead: "Ein Party-Planer für beschäftigte Eltern. Aus 10 kurzen Fragen macht Partypop in unter einer Minute Checkliste, Einkaufsliste, Tagesablauf und lokale Dienstleister-Ideen — vom „wir sollten was machen“ bis zum Partytag.",
-    role: ["Allein — Design + Vibe Coding"],
-    skills: ["Cursor", "Claude Code", "Convex", "Clerk", "GitHub", "Vercel"],
-    summary: [
+    why: {
+      heading:
+        "I'd never taken anything past a prototype. This one just had to get live.",
+      emphasis: ["get live"],
+      body: [
+        "I kept stalling on what to build, so I stopped choosing. Ideabrowser handed me a validated problem in an afternoon and I spent the time on the building instead. No users, no launch plan, no roadmap — the whole goal was to finish something.",
+      ],
+    },
+    steps: [
       {
-        label: "Problem",
-        name: "Planen auf leerer Seite",
-        body: "Einen Kindergeburtstag zu organisieren heißt, Gästelisten, Motto, Dienstleister und Zeitplan gleichzeitig zu jonglieren. Für genau diese Aufgabe gab es kein Werkzeug, also begann jede Party mit einer leeren Seite.",
+        label: "Budget and theme in",
+        body: "You tell it what you're spending and what the kid is into. Everything downstream is scoped to that.",
       },
       {
-        label: "Lösung",
-        name: "Zehn Fragen, ein Plan",
-        body: "Ich habe Partypop durchgängig mit KI-gestützten Werkzeugen gestaltet und gebaut. Eltern beantworten 10 kurze Fragen zu Motto, Datum, Gästezahl und Budget und bekommen einen maßgeschneiderten Plan, den sie abhaken, anpassen und teilen können.",
+        label: "Perplexity does the research",
+        body: "It pulls real options rather than inventing plausible-sounding vendors. A plan is only useful if you can actually buy the things in it.",
       },
       {
-        label: "Ergebnis",
-        name: "Ein Plan in unter einer Minute",
-        body: "Partypop ist live. Eltern kommen in unter einer Minute von der leeren Seite zu einem Plan, den sie teilen können — und der sich in Echtzeit aktualisiert, während sie abhaken und anpassen.",
-      },
-    ],
-    decisions: [
-      {
-        label: "Geführt statt leere Seite",
-        body: "Eltern beantworten 10 kurze Fragen, statt vor einem leeren Planer zu sitzen — das nimmt die Überforderung beim Einstieg.",
-      },
-      {
-        label: "Ein echter Plan statt einer Vorlage",
-        body: "Die Antworten werden zu maßgeschneiderter Checkliste, Einkaufsliste, Tagesablauf und lokalen Dienstleister-Ideen, alles an einem Ort.",
-      },
-      {
-        label: "Klare Sprache durchgehend",
-        body: "Der Ablauf liest sich so, wie Eltern über die Party sprechen, und Einkäufe sind nach Kategorien gruppiert — keine Tabellen zum Entziffern.",
+        label: "Convex holds it together",
+        body: "Picked it to move fast. The data updating live is what made the thing feel alive, which I hadn't designed for.",
       },
     ],
+    takeaway: {
+      heading: "I stopped designing for a handoff.",
+      body: [
+        "Knowing I'd be the one building it changed what I designed. Scope got smaller. Decisions got more honest. The plan it spits out is still rough — I wasn't optimising for that yet.",
+      ],
+    },
   },
 };

@@ -32,11 +32,14 @@ export interface SideProjectPage {
   skills: string[];
   /** Build facts that belong beside role and stack, set in the same pattern. */
   details?: DetailRow[];
-  summary: SummaryBlock[];
+  summary?: SummaryBlock[];
+  idea?: Passage;
   why?: Passage;
-  decisions: Block[];
+  /** How it works, set in the same numbered cards as the decisions. */
+  steps?: Block[];
+  decisions?: Block[];
   outcome?: Passage;
-  learnings?: Block[];
+  takeaway?: Passage;
 }
 
 export type CaseStudyEntry = { card: CaseStudy; page: CaseStudyTemplate };

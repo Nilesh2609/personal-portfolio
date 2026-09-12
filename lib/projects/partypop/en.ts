@@ -5,7 +5,7 @@ export const entry: SideProjectEntry = {
     slug: "partypop",
     kind: "side",
     meta: "Side project",
-    title: "Partypop",
+    title: "partypop",
     oneLiner:
       "I built a party planner that turns 10 quick questions into a complete plan in under a minute.",
     highlight: "in under a minute",
@@ -14,44 +14,45 @@ export const entry: SideProjectEntry = {
     viewed: false,
   },
   page: {
-    headline: "Taking the overwhelm out of planning a kids' party",
-    link: {
-      label: "Visit Partypop",
-      href: "https://party-pop-nine.vercel.app/",
+    headline: "My First Build",
+    link: { label: "Try it", href: "https://party-pop-nine.vercel.app/" },
+    lead: "An AI that turns a budget and a theme into a kids' party plan. My first time designing something and then building it myself.",
+    role: ["Just me, designing and vibe coding"],
+    skills: ["Cursor", "Convex", "Clerk", "Perplexity", "Vercel"],
+    details: [{ label: "status", value: "Live" }],
+    idea: {
+      heading: "A birthday party is a multi-week project nobody scheduled.",
+      body: [
+        "Pinterest boards, WhatsApp RSVPs, vendor calls, a shopping list living in three places. Parents make fifty decisions before the cake is even ordered and still forget something. PartyPop takes a budget and a theme and gives back a plan you can actually act on — real local options, researched, not a mood board.",
+      ],
     },
-    lead: "A party planner for busy parents. By turning 10 quick questions into a complete plan, Partypop takes parents from “we should do something” to a checklist, shopping list, day-of schedule and local vendor ideas in under a minute.",
-    role: ["Solo — designer + vibe coder"],
-    skills: ["Cursor", "Claude Code", "Convex", "Clerk", "GitHub", "Vercel"],
-    summary: [
+    why: {
+      heading:
+        "I'd never taken anything past a prototype. This one just had to get live.",
+      emphasis: ["get live"],
+      body: [
+        "I kept stalling on what to build, so I stopped choosing. Ideabrowser handed me a validated problem in an afternoon and I spent the time on the building instead. No users, no launch plan, no roadmap — the whole goal was to finish something.",
+      ],
+    },
+    steps: [
       {
-        label: "Problem",
-        name: "Blank-Page Planning",
-        body: "Organising a kids' party means juggling guest lists, themes, vendors and timelines all at once. Busy parents had no tool built for that specific job, so every party started from a blank page.",
+        label: "Budget and theme in",
+        body: "You tell it what you're spending and what the kid is into. Everything downstream is scoped to that.",
       },
       {
-        label: "Solution",
-        name: "Ten Questions, One Plan",
-        body: "I designed and built Partypop end to end with AI-assisted tools. Parents answer 10 quick questions about the theme, date, headcount and budget, and get a tailored plan they can check off, adjust and share.",
+        label: "Perplexity does the research",
+        body: "It pulls real options rather than inventing plausible-sounding vendors. A plan is only useful if you can actually buy the things in it.",
       },
       {
-        label: "Result",
-        name: "A Plan in Under a Minute",
-        body: "Partypop is live. Parents go from a blank page to a plan they can share in under a minute, and it updates in real time as they check things off and change the details.",
-      },
-    ],
-    decisions: [
-      {
-        label: "A Guided Flow, Not a Blank Page",
-        body: "Parents answer 10 short questions instead of facing an empty planner, which takes the overwhelm out of getting started.",
-      },
-      {
-        label: "A Real Plan, Not a Template",
-        body: "Answers turn into a tailored checklist, shopping list, day-of schedule and local vendor ideas, all in one place.",
-      },
-      {
-        label: "Plain Language Throughout",
-        body: "The schedule reads the way parents talk about the party and shopping is grouped by category, so there are no spreadsheets to decode.",
+        label: "Convex holds it together",
+        body: "Picked it to move fast. The data updating live is what made the thing feel alive, which I hadn't designed for.",
       },
     ],
+    takeaway: {
+      heading: "I stopped designing for a handoff.",
+      body: [
+        "Knowing I'd be the one building it changed what I designed. Scope got smaller. Decisions got more honest. The plan it spits out is still rough — I wasn't optimising for that yet.",
+      ],
+    },
   },
 };

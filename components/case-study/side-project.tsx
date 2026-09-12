@@ -6,7 +6,6 @@ import {
   BODY,
   BlockTitle,
   DetailList,
-  LeadInBlocks,
   MarkedColumns,
   Plate,
   Separated,
@@ -14,7 +13,12 @@ import {
   TitledBlocks,
 } from "@/components/case-study/primitives";
 import { SECTION_IDS, type ContentsEntry } from "@/lib/case-study-template";
-import type { CaseStudy, Passage, SideProjectPage } from "@/lib/case-studies";
+import type {
+  Block,
+  CaseStudy,
+  Passage,
+  SideProjectPage,
+} from "@/lib/case-studies";
 
 type Labels = {
   details: string;
@@ -22,10 +26,12 @@ type Labels = {
   timeline: string;
   skills: string;
   overview: string;
+  idea: string;
   why: string;
+  steps: string;
   decisions: string;
   outcome: string;
-  learnings: string;
+  takeaway: string;
 };
 
 /** The optional sections only join the contents once a project carries them. */
@@ -35,13 +41,19 @@ export function getSideProjectContents(
 ): ContentsEntry[] {
   const candidates = [
     { id: SECTION_IDS.overview, label: labels.overview, shown: true },
+    { id: SECTION_IDS.idea, label: labels.idea, shown: !!page.idea },
     { id: SECTION_IDS.why, label: labels.why, shown: !!page.why },
-    { id: SECTION_IDS.decisions, label: labels.decisions, shown: true },
+    { id: SECTION_IDS.steps, label: labels.steps, shown: !!page.steps },
+    {
+      id: SECTION_IDS.decisions,
+      label: labels.decisions,
+      shown: !!page.decisions,
+    },
     { id: SECTION_IDS.outcome, label: labels.outcome, shown: !!page.outcome },
     {
-      id: SECTION_IDS.learnings,
-      label: labels.learnings,
-      shown: !!page.learnings,
+      id: SECTION_IDS.takeaway,
+      label: labels.takeaway,
+      shown: !!page.takeaway,
     },
   ];
   return candidates.flatMap(({ id, label, shown }) =>
@@ -75,10 +87,35 @@ function PassageSection({
   );
 }
 
+function NumberedSection({
+  id,
+  label,
+  items,
+}: {
+  id: string;
+  label: string;
+  items: Block[];
+}) {
+  return (
+    <Reveal id={id}>
+      <section className="flex flex-col gap-7">
+        <SectionHeading label={label} weight="medium" brush />
+        <MarkedColumns
+          items={items.map((item, i) => ({
+            mark: String(i + 1),
+            lead: item.label,
+            body: item.body,
+          }))}
+        />
+      </section>
+    </Reveal>
+  );
+}
+
 /**
  * The case study design cut down to what a solo side project actually has:
- * no team, no measured impact, no research phase — only what it is, why it
- * was made, the calls behind it, and what building it taught.
+ * no team, no measured impact, no research phase. Past the overview every
+ * section is optional, so each project carries only the ones it needs.
  */
 export function SideProjectBody({
   card,
@@ -97,6 +134,19 @@ export function SideProjectBody({
     { label: labels.skills, value: <Separated items={page.skills} /> },
     ...(page.details ?? []),
   ];
+
+  const overview = (
+    <Plate>
+      <BlockTitle label={card.meta} name={card.title} />
+      <p className={BODY}>{page.lead}</p>
+    </Plate>
+  );
+  const detailPlate = (
+    <Plate>
+      <BlockTitle label={labels.details} />
+      <DetailList rows={details} />
+    </Plate>
+  );
 
   return (
     <>
@@ -127,21 +177,32 @@ export function SideProjectBody({
 
       <Reveal id={SECTION_IDS.overview}>
         <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-2">
-          <div className="flex flex-col gap-5">
-            <Plate>
-              <BlockTitle label={card.meta} name={card.title} />
-              <p className={BODY}>{page.lead}</p>
-            </Plate>
-            <Plate>
-              <BlockTitle label={labels.details} />
-              <DetailList rows={details} />
-            </Plate>
-          </div>
-          <Plate className="gap-5">
-            <TitledBlocks blocks={page.summary} />
-          </Plate>
+          {page.summary ? (
+            <>
+              <div className="flex flex-col gap-5">
+                {overview}
+                {detailPlate}
+              </div>
+              <Plate className="gap-5">
+                <TitledBlocks blocks={page.summary} />
+              </Plate>
+            </>
+          ) : (
+            <>
+              {overview}
+              {detailPlate}
+            </>
+          )}
         </div>
       </Reveal>
+
+      {page.idea && (
+        <PassageSection
+          id={SECTION_IDS.idea}
+          label={labels.idea}
+          passage={page.idea}
+        />
+      )}
 
       {page.why && (
         <PassageSection
@@ -151,18 +212,21 @@ export function SideProjectBody({
         />
       )}
 
-      <Reveal id={SECTION_IDS.decisions}>
-        <section className="flex flex-col gap-7">
-          <SectionHeading label={labels.decisions} weight="medium" brush />
-          <MarkedColumns
-            items={page.decisions.map((decision, i) => ({
-              mark: String(i + 1),
-              lead: decision.label,
-              body: decision.body,
-            }))}
-          />
-        </section>
-      </Reveal>
+      {page.steps && (
+        <NumberedSection
+          id={SECTION_IDS.steps}
+          label={labels.steps}
+          items={page.steps}
+        />
+      )}
+
+      {page.decisions && (
+        <NumberedSection
+          id={SECTION_IDS.decisions}
+          label={labels.decisions}
+          items={page.decisions}
+        />
+      )}
 
       {page.outcome && (
         <PassageSection
@@ -172,18 +236,12 @@ export function SideProjectBody({
         />
       )}
 
-      {page.learnings && (
-        <Reveal id={SECTION_IDS.learnings}>
-          <section className="flex flex-col gap-7">
-            <SectionHeading label={labels.learnings} weight="medium" brush />
-            <LeadInBlocks
-              items={page.learnings.map((learning) => ({
-                lead: learning.label,
-                body: learning.body,
-              }))}
-            />
-          </section>
-        </Reveal>
+      {page.takeaway && (
+        <PassageSection
+          id={SECTION_IDS.takeaway}
+          label={labels.takeaway}
+          passage={page.takeaway}
+        />
       )}
     </>
   );

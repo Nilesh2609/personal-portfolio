@@ -1,11 +1,13 @@
 import type { Locale } from "@/lib/i18n";
 import type {
   CaseStudyTemplate,
+  DetailRow,
   SummaryBlock,
 } from "@/lib/case-study-template";
 import { caseStudyEntries, sideProjectEntries } from "@/lib/projects";
 
 export type Block = { label: string; body: string };
+export type Passage = { heading: string; emphasis?: string[]; body: string[] };
 
 /** What the work grid, the signposts and the page titles read from a project. */
 export interface CaseStudy {
@@ -23,14 +25,17 @@ export interface CaseStudy {
 /** A side project page: the case study spine cut down to what a solo build has. */
 export interface SideProjectPage {
   headline: string;
-  tags: string[];
   link?: { label: string; href: string };
   lead: string;
   role: string[];
   timeline?: string;
   skills: string[];
+  /** Build facts that belong beside role and stack, set in the same pattern. */
+  details?: DetailRow[];
   summary: SummaryBlock[];
+  why?: Passage;
   decisions: Block[];
+  outcome?: Passage;
   learnings?: Block[];
 }
 

@@ -13,42 +13,58 @@ export const entry: SideProjectEntry = {
     viewed: false,
   },
   page: {
-    headline: "Ein Portfolio, das man befragt, statt daran vorbeizuscrollen",
-    tags: ["Allein gebaut", "Terminal-Oberfläche", "Vibe Coding", "Live"],
-    link: { label: "nileshai ansehen", href: "https://nileshai.vercel.app" },
-    lead: "Ein KI-gestütztes Terminal, das Fragen zu meiner Arbeit, meinen Skills und meinem Hintergrund beantwortet. Weil es aus einer Wissensbasis aus Markdown-Dateien schöpft, können Recruiter, Mitstreiter und neugierige Fremde fragen, statt zu scrollen.",
-    role: ["Allein — Design + Vibe Coding"],
-    skills: ["Cursor", "React", "TypeScript", "Vercel"],
+    headline: "Ein Portfolio, das zurückredet",
+    link: { label: "Probier's aus", href: "https://nileshai.vercel.app" },
+    lead: "Ein Chatbot, der Fragen zu meiner Arbeit beantwortet. Gebaut, weil mich Leute ständig Dinge gefragt haben, wenn ich gerade nicht da war. Läuft in einem Terminal und passt die Antwort an die Person an, die fragt.",
+    role: ["Nur ich, Design und Vibe Coding"],
+    skills: ["Cursor", "Vercel"],
+    details: [{ label: "Wissensbasis", value: "Markdown-Dateien" }],
     summary: [
       {
         label: "Problem",
-        name: "Passive Portfolios",
-        body: "Portfolioseiten sind passiv. Besucher scrollen an der Arbeit vorbei, statt sich mit ihr zu beschäftigen, und Recruiter wie Mitstreiter sehen genau dieselbe Seite, obwohl sie Unterschiedliches suchen.",
+        name: "Die Leute fragten mich immer wieder dasselbe",
+        body: "Fragen zu einer Fallstudie, zu einem Tool, warum ich einen Job verlassen habe. Alles musste warten, bis ich an einer Tastatur saß. Und die Antwort, die ein Recruiter brauchte, war nie die, die ein Gründer brauchte.",
       },
       {
         label: "Lösung",
-        name: "Ein Terminal, das antwortet",
-        body: "Ich habe ein interaktives Terminal gestaltet und gebaut, dessen Ästhetik bei Alien Isolation geborgt ist und das Fragen zu Arbeit, Skills und Hintergrund aus einer Wissensbasis aus Markdown-Dateien beantwortet. Operator-Modi richten jede Antwort auf die fragende Person aus.",
+        name: "Also hab ich es antworten lassen",
+        body: "Ich habe ein Terminal gebaut und mir den Look von Alien Isolation geklaut. Du fragst etwas, es wühlt sich durch Markdown-Dateien über mich und antwortet. Wechsel den Operator-Modus, und dieselbe Frage bekommt eine andere Antwort.",
       },
       {
         label: "Ergebnis",
-        name: "Ein Portfolio, das zurückspricht",
-        body: "nileshai ist live, mit Operator-Modi und exportierbarem Chatverlauf. Seine Wissensbasis speist heute auch den Chatbot dieser Seite.",
+        name: "Es ist live",
+        body: "Du kannst den Chatverlauf exportieren, wenn du ihn behalten willst. Dieselben Markdown-Dateien betreiben jetzt auch den Chatbot auf dieser Seite.",
       },
     ],
+    why: {
+      heading:
+        "Die Leute haben mir sowieso schon Fragen gestellt. Ich habe nur aufgehört, der Engpass zu sein.",
+      emphasis: ["Engpass"],
+      body: [
+        "Ein Recruiter, der nach Wirkung fragt, und ein Gründer, der nach dem Umfang fragt, brauchen auf dieselbe Frage zwei verschiedene Antworten. Jetzt bekommen sie die, ohne auf mich zu warten.",
+      ],
+    },
     decisions: [
       {
-        label: "Ein Terminal, kein Chatfenster",
-        body: "Ich habe mich für ein Terminal statt einer üblichen Chat-Oberfläche entschieden, damit das Portfolio Persönlichkeit zeigt und auffällt.",
+        label: "Warum ein Terminal",
+        body: "Ein blinkender Prompt stellt dir eine Frage. Eine scrollende Seite bittet dich nur, weiterzuscrollen.",
       },
       {
         label: "Operator-Modi",
-        body: "Modi wie Collaborator richten jede Antwort auf die Art der fragenden Person aus.",
+        body: "Du sagst ihm vorher, wer du bist. Recruiter und Gründer bekommen Zahlen und Ergebnisse, alle anderen den Prozess.",
       },
       {
-        label: "Markdown als Gedächtnis",
-        body: "Die Wissensbasis besteht aus Markdown-Dateien — leicht zu pflegen und präzise abzurufen.",
+        label: "Es blufft nicht",
+        body: "Der Bot antwortet nur aus meinen eigenen Notizen. Fragst du etwas, das dort nicht steht, sagt er das und schickt dich zu meinem Postfach.",
       },
     ],
+    outcome: {
+      heading:
+        "Es ist live, und der Chatbot dieser Seite läuft auf denselben Dateien.",
+      emphasis: ["denselben Dateien"],
+      body: [
+        "Frag es auf nileshai.vercel.app nach meiner Arbeit. Du kannst den Chat exportieren, wenn du ihn behalten willst.",
+      ],
+    },
   },
 };

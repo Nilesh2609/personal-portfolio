@@ -126,7 +126,9 @@ export const SECTION_IDS = {
   deepDives: "deep-dives",
   reflections: "reflections",
   nextSteps: "next-steps",
+  why: "why",
   decisions: "decisions",
+  outcome: "outcome",
   learnings: "learnings",
 } as const;
 

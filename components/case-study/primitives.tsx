@@ -4,7 +4,11 @@ import { SectionHeading } from "@/components/section-heading";
 import { Statement } from "@/components/ink/statement";
 import { Seal } from "@/components/ink/seal";
 import { BrushRule } from "@/components/ink/brush-rule";
-import { PAPER_SHADOW, REVEAL_STAGGER_MS } from "@/lib/constants";
+import {
+  PAPER_SHADOW,
+  REVEAL_STAGGER_MS,
+  TAG_SEPARATOR,
+} from "@/lib/constants";
 import { Reveal } from "@/components/case-study/reveal";
 import type { LeadInBlock } from "@/lib/case-study-template";
 
@@ -172,7 +176,7 @@ export function LeadInBlocks({ items }: { items: LeadInBlock[] }) {
 export function DetailList({
   rows,
 }: {
-  rows: { label: string; value: string }[];
+  rows: { label: string; value: ReactNode }[];
 }) {
   return (
     <dl className="m-0 flex flex-col gap-4">
@@ -191,6 +195,23 @@ export function DetailList({
       ))}
     </dl>
   );
+}
+
+/** A run of short items parted by the same star the card tags use. */
+export function Separated({ items }: { items: string[] }) {
+  return items.map((item, i) => (
+    <Fragment key={item}>
+      {i > 0 && (
+        <>
+          {" "}
+          <span aria-hidden="true" className={TAG_SEPARATOR.className}>
+            {TAG_SEPARATOR.mark}
+          </span>{" "}
+        </>
+      )}
+      {item}
+    </Fragment>
+  ));
 }
 
 /** Named passages stacked inside one plate, parted by hairlines. */

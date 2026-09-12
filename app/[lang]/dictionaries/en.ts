@@ -162,6 +162,7 @@ export const dictionary = {
     impact: "Impact",
     overview: "Overview",
     process: "Process",
+    why: "Why I built it",
     decisions: "Key decisions",
     learnings: "What I learned",
     next: "Next case study",

@@ -15,7 +15,6 @@ export const entry: SideProjectEntry = {
   },
   page: {
     headline: "Die Überforderung aus der Kinderparty nehmen",
-    tags: ["Allein gebaut", "Vibe Coding", "Partyplanung", "Live"],
     link: {
       label: "Partypop ansehen",
       href: "https://party-pop-nine.vercel.app/",

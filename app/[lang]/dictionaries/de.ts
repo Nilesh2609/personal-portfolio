@@ -169,6 +169,7 @@ export const dictionary: Dictionary = {
     impact: "Wirkung",
     overview: "Überblick",
     process: "Vorgehen",
+    why: "Warum ich es gebaut habe",
     decisions: "Zentrale Entscheidungen",
     learnings: "Was ich gelernt habe",
     next: "Nächste Fallstudie",

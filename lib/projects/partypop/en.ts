@@ -15,7 +15,6 @@ export const entry: SideProjectEntry = {
   },
   page: {
     headline: "Taking the overwhelm out of planning a kids' party",
-    tags: ["Solo Build", "Vibe Coding", "Party Planning", "Live"],
     link: {
       label: "Visit Partypop",
       href: "https://party-pop-nine.vercel.app/",

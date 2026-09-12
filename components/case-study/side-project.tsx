@@ -1,5 +1,4 @@
 import { BracketLink } from "@/components/ink/bracket-link";
-import { SealStamp } from "@/components/ink/seal-stamp";
 import { SectionHeading } from "@/components/section-heading";
 import { Reveal } from "@/components/case-study/reveal";
 import { MediaPlate } from "@/components/case-study/media-plate";
@@ -10,10 +9,12 @@ import {
   LeadInBlocks,
   MarkedColumns,
   Plate,
+  Separated,
+  SplitSection,
   TitledBlocks,
 } from "@/components/case-study/primitives";
 import { SECTION_IDS, type ContentsEntry } from "@/lib/case-study-template";
-import type { CaseStudy, SideProjectPage } from "@/lib/case-studies";
+import type { CaseStudy, Passage, SideProjectPage } from "@/lib/case-studies";
 
 type Labels = {
   details: string;
@@ -21,22 +22,57 @@ type Labels = {
   timeline: string;
   skills: string;
   overview: string;
+  why: string;
   decisions: string;
+  outcome: string;
   learnings: string;
 };
 
-/** Learnings only join the contents once a project has some to show. */
+/** The optional sections only join the contents once a project carries them. */
 export function getSideProjectContents(
   page: SideProjectPage,
   labels: Labels,
 ): ContentsEntry[] {
-  return [
-    { id: SECTION_IDS.overview, label: labels.overview },
-    { id: SECTION_IDS.decisions, label: labels.decisions },
-    ...(page.learnings
-      ? [{ id: SECTION_IDS.learnings, label: labels.learnings }]
-      : []),
+  const candidates = [
+    { id: SECTION_IDS.overview, label: labels.overview, shown: true },
+    { id: SECTION_IDS.why, label: labels.why, shown: !!page.why },
+    { id: SECTION_IDS.decisions, label: labels.decisions, shown: true },
+    { id: SECTION_IDS.outcome, label: labels.outcome, shown: !!page.outcome },
+    {
+      id: SECTION_IDS.learnings,
+      label: labels.learnings,
+      shown: !!page.learnings,
+    },
   ];
+  return candidates.flatMap(({ id, label, shown }) =>
+    shown ? [{ id, label }] : [],
+  );
+}
+
+function PassageSection({
+  id,
+  label,
+  passage,
+}: {
+  id: string;
+  label: string;
+  passage: Passage;
+}) {
+  return (
+    <Reveal id={id}>
+      <SplitSection
+        label={label}
+        heading={passage.heading}
+        emphasis={passage.emphasis}
+      >
+        {passage.body.map((paragraph) => (
+          <p key={paragraph} className={BODY}>
+            {paragraph}
+          </p>
+        ))}
+      </SplitSection>
+    </Reveal>
+  );
 }
 
 /**
@@ -54,25 +90,21 @@ export function SideProjectBody({
   labels: Labels;
 }) {
   const details = [
-    { label: labels.role, value: page.role.join(" ∙ ") },
+    { label: labels.role, value: <Separated items={page.role} /> },
     ...(page.timeline
       ? [{ label: labels.timeline, value: page.timeline }]
       : []),
-    { label: labels.skills, value: page.skills.join(" ∙ ") },
+    { label: labels.skills, value: <Separated items={page.skills} /> },
+    ...(page.details ?? []),
   ];
 
   return (
     <>
       <div className="flex flex-col gap-7">
         <div className="flex flex-col gap-5">
-          <h1 className="text-ink font-serif m-0 max-w-[20ch] text-[38px] leading-[1.08] font-light tracking-[-.015em] text-pretty md:text-[46px]">
+          <h1 className="text-ink font-serif m-0 text-[38px] leading-[1.08] font-light tracking-[-.015em] text-pretty md:text-[46px]">
             {page.headline}
           </h1>
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-2.5">
-            {page.tags.map((tag) => (
-              <SealStamp key={tag} label={tag} />
-            ))}
-          </div>
           {page.link && (
             <span className="-ml-1 self-start">
               <BracketLink href={page.link.href} label={page.link.label} />
@@ -111,6 +143,14 @@ export function SideProjectBody({
         </div>
       </Reveal>
 
+      {page.why && (
+        <PassageSection
+          id={SECTION_IDS.why}
+          label={labels.why}
+          passage={page.why}
+        />
+      )}
+
       <Reveal id={SECTION_IDS.decisions}>
         <section className="flex flex-col gap-7">
           <SectionHeading label={labels.decisions} weight="medium" brush />
@@ -123,6 +163,14 @@ export function SideProjectBody({
           />
         </section>
       </Reveal>
+
+      {page.outcome && (
+        <PassageSection
+          id={SECTION_IDS.outcome}
+          label={labels.outcome}
+          passage={page.outcome}
+        />
+      )}
 
       {page.learnings && (
         <Reveal id={SECTION_IDS.learnings}>

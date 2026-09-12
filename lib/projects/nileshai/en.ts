@@ -13,43 +13,57 @@ export const entry: SideProjectEntry = {
     viewed: false,
   },
   page: {
-    headline:
-      "Letting visitors interrogate a portfolio instead of scrolling past it",
-    tags: ["Solo Build", "Terminal UI", "Vibe Coding", "Live"],
-    link: { label: "Visit nileshai", href: "https://nileshai.vercel.app" },
-    lead: "An AI-powered terminal that answers questions about my work, skills and background. By pulling from a knowledge base of markdown files, nileshai lets recruiters, collaborators and curious strangers ask instead of scroll.",
-    role: ["Solo — designer + vibe coder"],
-    skills: ["Cursor", "React", "TypeScript", "Vercel"],
+    headline: "A Portfolio That Talks Back",
+    link: { label: "Try it", href: "https://nileshai.vercel.app" },
+    lead: "A chatbot that answers questions about my work, built because people kept asking me things I wasn't around to answer. Runs in a terminal, and tailors the answer to whoever's asking.",
+    role: ["Just me, designing and vibe coding"],
+    skills: ["Cursor", "Vercel"],
+    details: [{ label: "knowledge base", value: "Markdown files" }],
     summary: [
       {
         label: "Problem",
-        name: "Passive Portfolios",
-        body: "Standard portfolio sites are passive. Visitors scroll past the work instead of engaging with it, and a recruiter and a collaborator get exactly the same page even though they want different things.",
+        name: "People kept asking me the same things",
+        body: "Questions about a case study, a tool I used, why I left a job. All of it had to wait for me to be at a keyboard. And the answer a recruiter needed was never the answer a founder needed.",
       },
       {
         label: "Solution",
-        name: "A Terminal That Answers",
-        body: "I designed and built an interactive terminal, with an aesthetic borrowed from Alien Isolation, that answers questions about my work, skills and background from a knowledge base of markdown files. Operator modes tune each answer to whoever is asking.",
+        name: "So I made it answer back",
+        body: "I built a terminal and stole the look from Alien Isolation. You ask it something, it digs through markdown files about me and answers. Switch the operator mode and you get a different answer to the same question.",
       },
       {
         label: "Result",
-        name: "A Portfolio That Talks Back",
-        body: "nileshai is live, with operator modes and an exportable chat log. Its knowledge base now also powers the chatbot on this site.",
+        name: "It's live",
+        body: "You can export the chat log if you want to keep it. The same markdown files now run the chatbot on this site too.",
       },
     ],
+    why: {
+      heading:
+        "People were already asking me questions. I just stopped being the bottleneck.",
+      emphasis: ["bottleneck"],
+      body: [
+        "A recruiter asking about impact and a founder asking about scope want two different answers to the same question. Now they get them without waiting on me.",
+      ],
+    },
     decisions: [
       {
-        label: "A Terminal, Not a Chat Window",
-        body: "I chose a terminal interface over a standard chat to give the portfolio personality and help it stand out.",
+        label: "Why a terminal",
+        body: "A blinking prompt asks you a question. A scrolling page just asks you to keep scrolling.",
       },
       {
-        label: "Operator Modes",
-        body: "Modes like Collaborator tailor each answer to the kind of visitor asking.",
+        label: "Operator modes",
+        body: "You tell it who you are before you start. Recruiters and founders get numbers and outcomes; everyone else gets the process.",
       },
       {
-        label: "Markdown as Memory",
-        body: "The knowledge base is a set of markdown files, which keeps it easy to maintain and precise to retrieve from.",
+        label: "It won't bluff",
+        body: "The bot only answers from my own notes. Ask it something that isn't in there and it says so, then points you at my inbox.",
       },
     ],
+    outcome: {
+      heading: "It's live, and this site's chatbot runs on the same files.",
+      emphasis: ["same files"],
+      body: [
+        "Ask it about my work at nileshai.vercel.app. You can export the chat if you want to keep it.",
+      ],
+    },
   },
 };

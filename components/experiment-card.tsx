@@ -18,11 +18,13 @@ export function ExperimentCard({
   imageLabel,
   index,
   href,
+  cursorLabel,
 }: {
   experiment: Experiment;
   imageLabel: string;
   index: number;
   href: string;
+  cursorLabel: string;
 }) {
   const [hot, setHot] = useState(false);
   const tilt = CARD_TILTS[index % CARD_TILTS.length];
@@ -30,6 +32,7 @@ export function ExperimentCard({
   return (
     <Link
       href={href}
+      data-cursor-label={cursorLabel}
       onMouseEnter={() => setHot(true)}
       onMouseLeave={() => setHot(false)}
       onFocus={() => setHot(true)}

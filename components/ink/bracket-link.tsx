@@ -124,6 +124,7 @@ export function BracketLink({
   shift = 5,
   gap = "gap-2",
   disabled = false,
+  cursorLabel,
 }: {
   href?: string;
   onClick?: () => void;
@@ -136,6 +137,8 @@ export function BracketLink({
   shift?: number;
   gap?: string;
   disabled?: boolean;
+  /** The label that trails the cursor while it is over this link. */
+  cursorLabel?: string;
 }) {
   const [hot, setHot] = useState(false);
   const shared = {
@@ -162,7 +165,11 @@ export function BracketLink({
     />
   );
   return href ? (
-    <Link href={href} {...shared}>
+    <Link
+      href={href}
+      data-cursor-label={cursorLabel}
+      {...shared}
+    >
       {inner}
     </Link>
   ) : (

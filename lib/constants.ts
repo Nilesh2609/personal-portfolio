@@ -69,3 +69,32 @@ export const REVEAL_STAGGER_MS = 70;
 
 /** Torn-edge outlines on black paper: readable at rest, brighter under the cursor. */
 export const INK_EDGE_OPACITY = { rest: 0.42, hot: 0.75 } as const;
+
+/** The paper-ball cursor that unfolds into a torn strip. Drawn by CustomCursor; globals.css hides the native pointer. */
+export const CUSTOM_CURSOR = {
+  hoverQuery: "(hover: hover)",
+  reducedMotionQuery: "(prefers-reduced-motion: reduce)",
+  /** Set on <html> while the drawn cursor is mounted, so the native one is only hidden when there is a replacement. */
+  rootAttribute: "data-custom-cursor",
+  labelAttribute: "data-cursor-label",
+  /** Fields that keep the native caret; the drawn cursor hides over them. */
+  textFieldSelector:
+    'input:not([type="checkbox"], [type="radio"], [type="button"], [type="submit"], [type="range"], [type="color"], [type="file"]), textarea, [contenteditable="true"]',
+  ball: "/cursor/paper-ball.png",
+  ballSize: 28,
+  strip: "/cursor/torn-strip.png",
+  wordsColor: "#efe7da",
+  /** Keeps the strip this far inside the viewport edges. */
+  edge: 8,
+  /** Share of the remaining distance covered each frame: a slight lag, not a drag. */
+  lerp: 0.15,
+  easing: "cubic-bezier(0.2, 0.9, 0.25, 1)",
+  /** One quick motion: the strip shows at once and opens out of the ball as it swells away; the words land as it flattens. */
+  open: { stripMs: 320, fadeMs: 160, ballMs: 195, wordsMs: 140, wordsDelayMs: 160 },
+  /** Folds back quicker still, fading only at the end, as the ball returns. */
+  close: { stripMs: 130, fadeMs: 60, ballMs: 80, ballDelayMs: 50, wordsMs: 40 },
+  /** How far the strip is tipped while still crumpled into the ball. */
+  crumpleTilt: -6,
+  /** The ball loosens and swells a little as it opens. */
+  ballOpenScale: 1.35,
+} as const;

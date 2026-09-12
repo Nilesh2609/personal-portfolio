@@ -11,6 +11,7 @@ import { LOCALES } from "@/lib/i18n";
 import { InkFilters } from "@/components/ink/filters";
 import { Footer } from "@/components/footer";
 import { WipBanner } from "@/components/wip-banner";
+import { CustomCursor } from "@/components/custom-cursor";
 import { getDictionary } from "./dictionaries";
 
 const newsreader = Newsreader({
@@ -61,6 +62,7 @@ export default async function RootLayout({
         <WipBanner />
         {children}
         <Footer />
+        <CustomCursor />
       </body>
     </html>
   );

@@ -18,10 +18,12 @@ export function CaseCard({
   caseStudy,
   imageLabel,
   index,
+  cursorLabel,
 }: {
   caseStudy: CaseStudy;
   imageLabel: string;
   index: number;
+  cursorLabel: string;
 }) {
   const [hot, setHot] = useState(false);
   const tilt = CARD_TILTS[index % CARD_TILTS.length];
@@ -29,6 +31,7 @@ export function CaseCard({
   return (
     <Link
       href={`/work/${caseStudy.slug}`}
+      data-cursor-label={cursorLabel}
       onMouseEnter={() => setHot(true)}
       onMouseLeave={() => setHot(false)}
       onFocus={() => setHot(true)}

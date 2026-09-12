@@ -120,6 +120,31 @@
   }
 }
 
+/* CustomCursor draws the paper ball itself, so the native pointer is hidden
+   while it is mounted (it sets data-custom-cursor on <html>). Unlayered so it
+   wins over cursor utilities; text fields keep the caret for typing. */
+@media (hover: hover) {
+  [data-custom-cursor],
+  [data-custom-cursor] * {
+    cursor: none;
+  }
+  [data-custom-cursor] :is(
+    input:not(
+      [type="checkbox"],
+      [type="radio"],
+      [type="button"],
+      [type="submit"],
+      [type="range"],
+      [type="color"],
+      [type="file"]
+    ),
+    textarea,
+    [contenteditable="true"]
+  ) {
+    cursor: text;
+  }
+}
+
 @keyframes draw-down {
   from {
     transform: scaleY(0);

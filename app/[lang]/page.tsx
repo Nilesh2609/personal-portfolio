@@ -43,6 +43,11 @@ export default async function Home() {
                 caseStudy={caseStudy}
                 imageLabel={dict.home.caseImage}
                 index={i}
+                cursorLabel={
+                  caseStudy.kind === "case"
+                    ? dict.cursor.caseStudy
+                    : dict.cursor.sideProject
+                }
               />
             ))}
         </div>

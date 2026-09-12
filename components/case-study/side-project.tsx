@@ -121,10 +121,12 @@ export function SideProjectBody({
   card,
   page,
   labels,
+  linkCursorLabel,
 }: {
   card: CaseStudy;
   page: SideProjectPage;
   labels: Labels;
+  linkCursorLabel: string;
 }) {
   const details = [
     { label: labels.role, value: <Separated items={page.role} /> },
@@ -157,7 +159,11 @@ export function SideProjectBody({
           </h1>
           {page.link && (
             <span className="-ml-1 self-start">
-              <BracketLink href={page.link.href} label={page.link.label} />
+              <BracketLink
+                href={page.link.href}
+                label={page.link.label}
+                cursorLabel={linkCursorLabel}
+              />
             </span>
           )}
         </div>

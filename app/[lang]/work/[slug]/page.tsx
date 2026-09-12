@@ -106,6 +106,11 @@ export default async function CaseStudyPage({
   if (!side) notFound();
   return withRail(
     getSideProjectContents(side.page, w),
-    <SideProjectBody card={side.card} page={side.page} labels={w} />,
+    <SideProjectBody
+      card={side.card}
+      page={side.page}
+      labels={w}
+      linkCursorLabel={dict.cursor.tryIt}
+    />,
   );
 }

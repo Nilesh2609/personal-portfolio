@@ -77,6 +77,12 @@ export const dictionary: Dictionary = {
 
   home: { caseImage: "Fallstudien-Bild" },
 
+  cursor: {
+    caseStudy: "Fallstudie lesen",
+    sideProject: "Projekt ansehen",
+    tryIt: "Live-App öffnen",
+  },
+
   about: {
     hello: { text: "Hallo", width: 66, viewBoxWidth: 107 } as BrushText,
     headline: "Drei Jahre Produkte gestaltet — und inzwischen auch gebaut.",

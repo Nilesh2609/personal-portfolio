@@ -48,7 +48,7 @@ export default async function About() {
             className="flex flex-col gap-3"
           >
             <div
-              className="bg-paper -rotate-[1.6deg] p-2.5 pb-9 sm:p-3.5 sm:pb-12"
+              className="bg-sheet -rotate-[1.6deg] p-2.5 pb-9 sm:p-3.5 sm:pb-12"
               style={{
                 filter: `url(#tornPlate) ${PAPER_SHADOW}`,
               }}

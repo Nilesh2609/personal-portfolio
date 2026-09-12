@@ -21,7 +21,7 @@ export function ExploreNav({
   return (
     <nav
       aria-label={heading.text}
-      className="bg-paper flex flex-col gap-2.5 px-5 pt-5 pb-4"
+      className="bg-sheet flex flex-col gap-2.5 px-5 pt-5 pb-4"
       style={{ filter: `url(#tornPlate) ${PAPER_SHADOW}` }}
     >
       <span className="px-1.5">

@@ -43,7 +43,7 @@ export function Contents({
   return (
     <nav
       aria-label={heading}
-      className="bg-paper flex flex-col gap-2.5 px-5 pt-5 pb-4"
+      className="bg-sheet flex flex-col gap-2.5 px-5 pt-5 pb-4"
       style={{ filter: `url(#tornPlate) ${PAPER_SHADOW}` }}
     >
       <span className="text-seal font-brush px-1.5 text-[24px] leading-none [filter:url(#brktRoughSmall)]">

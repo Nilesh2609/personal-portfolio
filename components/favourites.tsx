@@ -91,7 +91,7 @@ export function Favourites({
             className="flex flex-col gap-3.5"
           >
             <div
-              className="bg-paper p-2 pb-7 sm:p-2.5 sm:pb-8"
+              className="bg-sheet p-2 pb-7 sm:p-2.5 sm:pb-8"
               style={{
                 filter: `url(#tornPlate) ${PAPER_SHADOW}`,
                 rotate: `${CARD_TILTS[i % CARD_TILTS.length]}deg`,

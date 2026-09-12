@@ -32,7 +32,7 @@ export function Plate({
   return (
     <div
       className={cn(
-        "bg-paper flex flex-col gap-4 px-6 py-7 md:px-8",
+        "bg-sheet flex flex-col gap-4 px-6 py-7 md:px-8",
         className,
       )}
       style={{ filter: `url(#tornPlate) ${PAPER_SHADOW}` }}

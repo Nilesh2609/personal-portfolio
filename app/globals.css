@@ -27,6 +27,8 @@
   --color-seal: #9e3b2e;
   --color-slot: #e4daca;
   --color-plate: #eae1d1;
+  /* The stock every card, print and panel is cut from, white against the cream canvas. */
+  --color-sheet: #ffffff;
 
   /* Black paper. Text steps down from paper rather than up from ink, so a dark
      sheet keeps the same reading order as a light one. Ratios are against

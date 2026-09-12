@@ -56,7 +56,7 @@ export function CaseCard({
       onMouseLeave={() => setHot(false)}
       onFocus={() => setHot(true)}
       onBlur={() => setHot(false)}
-      className="bg-paper flex flex-col"
+      className="bg-sheet flex flex-col"
       style={{
         filter: `url(#tornPlate) ${hot ? CARD_HOVER.shadow : PAPER_SHADOW}`,
         rotate: `${hot ? tilt * CARD_HOVER.settle : tilt}deg`,

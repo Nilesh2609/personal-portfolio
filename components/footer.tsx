@@ -44,10 +44,10 @@ export async function Footer() {
   ];
 
   return (
-    <footer className="mx-auto mt-16 w-full max-w-(--page-max) px-4 pb-10 sm:mt-24 sm:px-8 sm:pb-[72px]">
-      <div className="bg-paper-deep flex flex-col gap-10 px-6 pt-12 pb-8 sm:gap-14 sm:px-14 sm:pt-[72px] sm:pb-10">
+    <footer className="mx-auto mt-10 w-full max-w-(--page-max) px-4 pb-10 sm:mt-12 sm:px-8 sm:pb-[72px]">
+      <div className="bg-paper-deep flex flex-col gap-10 px-6 pt-9 pb-8 sm:gap-14 sm:px-14 sm:pt-12 sm:pb-10">
         <div className="flex flex-wrap items-start justify-between gap-10 sm:gap-14">
-          <h2 className="-mx-4 m-0 basis-[calc(100%+2rem)] leading-none sm:mx-0 sm:basis-full sm:max-w-[640px]">
+          <h2 className="-mx-4 m-0 basis-[calc(100%+2rem)] leading-none sm:mx-0 sm:basis-full sm:max-w-[380px]">
             <span className="sr-only">{dict.footer.quote.join(" ")}</span>
             <svg
               viewBox={`0 18 ${dict.footer.quoteViewBox} 184`}

@@ -115,7 +115,7 @@ export const CUSTOM_CURSOR = {
   lerp: 0.15,
   easing: "cubic-bezier(0.2, 0.9, 0.25, 1)",
   /** One quick motion: the strip shows at once and opens out of the ball as it swells away; the words land as it flattens. */
-  open: { stripMs: 320, fadeMs: 160, ballMs: 195, wordsMs: 140, wordsDelayMs: 160 },
+  open: { stripMs: 640, fadeMs: 320, ballMs: 390, wordsMs: 280, wordsDelayMs: 320 },
   /** Folds back quicker still, fading only at the end, as the ball returns. */
   close: { stripMs: 130, fadeMs: 60, ballMs: 80, ballDelayMs: 50, wordsMs: 40 },
   /** How far the strip is tipped while still crumpled into the ball. */

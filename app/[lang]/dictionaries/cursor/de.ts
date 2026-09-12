@@ -19,7 +19,7 @@ export const cursor: CursorLabels = {
   ],
   contact: {
     email: "Sag hallo",
-    resume: "Öffnet ein PDF",
+    resume: "Öffnet ein Google Doc",
     linkedin: "Vernetzen, schätze ich",
   },
   eggs: { email: "Schreib mir einfach", resume: "Lass dir Zeit" },

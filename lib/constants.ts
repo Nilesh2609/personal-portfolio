@@ -1,9 +1,10 @@
 export const SITE_NAME = "Nilesh Suvarna";
 
 export const SOCIAL_LINKS = {
-  email: "nileshsuvarna4@gmail.com",
+  email: "work.with.nileshsuvarna@gmail.com",
   linkedin: "https://www.linkedin.com/in/nilesh-suvarna/",
-  resume: "/resume.pdf",
+  resume:
+    "https://docs.google.com/document/d/1f7O_lPE4H_WWewNV0y0-saXPUUGzFUj5s2rgRUdEj4c/edit?usp=sharing",
 } as const;
 
 export const POSTCARDS_PATH = "/postcards";

@@ -18,12 +18,19 @@ import {
   StatementHeading,
   TitledBlocks,
 } from "@/components/case-study/primitives";
+import { BracketLink } from "@/components/ink/bracket-link";
 import { SECTION_IDS } from "@/lib/case-study-template";
 import type { CaseStudyTemplate } from "@/lib/case-study-template";
 
 const SIDE_MEDIA_SIZES = "(max-width: 640px) 100vw, 35vw";
 
-export function CaseStudyTemplateBody({ page }: { page: CaseStudyTemplate }) {
+export function CaseStudyTemplateBody({
+  page,
+  linkCursorLabel,
+}: {
+  page: CaseStudyTemplate;
+  linkCursorLabel?: string;
+}) {
   return (
     <>
       {page.hero && (
@@ -32,10 +39,20 @@ export function CaseStudyTemplateBody({ page }: { page: CaseStudyTemplate }) {
             <h1 className="text-ink font-serif m-0 max-w-[20ch] text-[38px] leading-[1.08] font-light tracking-[-.015em] text-pretty md:text-[46px]">
               {page.hero.headline}
             </h1>
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-2.5">
-              {page.hero.tags.map((tag) => (
-                <SealStamp key={tag} label={tag} />
-              ))}
+            <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-4">
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-2.5">
+                {page.hero.tags.map((tag) => (
+                  <SealStamp key={tag} label={tag} />
+                ))}
+              </div>
+              {page.hero.link && (
+                <BracketLink
+                  href={page.hero.link.href}
+                  label={page.hero.link.label}
+                  labelMark={page.hero.link.mark}
+                  cursorLabel={linkCursorLabel}
+                />
+              )}
             </div>
           </div>
           {page.hero.media && (

@@ -108,7 +108,10 @@ export default async function CaseStudyPage({
   if (template) {
     return withRail(
       getContents(template),
-      <CaseStudyTemplateBody page={template} />,
+      <CaseStudyTemplateBody
+        page={template}
+        linkCursorLabel={dict.cursor.tryIt[slug]}
+      />,
     );
   }
 

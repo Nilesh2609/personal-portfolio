@@ -42,6 +42,7 @@ export const cursor: CursorLabels = {
   tryIt: {
     nileshai: "Stell ihm eine Frage",
     partypop: "Plan eine Party",
+    "hotel-rennschuh": "Buch ein Zimmer",
   },
   back: "Zurück zur Arbeit",
   notFound: "Hier ist nichts",

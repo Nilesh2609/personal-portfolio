@@ -1,4 +1,4 @@
-import type { Locale } from "@/lib/i18n";
+import type { BrushText, Locale } from "@/lib/i18n";
 import { DEFAULT_LOCALE } from "@/lib/i18n";
 import { caseStudyEntries } from "@/lib/projects";
 import { placeholderTemplate } from "@/lib/projects/placeholder";
@@ -38,7 +38,13 @@ export type NextStep = {
 /** Every section is optional — a case study renders only the ones it carries. */
 export interface CaseStudyTemplate {
   slug: string;
-  hero?: { headline: string; tags: string[]; media?: Media };
+  hero?: {
+    headline: string;
+    tags: string[];
+    media?: Media;
+    /** The thing itself, live — set under the tags. */
+    link?: { label: string; href: string; mark: BrushText };
+  };
   /** What the thing is: a name set beside the label, then a short description. */
   product?: { label: string; name: string; body: string };
   details?: { label: string; rows: DetailRow[] };

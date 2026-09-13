@@ -41,6 +41,7 @@ export const cursor = {
   tryIt: {
     nileshai: "Go ask it something",
     partypop: "Go plan a party",
+    "hotel-rennschuh": "Go book a room",
   } as Record<string, string>,
   back: "Back to the work",
   notFound: "Nothing here",

@@ -24,6 +24,11 @@ export const entry: CaseStudyEntry = {
         src: "/cover-hotel-rennschuh.webp",
         alt: "Die neu gestaltete Website des Hotel Rennschuh",
       },
+      link: {
+        label: "Live ansehen",
+        href: "https://www.rennschuh.de/",
+        mark: { text: "Live ansehen", width: 109, viewBoxWidth: 155 },
+      },
     },
     product: {
       label: "Kunde",

@@ -97,6 +97,8 @@ export const CUSTOM_CURSOR = {
   nightLabelAttribute: "data-cursor-label-night",
   weekendLabelAttribute: "data-cursor-label-weekend",
   slugsAttribute: "data-cursor-slugs",
+  /** A JSON map from locale to label, for buttons that switch language. */
+  localeLabelsAttribute: "data-cursor-label-locales",
   /** Marks an element for a hover-count easter egg; what it says goes in data-cursor-label-egg. */
   eggAttribute: "data-cursor-egg",
   eggLabelAttribute: "data-cursor-label-egg",

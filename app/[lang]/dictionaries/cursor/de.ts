@@ -45,6 +45,12 @@ export const cursor: CursorLabels = {
     "hotel-rennschuh": "Buch ein Zimmer",
   },
   back: "Zurück zur Arbeit",
+  nextCaseStudy: "Weiter geht's",
+  beforeYouGo: "Na los, hinterlass eine",
+  switchLanguage: {
+    en: "Same thing, in English",
+    de: "Same thing, auf Deutsch",
+  },
   notFound: "Hier ist nichts",
   copyright: ["Läuft noch", "Nicht wirklich", "Meistens", "Ja, wirklich"],
   name: "Das bin ich",

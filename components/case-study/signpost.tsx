@@ -20,11 +20,14 @@ export function Signpost({
   href,
   title,
   body,
+  cursorLabel,
 }: {
   label: string;
   href: string;
   title: string;
   body: string;
+  /** Hover label for the whole sheet; the same wherever it points. */
+  cursorLabel: string;
 }) {
   const [hot, setHot] = useState(false);
 
@@ -33,6 +36,7 @@ export function Signpost({
       <SectionHeading label={label} weight="medium" brush />
       <Link
         href={href}
+        data-cursor-label={cursorLabel}
         onMouseEnter={() => setHot(true)}
         onMouseLeave={() => setHot(false)}
         onFocus={() => setHot(true)}

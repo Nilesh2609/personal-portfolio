@@ -20,6 +20,7 @@ export function CaseStudyRail({
   ask,
   action,
   actionMark,
+  actionCursorLabels,
 }: {
   locale: Locale;
   backHref: string;
@@ -31,6 +32,7 @@ export function CaseStudyRail({
   ask: string;
   action: string;
   actionMark: BrushText;
+  actionCursorLabels: Record<Locale, string>;
 }) {
   return (
     <div className="flex flex-col gap-6">
@@ -48,6 +50,7 @@ export function CaseStudyRail({
         action={action}
         actionMark={actionMark}
         to={otherLocale(locale)}
+        cursorLabels={actionCursorLabels}
       />
     </div>
   );

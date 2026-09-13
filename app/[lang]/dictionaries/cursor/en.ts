@@ -44,6 +44,14 @@ export const cursor = {
     "hotel-rennschuh": "Go book a room",
   } as Record<string, string>,
   back: "Back to the work",
+  nextCaseStudy: "Keep going",
+  /** The before-you-go sheet, whatever it points to; pass another label to that sheet to override. */
+  beforeYouGo: "Go on, leave one",
+  /** Keyed by the language it switches to, so the same in both dictionaries. */
+  switchLanguage: {
+    en: "Same thing, in English",
+    de: "Same thing, auf Deutsch",
+  },
   notFound: "Nothing here",
   /** One per copyright part. "Ja, wirklich" is German on purpose, in both languages. */
   copyright: ["Still going", "Not really", "Mostly", "Ja, wirklich"],

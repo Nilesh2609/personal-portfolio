@@ -75,6 +75,7 @@ export default async function CaseStudyPage({
           ask={w.readAsk}
           action={w.readAction}
           actionMark={w.readActionMark}
+          actionCursorLabels={dict.cursor.switchLanguage}
         />
       }
     >
@@ -94,12 +95,14 @@ export default async function CaseStudyPage({
         href={localePath(locale, `/work/${next.slug}`)}
         title={next.title}
         body={`${w.nextLead}${next.oneLiner}`}
+        cursorLabel={dict.cursor.nextCaseStudy}
       />
       <Signpost
         label={w.exploreLabel}
         href={localePath(locale, POSTCARDS_PATH)}
         title={w.exploreTitle}
         body={w.exploreBody}
+        cursorLabel={dict.cursor.beforeYouGo}
       />
     </SiteShell>
   );

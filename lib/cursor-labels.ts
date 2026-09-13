@@ -42,8 +42,19 @@ export const ZONE_TIME_LABEL_FN = "zone-time";
 export const VISITED_WORK_LABEL_FN = "visited-work";
 /** data-cursor-label-weekend on a Saturday or Sunday. */
 export const WEEKEND_LABEL_FN = "weekend";
+/** The data-cursor-label-locales entry for the language the page is not in, read from <html lang>. */
+export const LANGUAGE_SWITCH_LABEL_FN = "language-switch";
 
 export const cursorLabelFns: Record<string, LabelFn> = {
+  [LANGUAGE_SWITCH_LABEL_FN]: (host) => {
+    const to = LOCALES.find(
+      (locale) => locale !== document.documentElement.lang,
+    );
+    const labels = JSON.parse(
+      read(host, CUSTOM_CURSOR.localeLabelsAttribute) || "{}",
+    ) as Partial<Record<Locale, string>>;
+    return (to && labels[to]) || "";
+  },
   ...Object.fromEntries(
     LOCALES.map((locale) => [
       greetingLabelFn(locale),

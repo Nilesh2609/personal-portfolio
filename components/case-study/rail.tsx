@@ -1,7 +1,7 @@
 import { Contents } from "@/components/case-study/contents";
 import { BracketLink } from "@/components/ink/bracket-link";
 import { LanguagePrompt } from "@/components/language-prompt";
-import { otherLocale, type Locale } from "@/lib/i18n";
+import { otherLocale, type BrushText, type Locale } from "@/lib/i18n";
 import type { ContentsEntry } from "@/lib/case-study-template";
 
 /**
@@ -13,20 +13,24 @@ export function CaseStudyRail({
   locale,
   backHref,
   backLabel,
+  backMark,
   backCursorLabel,
   heading,
   items,
   ask,
   action,
+  actionMark,
 }: {
   locale: Locale;
   backHref: string;
   backLabel: string;
+  backMark: BrushText;
   backCursorLabel: string;
   heading: string;
   items: ContentsEntry[];
   ask: string;
   action: string;
+  actionMark: BrushText;
 }) {
   return (
     <div className="flex flex-col gap-6">
@@ -34,11 +38,17 @@ export function CaseStudyRail({
         <BracketLink
           href={backHref}
           label={backLabel}
+          labelMark={backMark}
           cursorLabel={backCursorLabel}
         />
       </span>
       <Contents heading={heading} items={items} />
-      <LanguagePrompt ask={ask} action={action} to={otherLocale(locale)} />
+      <LanguagePrompt
+        ask={ask}
+        action={action}
+        actionMark={actionMark}
+        to={otherLocale(locale)}
+      />
     </div>
   );
 }

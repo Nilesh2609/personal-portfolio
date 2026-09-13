@@ -14,7 +14,11 @@ export const entry: SideProjectEntry = {
   },
   page: {
     headline: "Ein Portfolio, das zurückredet",
-    link: { label: "Probier's aus", href: "https://nileshai.vercel.app" },
+    link: {
+      label: "Probier's aus",
+      href: "https://nileshai.vercel.app",
+      mark: { text: "Probier's aus", width: 111, viewBoxWidth: 158 },
+    },
     lead: "Ein Chatbot, der Fragen zu meiner Arbeit beantwortet. Gebaut, weil mich Leute ständig Dinge gefragt haben, wenn ich gerade nicht da war. Läuft in einem Terminal und passt die Antwort an die Person an, die fragt.",
     role: ["Nur ich, Design und Vibe Coding"],
     skills: ["Cursor", "Vercel"],

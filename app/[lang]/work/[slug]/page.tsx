@@ -68,11 +68,13 @@ export default async function CaseStudyPage({
           locale={locale}
           backHref={backHref}
           backLabel={w.back}
+          backMark={w.backMark}
           backCursorLabel={dict.cursor.back}
           heading={w.contents}
           items={contents}
           ask={w.readAsk}
           action={w.readAction}
+          actionMark={w.readActionMark}
         />
       }
     >
@@ -82,6 +84,7 @@ export default async function CaseStudyPage({
         <BracketLink
           href={backHref}
           label={w.back}
+          labelMark={w.backMark}
           cursorLabel={dict.cursor.back}
         />
       </span>

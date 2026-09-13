@@ -15,7 +15,11 @@ export const entry: SideProjectEntry = {
   },
   page: {
     headline: "My First Build",
-    link: { label: "Try it", href: "https://party-pop-nine.vercel.app/" },
+    link: {
+      label: "Try it",
+      href: "https://party-pop-nine.vercel.app/",
+      mark: { text: "Try it", width: 57, viewBoxWidth: 81 },
+    },
     lead: "An AI that turns a budget and a theme into a kids' party plan. My first time designing something and then building it myself.",
     role: ["Just me, designing and vibe coding"],
     skills: ["Cursor", "Convex", "Clerk", "Perplexity", "Vercel"],

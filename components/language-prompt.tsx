@@ -2,7 +2,12 @@
 
 import { usePathname } from "next/navigation";
 import { BracketLink } from "@/components/ink/bracket-link";
-import { DEFAULT_LOCALE, stripLocale, type Locale } from "@/lib/i18n";
+import {
+  DEFAULT_LOCALE,
+  stripLocale,
+  type BrushText,
+  type Locale,
+} from "@/lib/i18n";
 
 /**
  * Offers the same page in the language you are not reading, rather than
@@ -12,10 +17,12 @@ import { DEFAULT_LOCALE, stripLocale, type Locale } from "@/lib/i18n";
 export function LanguagePrompt({
   ask,
   action,
+  actionMark,
   to,
 }: {
   ask: string;
   action: string;
+  actionMark: BrushText;
   to: Locale;
 }) {
   const bare = stripLocale(usePathname());
@@ -28,7 +35,7 @@ export function LanguagePrompt({
         {ask}
       </span>
       <span className="-ml-1 self-start">
-        <BracketLink href={href} label={action} />
+        <BracketLink href={href} label={action} labelMark={actionMark} />
       </span>
     </div>
   );

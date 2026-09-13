@@ -1,4 +1,4 @@
-import type { Locale } from "@/lib/i18n";
+import type { Locale, BrushText } from "@/lib/i18n";
 import type {
   CaseStudyTemplate,
   DetailRow,
@@ -25,7 +25,7 @@ export interface CaseStudy {
 /** A side project page: the case study spine cut down to what a solo build has. */
 export interface SideProjectPage {
   headline: string;
-  link?: { label: string; href: string };
+  link?: { label: string; href: string; mark: BrushText };
   lead: string;
   role: string[];
   timeline?: string;

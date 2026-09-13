@@ -162,6 +162,7 @@ export function SideProjectBody({
               <BracketLink
                 href={page.link.href}
                 label={page.link.label}
+                labelMark={page.link.mark}
                 cursorLabel={linkCursorLabel}
               />
             </span>

@@ -160,10 +160,20 @@ export const dictionary = {
 
   work: {
     back: "back to work",
+    backMark: {
+      text: "back to work",
+      width: 111,
+      viewBoxWidth: 158,
+    } as BrushText,
     contents: "On this page",
     details: "Details",
     readAsk: "Want to read this case study in German?",
     readAction: "Auf Deutsch lesen",
+    readActionMark: {
+      text: "Auf Deutsch lesen",
+      width: 151,
+      viewBoxWidth: 216,
+    } as BrushText,
     problem: "Problem",
     approach: "Approach",
     outcome: "Outcome",
@@ -218,8 +228,23 @@ export const dictionary = {
       viewBoxWidth: 252,
     } as BrushText,
     backToWall: "← back to the wall",
+    backToWallMark: {
+      text: "← back to the wall",
+      width: 169,
+      viewBoxWidth: 242,
+    } as BrushText,
     post: "Post it to the wall",
+    postMark: {
+      text: "Post it to the wall",
+      width: 165,
+      viewBoxWidth: 235,
+    } as BrushText,
     posting: "Posting…",
+    postingMark: {
+      text: "Posting…",
+      width: 89,
+      viewBoxWidth: 127,
+    } as BrushText,
     postFailed: "That did not send. Try again in a moment.",
     postLimited:
       "That's a few postcards already — you can send another in an hour.",

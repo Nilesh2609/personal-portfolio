@@ -45,8 +45,11 @@ export type ComposerCopy = {
   start: string;
   startMark: BrushText;
   backToWall: string;
+  backToWallMark: BrushText;
   post: string;
+  postMark: BrushText;
   posting: string;
+  postingMark: BrushText;
   postFailed: string;
   postLimited: string;
   reviewNote: string;
@@ -274,6 +277,7 @@ export function PostcardComposer({
         <div className="-ml-1 self-start">
           <BracketLink
             label={copy.backToWall}
+            labelMark={copy.backToWallMark}
             onClick={() => setStep("start")}
             shift={5}
           />
@@ -351,6 +355,7 @@ export function PostcardComposer({
             <div className="flex flex-col items-start gap-2 pt-1">
               <BracketLink
                 label={sending ? copy.posting : copy.post}
+                labelMark={sending ? copy.postingMark : copy.postMark}
                 onClick={post}
                 shift={5}
                 cursorLabel={copy.cursor.send}

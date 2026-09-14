@@ -36,7 +36,7 @@ export function CaseStudyTemplateBody({
       {page.hero && (
         <div className="flex flex-col gap-7">
           <div className="flex flex-col gap-5">
-            <h1 className="text-ink font-serif m-0 max-w-[20ch] text-[38px] leading-[1.08] font-light tracking-[-.015em] text-pretty md:text-[46px]">
+            <h1 className="text-ink font-serif m-0 text-[38px] leading-[1.08] font-light tracking-[-.015em] text-pretty md:text-[46px]">
               {page.hero.headline}
             </h1>
             <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-4">

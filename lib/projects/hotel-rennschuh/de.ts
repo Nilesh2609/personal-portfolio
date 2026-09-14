@@ -16,8 +16,15 @@ export const entry: CaseStudyEntry = {
   page: {
     slug: "hotel-rennschuh",
     hero: {
-      headline: "Wie ein 4-Sterne-Hotel seine Direktbuchungen zurückgewinnt",
-      tags: ["0 to 1 Webdesign", "Buchungsstrecke", "9 Monate", "Übergeben"],
+      headline:
+        "Lokale Unternehmen durch bessere digitale Erlebnisse stärken",
+      tags: [
+        "9 Monate",
+        "Modernisierung",
+        "Founding Designer",
+        "Buchungsstrecke",
+        "Visual Design",
+      ],
       media: {
         kind: "image",
         ratio: "3/2",

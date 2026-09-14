@@ -15,7 +15,8 @@ export const entry: CaseStudyEntry = {
   page: {
     slug: "leadflo",
     hero: {
-      headline: "Damit Vertriebsteams Kampagnen ohne Analysten starten können",
+      headline:
+        "BDR-Workflows durch einen einheitlichen Kampagnen-Workspace beschleunigen",
       tags: [
         "0 to 1 Produktdesign",
         "Designsysteme",

@@ -16,8 +16,15 @@ export const entry: CaseStudyEntry = {
   page: {
     slug: "hotel-rennschuh",
     hero: {
-      headline: "Helping a 4-star hotel win back its direct bookings",
-      tags: ["0 to 1 Web Design", "Booking Journey", "9 months", "Handed Off"],
+      headline:
+        "Strengthening local businesses through better digital experiences",
+      tags: [
+        "9 months",
+        "Modernization",
+        "Founding Designer",
+        "Booking Journey",
+        "Visual Design",
+      ],
       media: {
         kind: "image",
         ratio: "3/2",

@@ -16,7 +16,8 @@ export const entry: CaseStudyEntry = {
   page: {
     slug: "tam-calculator",
     hero: {
-      headline: "Helping teams size markets they can actually trust",
+      headline:
+        "Accelerating data discovery through a purpose-built calculation tool",
       tags: ["0 to 1 Product Design", "Market Sizing", "11 months", "Shipped"],
       media: {
         kind: "image",

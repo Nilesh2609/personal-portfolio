@@ -16,7 +16,8 @@ export const entry: CaseStudyEntry = {
   page: {
     slug: "tam-calculator",
     hero: {
-      headline: "Marktgrößen, denen Teams wirklich trauen",
+      headline:
+        "Datenrecherche durch ein maßgeschneidertes Berechnungstool beschleunigen",
       tags: [
         "0 to 1 Produktdesign",
         "Marktdimensionierung",

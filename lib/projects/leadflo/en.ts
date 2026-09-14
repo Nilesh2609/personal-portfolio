@@ -16,7 +16,7 @@ export const entry: CaseStudyEntry = {
     slug: "leadflo",
     hero: {
       headline:
-        "Helping sales teams launch campaigns without waiting on analysts",
+        "Accelerating BDR workflows through a unified campaign workspace",
       tags: ["0 to 1 Product Design", "Design Systems", "7 months", "Shipped"],
       media: {
         kind: "image",

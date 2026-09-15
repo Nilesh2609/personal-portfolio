@@ -270,3 +270,28 @@ export function MarkedColumns({
     </div>
   );
 }
+
+/** Lead-ins laid side by side beneath a statement, each name set above its reading. */
+export function LeadInColumns({ items }: { items: LeadInBlock[] }) {
+  return (
+    <div
+      className={cn(
+        "grid grid-cols-1 gap-8 sm:gap-10",
+        COLUMNS[Math.min(items.length, COLUMNS.length) - 1],
+      )}
+    >
+      {items.map((item, i) => (
+        <Reveal
+          key={item.lead}
+          delay={i * REVEAL_STAGGER_MS}
+          className="flex flex-col gap-1.5"
+        >
+          <p className="text-ink m-0 text-base leading-[1.5] font-bold text-pretty">
+            {item.lead}
+          </p>
+          <p className={BODY}>{item.body}</p>
+        </Reveal>
+      ))}
+    </div>
+  );
+}

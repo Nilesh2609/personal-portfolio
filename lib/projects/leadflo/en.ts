@@ -138,15 +138,15 @@ export const entry: CaseStudyEntry = {
       insights: [
         {
           lead: "Key Insight 1: Five Tools, One Job",
-          body: "every campaign passed through five disconnected tools, which created duplicate records and metrics that never quite matched.",
+          body: "Every campaign passed through five disconnected tools, which created duplicate records and metrics that never quite matched.",
         },
         {
           lead: "Key Insight 2: The Analyst Queue",
-          body: "report requests had to go through analysts, so answering even a simple client question meant waiting on one.",
+          body: "Report requests had to go through analysts, so answering even a simple client question meant waiting on one.",
         },
         {
           lead: "Key Insight 3: Friction Hides in Practice",
-          body: "watching real BDRs at work showed where the friction actually was, which wasn't always where stakeholders assumed.",
+          body: "Watching real BDRs at work showed where the friction actually was, which wasn't always where stakeholders assumed.",
         },
       ],
     },

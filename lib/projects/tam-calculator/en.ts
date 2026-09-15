@@ -117,7 +117,7 @@ export const entry: CaseStudyEntry = {
       insights: [
         {
           lead: "Key Insight 1: Fragile Spreadsheets",
-          body: "big Excel files took time to update and often broke, so people started doubting the numbers inside them.",
+          body: "Big Excel files took time to update and often broke, so people started doubting the numbers inside them.",
         },
         {
           lead: "Key Insight 2: The Explanation Gap",
@@ -125,7 +125,7 @@ export const entry: CaseStudyEntry = {
         },
         {
           lead: "Key Insight 3: Two Tools in Disguise",
-          body: "free and paid felt disconnected, so growing from TAM into SAM and Customer Fit felt like starting over.",
+          body: "Free and paid felt disconnected, so growing from TAM into SAM and Customer Fit felt like starting over.",
         },
       ],
     },

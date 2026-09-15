@@ -6,12 +6,13 @@ import { SealStamp } from "@/components/ink/seal-stamp";
 import { VerticalRule } from "@/components/ink/vertical-rule";
 import { Reveal } from "@/components/case-study/reveal";
 import { MediaPlate } from "@/components/case-study/media-plate";
+import { Reflections } from "@/components/case-study/reflections";
 import {
   BODY,
   BlockTitle,
   DetailList,
   LeadInBlocks,
-  MarkedColumns,
+  LeadInColumns,
   Plate,
   SplitRow,
   SplitSection,
@@ -182,26 +183,23 @@ export function CaseStudyTemplateBody({
 
       {page.process && (
         <Reveal id={SECTION_IDS.process}>
-          <SplitSection
-            label={page.process.label}
-            heading={page.process.heading}
-            emphasis={page.process.emphasis}
-            below={
-              page.process.media && (
-                <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
-                  {page.process.media.map((media, i) => (
-                    <MediaPlate
-                      key={i}
-                      media={media}
-                      sizes={SIDE_MEDIA_SIZES}
-                    />
-                  ))}
-                </div>
-              )
-            }
-          >
-            <LeadInBlocks items={page.process.insights} />
-          </SplitSection>
+          {/* Stacked rather than split: the statement runs the measure, the insights sit beneath it. */}
+          <section className="flex flex-col gap-7">
+            <SectionHeading label={page.process.label} weight="medium" brush />
+            <StatementHeading
+              text={page.process.heading}
+              emphasis={page.process.emphasis}
+              size="note"
+            />
+            <LeadInColumns items={page.process.insights} />
+            {page.process.media && (
+              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                {page.process.media.map((media, i) => (
+                  <MediaPlate key={i} media={media} sizes={SIDE_MEDIA_SIZES} />
+                ))}
+              </div>
+            )}
+          </section>
         </Reveal>
       )}
 
@@ -244,14 +242,27 @@ export function CaseStudyTemplateBody({
               <span className="self-start">
                 <SealStamp label={`${i + 1}/${all.length}`} />
               </span>
-              <div className="flex flex-col gap-1">
-                <StatementHeading as="h3" text={dive.headline} />
-                <span className="text-taupe-deep font-serif text-[21px] leading-[1.35] font-light italic text-pretty">
-                  {dive.benefit}
-                </span>
+              {/* Split like the other sections: the name on the left, its reading on the right. */}
+              <div className="grid grid-cols-1 items-start gap-x-14 gap-y-5 lg:grid-cols-2">
+                <div className="flex flex-col gap-1">
+                  <StatementHeading as="h3" text={dive.headline} />
+                  <span className="text-taupe-deep font-serif text-[21px] leading-[1.35] font-light italic text-pretty">
+                    {dive.benefit}
+                  </span>
+                </div>
+                <div className="flex flex-col gap-4">
+                  {[dive.body].flat().map((paragraph) => (
+                    <p key={paragraph} className={BODY}>
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
               </div>
-              <p className={`${BODY} max-w-[62ch]`}>{dive.body}</p>
-              {dive.media && <MediaPlate media={dive.media} />}
+              {dive.media && (
+                <div className="mt-3">
+                  <MediaPlate media={dive.media} />
+                </div>
+              )}
             </Reveal>
           ))}
         </section>
@@ -265,7 +276,7 @@ export function CaseStudyTemplateBody({
               weight="medium"
               brush
             />
-            <MarkedColumns items={page.reflections.items} />
+            <Reflections items={page.reflections.items} />
           </section>
         </Reveal>
       )}

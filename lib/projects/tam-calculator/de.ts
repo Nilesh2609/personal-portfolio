@@ -125,7 +125,7 @@ export const entry: CaseStudyEntry = {
       insights: [
         {
           lead: "Erkenntnis 1: Fragile Tabellen",
-          body: "große Excel-Dateien brauchten Zeit zur Pflege und brachen oft, sodass die Zahlen darin angezweifelt wurden.",
+          body: "Große Excel-Dateien brauchten Zeit zur Pflege und brachen oft, sodass die Zahlen darin angezweifelt wurden.",
         },
         {
           lead: "Erkenntnis 2: Die Erklärungslücke",
@@ -133,7 +133,7 @@ export const entry: CaseStudyEntry = {
         },
         {
           lead: "Erkenntnis 3: Zwei Werkzeuge in Verkleidung",
-          body: "kostenlos und bezahlt wirkten getrennt, sodass der Schritt von TAM zu SAM und Customer Fit sich wie ein Neuanfang anfühlte.",
+          body: "Kostenlos und bezahlt wirkten getrennt, sodass der Schritt von TAM zu SAM und Customer Fit sich wie ein Neuanfang anfühlte.",
         },
       ],
     },

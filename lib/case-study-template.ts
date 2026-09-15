@@ -25,7 +25,7 @@ export type DeepDive = {
   headline: string;
   /** What it buys the user — set lighter, beneath the name. */
   benefit: string;
-  body: string;
+  body: string | string[];
   media?: Media;
 };
 export type NextStep = {

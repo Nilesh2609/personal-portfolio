@@ -147,7 +147,7 @@ export const entry: CaseStudyEntry = {
       insights: [
         {
           lead: "Erkenntnis 1: Fünf Tools, eine Aufgabe",
-          body: "jede Kampagne lief durch fünf getrennte Tools, was doppelte Datensätze und Kennzahlen erzeugte, die nie ganz übereinstimmten.",
+          body: "Jede Kampagne lief durch fünf getrennte Tools, was doppelte Datensätze und Kennzahlen erzeugte, die nie ganz übereinstimmten.",
         },
         {
           lead: "Erkenntnis 2: Die Analystenschlange",
@@ -155,7 +155,7 @@ export const entry: CaseStudyEntry = {
         },
         {
           lead: "Erkenntnis 3: Reibung zeigt sich in der Praxis",
-          body: "echte BDRs bei der Arbeit zu beobachten zeigte, wo die Reibung wirklich lag — nicht immer dort, wo Stakeholder sie vermuteten.",
+          body: "Echte BDRs bei der Arbeit zu beobachten zeigte, wo die Reibung wirklich lag — nicht immer dort, wo Stakeholder sie vermuteten.",
         },
       ],
     },

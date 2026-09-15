@@ -74,7 +74,7 @@ export async function SiteShell({
       </MobileHeader>
 
       <main className="mx-auto w-full max-w-(--page-max) px-4 md:px-8">
-        <div className="grid grid-cols-1 items-start gap-11 pt-6 pb-26 md:pt-8 lg:grid-cols-[340px_15px_1fr]">
+        <div className="grid grid-cols-1 items-start gap-11 pt-6 pb-26 md:pt-8 lg:grid-cols-[280px_15px_1fr]">
           <div className="hidden flex-col gap-[46px] md:flex lg:sticky lg:top-[calc(var(--wip-h)+2rem)]">
             {sidebar ?? panels}
           </div>

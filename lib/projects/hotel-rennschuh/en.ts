@@ -15,6 +15,7 @@ export const entry: CaseStudyEntry = {
   },
   page: {
     slug: "hotel-rennschuh",
+    overviewLabel: "Overview",
     hero: {
       headline:
         "Strengthening local businesses through better digital experiences",
@@ -61,18 +62,18 @@ export const entry: CaseStudyEntry = {
     summary: [
       {
         label: "Problem",
-        name: "Design Gap",
-        body: "The hotel's website looked digitally outdated, and the owner felt its digital presence was falling behind local competitors. The gap between the hotel's actual offering and its digital presence was becoming increasingly difficult to ignore.",
+        name: "A digital gap.",
+        body: "The hotel's dated website was falling behind local competitors and no longer reflected the experience offered in person.",
       },
       {
         label: "Solution",
-        name: "A Streamlined Redesign",
-        body: "I led the redesign of the hotel's website, starting with market and gap analysis, including the hotel's own data. These insights informed a new navigation model and a visually modern website designed to better reflect the hotel's offering and guide guests towards booking.",
+        name: "Designed around guests.",
+        body: "I used market research, gap analysis, and the hotel's own data to rethink its navigation, visual language, and booking journey.",
       },
       {
         label: "Result",
-        name: "Better Experience",
-        body: "The new website was designed to stand out from local competitors, making it easier for guests to find relevant information and book a room in fewer clicks. By bringing the hotel's digital presence closer to its actual offering, the redesign created a clearer, more intuitive path to booking.",
+        name: "Fewer steps. Clearer choices.",
+        body: "The redesign brought the digital experience closer to the hotel itself, helping guests find what matters and book more easily.",
       },
     ],
     metrics: {
@@ -100,25 +101,28 @@ export const entry: CaseStudyEntry = {
     },
     context: {
       label: "Context",
-      heading:
-        "Hotel Rennschuh is a 4-star hotel for business and leisure travellers in Göttingen (DE).",
-      emphasis: ["4-star hotel", "business and leisure travellers"],
+      heading: "Hotel Rennschuh had more to offer than its website showed.",
+      emphasis: ["more to offer"],
       body: [
-        "and it has over 100 rooms and its conference facilities to fill. Its website was meant to turn curious visitors into direct bookings, but it looked dated and was falling short.",
-        "I joined as their first designer (Werkstudent) and spent nine months rebuilding their digital booking journey with the hotel's owner, with my University professor advising, before handing the design to developers.",
+        "Located in Göttingen, the hotel serves both business and leisure travellers. Alongside its 100+ rooms, it also has conference facilities to fill.",
+        "But the website was making it harder for the hotel to communicate what it offered and turn interest into direct bookings.",
+        "I joined as the hotel's first designer and spent nine months working with the owner, with guidance from my university professor, before handing the design over to developers.",
       ],
     },
     problem: {
       label: "Problem",
-      heading:
-        "Guests were slow to book. The site looked outdated, and the booking flow made it harder for guests to decide.",
-      emphasis: ["slow to book", "harder for guests to decide"],
-      body: "The hotel's digital presence was working against the experience it offered. Three things stood in the way:",
-      painPoints: [
-        "A visual style that no longer matched a 4-star hotel.",
-        "A booking flow that created unnecessary cognitive load.",
-        "A path to booking that didn't reflect how guests actually make decisions.",
+      heading: "Guests were taking longer to decide.",
+      emphasis: ["taking longer to decide"],
+      body: [
+        "The website looked dated, but the problem went beyond appearance. The booking experience didn't reflect how guests actually choose a stay.",
+        "Three things stood in the way:",
       ],
+      painPoints: [
+        "The visual experience no longer matched a 4-star hotel.",
+        "The booking flow created unnecessary cognitive load.",
+        "The path to booking didn't reflect the different priorities guests bring with them.",
+      ],
+      after: "The hotel offered a stronger experience in person than it was communicating online.",
       media: {
         kind: "image",
         ratio: "16/9",
@@ -126,24 +130,27 @@ export const entry: CaseStudyEntry = {
       },
     },
     goals: {
-      label: "Goals + north star",
-      heading: "To redesign the booking journey around how guests decide.",
+      label: "Goals + North Star",
+      heading: "Redesign the booking journey around how guests decide.",
       emphasis: ["how guests decide"],
+      body: [
+        "The goal wasn't simply to make the website look newer. It was to make the experience easier to understand, more relevant to different guests, and more useful to the hotel.",
+      ],
       items: [
         {
-          lead: "Scale Growth",
+          lead: "Scale growth",
           body: "Turn more website visitors into direct bookings.",
         },
         {
-          lead: "Follow the Guest",
+          lead: "Follow the guest",
           body: "Shape the booking flow around how guests actually make decisions.",
         },
         {
-          lead: "Earn Trust",
+          lead: "Earn trust",
           body: "Bring the visual language up to a 4-star hospitality standard.",
         },
         {
-          lead: "Stay Realistic",
+          lead: "Stay realistic",
           body: "Keep every decision workable for the staff who run the hotel day to day.",
         },
       ],
@@ -155,25 +162,31 @@ export const entry: CaseStudyEntry = {
     },
     process: {
       label: "Process + Key Insights",
-      heading:
-        "I ran local market research and gap analysis, then conducted contextual inquiry sessions with hotel managers to understand different guest personas and how their needs could shape the booking experience.",
-      emphasis: ["contextual inquiry sessions", "guest personas"],
+      heading: "Start with the market. Then look closer at the people.",
+      emphasis: ["the market","the people"],
+      body: [
+        "I began with local market research and gap analysis, using the hotel's own data to understand where its digital experience was falling behind.",
+        "I then conducted contextual inquiry sessions with hotel managers to understand the different guests they serve and what each persona needs before deciding to book.",
+      ],
       insights: [
         {
-          lead: "Key Insight 1: A Digital Mismatch",
-          body: "The hotel's physical experience offered more than its website communicated. The redesign needed to bridge that gap and bring the digital experience closer to the quality of the hotel itself.",
+          lead: "Key Insight 1: The hotel was better than its website.",
+          body: "The physical experience offered more than the website communicated. The redesign needed to close that gap and make the digital experience feel more consistent with the hotel itself.",
         },
         {
-          lead: "Key Insight 2: Persona Needs First",
-          body: "Guests arrive with different priorities, so the design needed to center around their needs. Understanding what each persona looks for helped shape a clearer, more relevant booking journey.",
+          lead: "Key Insight 2: Different guests, different reasons to book.",
+          body: "A business traveller and a family on holiday don't look for the same things. Their priorities needed to shape how information was organised and how the booking journey helped them make a decision.",
         },
       ],
     },
     solution: {
       label: "Solution",
-      heading:
-        "A redesigned website and booking journey, built on the hotel's own data, that guides guests from first visit to direct booking.",
-      emphasis: ["booking journey", "direct booking"],
+      heading: "A website that helps guests find what matters and book with confidence.",
+      emphasis: ["find what matters","book with confidence"],
+      body: [
+        "I redesigned the website and booking journey around the hotel's own data, local market research, and guest needs.",
+        "The result is a clearer navigation model, a more relevant visual language, and a booking experience that guides guests from exploring the hotel to choosing a stay.",
+      ],
       media: {
         kind: "image",
         ratio: "16/9",
@@ -185,10 +198,11 @@ export const entry: CaseStudyEntry = {
       items: [
         {
           headline: "Navigation",
-          benefit: "A Clearer Way In",
+          benefit: "A clearer way in.",
           body: [
-            "The existing website made it difficult for guests to find their way around. I used the market research, gap analysis, and guest persona needs to rethink how the information should be organised.",
-            "The new navigation model puts the most relevant information closer to the people looking for it, creating a clearer path from exploring the hotel to choosing a stay.",
+            "The existing website made it difficult for guests to find their way around. The challenge wasn't simply to organise more information, but to organise it around what different guests actually need.",
+            "I used the market research, gap analysis, and persona needs to rethink the information architecture.",
+            "The new navigation brings the most relevant information closer to the people looking for it, making it easier to move from exploring the hotel to choosing a stay.",
           ],
           media: {
             kind: "image",
@@ -198,10 +212,11 @@ export const entry: CaseStudyEntry = {
         },
         {
           headline: "Visual Language",
-          benefit: "A More Relevant Identity",
+          benefit: "The hotel, online.",
           body: [
-            "The hotel's physical experience offered more than its website communicated. I wanted the visual redesign to close that gap and bring the digital experience closer to the quality of the hotel itself.",
-            "The new visual language introduces a more modern, cohesive interface that reflects the hotel's offering while keeping the experience clear and approachable.",
+            "The hotel offered a stronger experience in person than its website communicated.",
+            "I wanted the visual redesign to close that gap — not by making the interface feel overly polished, but by creating a digital experience that feels more consistent with the hotel's 4-star offering.",
+            "The new visual language introduces a more modern, cohesive interface while keeping the experience clear, approachable, and easy to use.",
           ],
           media: {
             kind: "image",
@@ -211,9 +226,10 @@ export const entry: CaseStudyEntry = {
         },
         {
           headline: "Booking Journey",
-          benefit: "A Smoother Path to Booking",
+          benefit: "A smoother path to booking.",
           body: [
-            "The booking journey needed to support how guests make decisions, not simply move them from one screen to the next.",
+            "Guests don't book in a straight line. They compare, check details, and look for reassurance before committing.",
+            "The booking journey needed to support that process, not simply move guests from one screen to the next.",
             "I redesigned the flow to make room selection and booking easier to understand, reducing unnecessary friction and helping guests move towards confirmation with greater confidence.",
           ],
           media: {
@@ -229,18 +245,27 @@ export const entry: CaseStudyEntry = {
       items: [
         {
           mark: "1",
-          lead: "Designing to Reduce Cognitive Load",
-          body: "Fewer clicks wasn't just about speed, it was about how guests think. Showing fewer choices at each step took the guesswork out of booking, and the journey went from five clicks to three.",
+          lead: "Fewer clicks are about more than speed.",
+          body: [
+            "The goal wasn't simply to reduce the number of steps. It was to reduce the amount of thinking required at each step.",
+            "Showing fewer choices at a time made the journey easier to understand, taking the booking process from five clicks to three.",
+          ],
         },
         {
           mark: "2",
-          lead: "Personas Shape the Path",
-          body: "A business traveller and a family on holiday don't look for the same things. Designing around each persona showed me where information belongs, so every guest finds what matters to them sooner.",
+          lead: "Personas shape the path.",
+          body: [
+            "A business traveller and a family on holiday don't look for the same things.",
+            "Designing around their different priorities showed me that personas are most useful when they influence where information appears, not just who the website is designed for.",
+          ],
         },
         {
           mark: "3",
-          lead: "Test With the People Who Run It",
-          body: "A redesign only works if the people behind the front desk can keep it running. Testing with hotel staff as well as guests showed me that a good booking journey has to be easy for both sides.",
+          lead: "The people behind the desk matter too.",
+          body: [
+            "A redesign only works if the people running the hotel can keep it running.",
+            "Testing with hotel staff as well as guests showed me that a good booking journey needs to work for both sides — the people making the booking and the people making the experience happen.",
+          ],
         },
       ],
     },

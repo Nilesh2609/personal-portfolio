@@ -25,6 +25,18 @@ import type { CaseStudyTemplate } from "@/lib/case-study-template";
 
 const SIDE_MEDIA_SIZES = "(max-width: 640px) 100vw, 35vw";
 
+function Paragraphs({ items }: { items: string | string[] }) {
+  return (
+    <>
+      {[items].flat().map((paragraph) => (
+        <p key={paragraph} className={BODY}>
+          {paragraph}
+        </p>
+      ))}
+    </>
+  );
+}
+
 export function CaseStudyTemplateBody({
   page,
   linkCursorLabel,
@@ -134,11 +146,7 @@ export function CaseStudyTemplateBody({
             heading={page.context.heading}
             emphasis={page.context.emphasis}
           >
-            {page.context.body.map((paragraph) => (
-              <p key={paragraph} className={BODY}>
-                {paragraph}
-              </p>
-            ))}
+            <Paragraphs items={page.context.body} />
           </SplitSection>
         </Reveal>
       )}
@@ -153,7 +161,7 @@ export function CaseStudyTemplateBody({
               page.problem.media && <MediaPlate media={page.problem.media} />
             }
           >
-            <p className={BODY}>{page.problem.body}</p>
+            <Paragraphs items={page.problem.body} />
             <ul className="text-ink-soft -mt-1.5 m-0 flex list-none flex-col gap-2 p-0 text-base leading-[1.7]">
               {page.problem.painPoints.map((point) => (
                 <li key={point} className="flex gap-3">
@@ -164,6 +172,9 @@ export function CaseStudyTemplateBody({
                 </li>
               ))}
             </ul>
+            {page.problem.after && (
+              <p className={BODY}>{page.problem.after}</p>
+            )}
           </SplitSection>
         </Reveal>
       )}
@@ -176,6 +187,7 @@ export function CaseStudyTemplateBody({
             emphasis={page.goals.emphasis}
             below={page.goals.media && <MediaPlate media={page.goals.media} />}
           >
+            {page.goals.body && <Paragraphs items={page.goals.body} />}
             <LeadInBlocks items={page.goals.items} />
           </SplitSection>
         </Reveal>
@@ -191,6 +203,11 @@ export function CaseStudyTemplateBody({
               emphasis={page.process.emphasis}
               size="note"
             />
+            {page.process.body && (
+              <div className="flex flex-col gap-4">
+                <Paragraphs items={page.process.body} />
+              </div>
+            )}
             <LeadInColumns items={page.process.insights} />
             {page.process.media && (
               <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
@@ -212,6 +229,11 @@ export function CaseStudyTemplateBody({
               emphasis={page.solution.emphasis}
               size="statement"
             />
+            {page.solution.body && (
+              <div className="flex flex-col gap-4">
+                <Paragraphs items={page.solution.body} />
+              </div>
+            )}
             {page.solution.media && <MediaPlate media={page.solution.media} />}
           </section>
         </Reveal>
@@ -251,11 +273,7 @@ export function CaseStudyTemplateBody({
                   </span>
                 </div>
                 <div className="flex flex-col gap-4">
-                  {[dive.body].flat().map((paragraph) => (
-                    <p key={paragraph} className={BODY}>
-                      {paragraph}
-                    </p>
-                  ))}
+                  <Paragraphs items={dive.body} />
                 </div>
               </div>
               {dive.media && (

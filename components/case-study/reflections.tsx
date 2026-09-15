@@ -30,7 +30,13 @@ export function Reflections({ items }: { items: Reflection[] }) {
             <h3 className="text-ink font-serif m-0 text-[22px] leading-[1.3] font-normal tracking-[-.01em] text-pretty">
               {item.lead}
             </h3>
-            <p className={BODY}>{item.body}</p>
+            <div className="flex flex-col gap-3">
+              {[item.body].flat().map((paragraph) => (
+                <p key={paragraph} className={BODY}>
+                  {paragraph}
+                </p>
+              ))}
+            </div>
           </div>
         </Reveal>
       ))}

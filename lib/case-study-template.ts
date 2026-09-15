@@ -19,7 +19,11 @@ export type SummaryBlock = { label: string; name: string; body: string };
 export type MetricBlock = { figure: string; label: string; caption: string };
 export type LeadInBlock = { lead: string; body: string };
 /** A reflection carries a mark above it — one character, set in a wax seal. */
-export type Reflection = LeadInBlock & { mark?: string };
+export type Reflection = {
+  mark?: string;
+  lead: string;
+  body: string | string[];
+};
 export type DeepDive = {
   /** The piece of the design, named. */
   headline: string;
@@ -38,6 +42,8 @@ export type NextStep = {
 /** Every section is optional — a case study renders only the ones it carries. */
 export interface CaseStudyTemplate {
   slug: string;
+  /** Names the opening plates in the contents, when the first plate's own label should stay on the page. */
+  overviewLabel?: string;
   hero?: {
     headline: string;
     tags: string[];
@@ -61,14 +67,17 @@ export interface CaseStudyTemplate {
     label: string;
     heading: string;
     emphasis?: string[];
-    body: string;
+    body: string | string[];
     painPoints: string[];
+    /** A line that follows the pain points and sums them up. */
+    after?: string;
     media?: Media;
   };
   goals?: {
     label: string;
     heading: string;
     emphasis?: string[];
+    body?: string[];
     items: LeadInBlock[];
     media?: Media;
   };
@@ -76,6 +85,7 @@ export interface CaseStudyTemplate {
     label: string;
     heading: string;
     emphasis?: string[];
+    body?: string[];
     media?: Media[];
     insights: LeadInBlock[];
   };
@@ -83,6 +93,7 @@ export interface CaseStudyTemplate {
     label: string;
     heading: string;
     emphasis?: string[];
+    body?: string[];
     media?: Media;
   };
   /** Supporting material, not the argument — only the case studies that need it carry one. */
@@ -147,7 +158,10 @@ export const SECTION_IDS = {
  */
 export function getContents(page: CaseStudyTemplate): ContentsEntry[] {
   const opening =
-    page.product?.label ?? page.details?.label ?? page.summary?.[0]?.label;
+    page.overviewLabel ??
+    page.product?.label ??
+    page.details?.label ??
+    page.summary?.[0]?.label;
 
   const candidates: { id: string; label?: string }[] = [
     { id: SECTION_IDS.overview, label: opening },

@@ -162,7 +162,7 @@ export function CaseStudyTemplateBody({
             }
           >
             <Paragraphs items={page.problem.body} />
-            <ul className="text-ink-soft -mt-1.5 m-0 flex list-none flex-col gap-2 p-0 text-base leading-[1.7]">
+            <ul className="text-ink -mt-1.5 m-0 flex list-none flex-col gap-2 p-0 text-base leading-[1.7]">
               {page.problem.painPoints.map((point) => (
                 <li key={point} className="flex gap-3">
                   <span aria-hidden="true" className="text-seal pt-0.5">

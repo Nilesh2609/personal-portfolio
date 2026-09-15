@@ -105,7 +105,7 @@ export function StatementHeading({
   );
 }
 
-export const BODY = "text-ink-soft m-0 text-base leading-[1.7] text-pretty";
+export const BODY = "text-ink m-0 text-base leading-[1.7] text-pretty";
 
 /**
  * Sets a statement against the reading that backs it — claim on the left,

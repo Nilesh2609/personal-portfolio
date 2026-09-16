@@ -57,7 +57,7 @@ export const cursor: CursorLabels = {
   stillHere: "Noch da?",
   idle: "Du hast das Papier gefunden",
   idleAgain: "Okay, das reicht",
-  banner: "Wird es immer sein",
+  banner: "Danke fürs Verständnis",
   logsEmpty: "Noch nichts",
   youreHere: "Du bist hier",
   about: {

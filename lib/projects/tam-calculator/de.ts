@@ -129,8 +129,6 @@ export const entry: CaseStudyEntry = {
           body: "Das kostenlose TAM und die bezahlten Funktionen SAM und Customer Fit sollten sich wie Teile desselben Produkts anfühlen, nicht wie getrennte Werkzeuge.",
         },
       ],
-      after:
-        "Es ging nicht darum, Excel einfach durch eine schönere Oberfläche zu ersetzen, sondern den zugrunde liegenden Prozess leichter verständlich und nutzbar zu machen.",
       media: {
         kind: "image",
         ratio: "16/9",

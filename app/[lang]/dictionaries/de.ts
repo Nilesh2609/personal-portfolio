@@ -4,7 +4,7 @@ import type { Dictionary } from "./en";
 
 export const dictionary: Dictionary = {
   tagline: "Produktdesigner, der die Sache auch zu Ende baut.",
-  wipBanner: "Diese Website ist noch in Arbeit",
+  wipBanner: "Aus dem Englischen übersetzt – nicht jedes Wort sitzt",
 
   profile: {
     role: "Produktdesigner & Design Engineer",

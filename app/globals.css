@@ -99,6 +99,11 @@
   --ring: var(--color-seal);
 }
 
+/* A locale without the strip gives its height back. */
+:root:not(:has([data-wip-banner])) {
+  --wip-h: 0px;
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;

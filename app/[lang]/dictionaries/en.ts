@@ -3,7 +3,8 @@ import { cursor } from "./cursor/en";
 
 export const dictionary = {
   tagline: "Product designer who ships the whole thing.",
-  wipBanner: "This website is a work in progress",
+  /** A strip above every page; English reads as written, so it carries none. */
+  wipBanner: null as string | null,
 
   profile: {
     role: "Product designer & design engineer",

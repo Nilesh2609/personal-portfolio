@@ -129,8 +129,6 @@ export const entry: CaseStudyEntry = {
           body: "The free TAM experience and the paid SAM and Customer Fit capabilities needed to feel like parts of the same product, rather than separate tools.",
         },
       ],
-      after:
-        "The challenge was not simply to replace Excel with a prettier interface. It was to make the underlying process easier to understand and use.",
       media: {
         kind: "image",
         ratio: "16/9",

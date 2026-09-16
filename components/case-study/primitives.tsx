@@ -10,7 +10,7 @@ import {
   TAG_SEPARATOR,
 } from "@/lib/constants";
 import { Reveal } from "@/components/case-study/reveal";
-import type { LeadInBlock } from "@/lib/case-study-template";
+import type { Insight, LeadInBlock } from "@/lib/case-study-template";
 
 /** The soft rule that parts one row from the next inside a plate. */
 export function Hairline() {
@@ -272,7 +272,7 @@ export function MarkedColumns({
 }
 
 /** Lead-ins laid side by side beneath a statement, each name set above its reading. */
-export function LeadInColumns({ items }: { items: LeadInBlock[] }) {
+export function LeadInColumns({ items }: { items: Insight[] }) {
   return (
     <div
       className={cn(
@@ -289,7 +289,11 @@ export function LeadInColumns({ items }: { items: LeadInBlock[] }) {
           <p className="text-ink m-0 text-base leading-[1.5] font-bold text-pretty">
             {item.lead}
           </p>
-          <p className={BODY}>{item.body}</p>
+          {[item.body].flat().map((paragraph) => (
+            <p key={paragraph} className={BODY}>
+              {paragraph}
+            </p>
+          ))}
         </Reveal>
       ))}
     </div>

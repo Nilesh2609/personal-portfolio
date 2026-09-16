@@ -162,16 +162,19 @@ export function CaseStudyTemplateBody({
             }
           >
             <Paragraphs items={page.problem.body} />
-            <ul className="text-ink -mt-1.5 m-0 flex list-none flex-col gap-2 p-0 text-base leading-[1.7]">
-              {page.problem.painPoints.map((point) => (
-                <li key={point} className="flex gap-3">
-                  <span aria-hidden="true" className="text-seal pt-0.5">
-                    ∙
-                  </span>
-                  <span className="text-pretty">{point}</span>
-                </li>
-              ))}
-            </ul>
+            {page.problem.painPoints && (
+              <ul className="text-ink -mt-1.5 m-0 flex list-none flex-col gap-2 p-0 text-base leading-[1.7]">
+                {page.problem.painPoints.map((point) => (
+                  <li key={point} className="flex gap-3">
+                    <span aria-hidden="true" className="text-seal pt-0.5">
+                      ∙
+                    </span>
+                    <span className="text-pretty">{point}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {page.problem.items && <LeadInBlocks items={page.problem.items} />}
             {page.problem.after && (
               <p className={BODY}>{page.problem.after}</p>
             )}
@@ -284,6 +287,18 @@ export function CaseStudyTemplateBody({
             </Reveal>
           ))}
         </section>
+      )}
+
+      {page.outcomes && (
+        <Reveal id={SECTION_IDS.outcome}>
+          <SplitSection
+            label={page.outcomes.label}
+            heading={page.outcomes.heading}
+            emphasis={page.outcomes.emphasis}
+          >
+            <Paragraphs items={page.outcomes.body} />
+          </SplitSection>
+        </Reveal>
       )}
 
       {page.reflections && (

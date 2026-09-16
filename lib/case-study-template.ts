@@ -18,6 +18,8 @@ export type DetailRow = { label: string; value: string };
 export type SummaryBlock = { label: string; name: string; body: string };
 export type MetricBlock = { figure: string; label: string; caption: string };
 export type LeadInBlock = { lead: string; body: string };
+/** An insight can run past one paragraph; it sits in a column of its own. */
+export type Insight = { lead: string; body: string | string[] };
 /** A reflection carries a mark above it — one character, set in a wax seal. */
 export type Reflection = {
   mark?: string;
@@ -68,7 +70,9 @@ export interface CaseStudyTemplate {
     heading: string;
     emphasis?: string[];
     body: string | string[];
-    painPoints: string[];
+    painPoints?: string[];
+    /** Named problems, each with a line of reading — for when a bare list says too little. */
+    items?: LeadInBlock[];
     /** A line that follows the pain points and sums them up. */
     after?: string;
     media?: Media;
@@ -87,7 +91,7 @@ export interface CaseStudyTemplate {
     emphasis?: string[];
     body?: string[];
     media?: Media[];
-    insights: LeadInBlock[];
+    insights: Insight[];
   };
   solution?: {
     label: string;
@@ -105,6 +109,12 @@ export interface CaseStudyTemplate {
   };
   /** Each dive is stamped with its place in the run — 1/3, 2/3, 3/3. */
   deepDives?: { label: string; items: DeepDive[] };
+  outcomes?: {
+    label: string;
+    heading: string;
+    emphasis?: string[];
+    body: string[];
+  };
   reflections?: { label: string; items: Reflection[] };
   nextSteps?: { label: string; items: NextStep[] };
   closing?: { line: string; signOff: string };
@@ -173,6 +183,7 @@ export function getContents(page: CaseStudyTemplate): ContentsEntry[] {
     { id: SECTION_IDS.solution, label: page.solution?.label },
     { id: SECTION_IDS.branding, label: page.branding?.label },
     { id: SECTION_IDS.deepDives, label: page.deepDives?.label },
+    { id: SECTION_IDS.outcome, label: page.outcomes?.label },
     { id: SECTION_IDS.reflections, label: page.reflections?.label },
     { id: SECTION_IDS.nextSteps, label: page.nextSteps?.label },
   ];

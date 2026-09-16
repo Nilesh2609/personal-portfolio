@@ -16,7 +16,10 @@ export function Reflections({ items }: { items: Reflection[] }) {
     <div
       className={cn(
         "grid grid-cols-1 gap-9 sm:gap-8",
-        COLUMNS[Math.min(items.length, COLUMNS.length) - 1],
+        // Four lessons sit two by two rather than leaving one alone on a second row.
+        items.length === 4
+          ? COLUMNS[1]
+          : COLUMNS[Math.min(items.length, COLUMNS.length) - 1],
       )}
     >
       {items.map((item, i) => (

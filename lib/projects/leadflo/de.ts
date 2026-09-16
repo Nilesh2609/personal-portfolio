@@ -17,10 +17,11 @@ export const entry: CaseStudyEntry = {
     overviewLabel: "Überblick",
     hero: {
       headline:
-        "BDR-Workflows beschleunigen, um Marketingkampagnen schneller umzusetzen",
+        "BDR-Workflows durch einen vereinten Kampagnen-Arbeitsbereich beschleunigen",
       tags: [
         "7 Monate",
-        "0 to 1 Produktdesign",
+        "0 to 1",
+        "Produktdesign",
         "Designsysteme",
         "Veröffentlicht",
       ],
@@ -34,7 +35,7 @@ export const entry: CaseStudyEntry = {
     product: {
       label: "Produkt",
       name: "LeadFlo",
-      body: "Ein vereinter Kampagnen-Arbeitsbereich, der Business-Development-Workflows beschleunigt. Weil Zielgruppenauswahl, Anreicherung, Kampagnenausführung und Reporting in einem zusammenhängenden Fluss liegen, kommen BDRs mit weniger Reibung von der Planung zu Ergebnissen.",
+      body: "Ein Kampagnen-Arbeitsbereich, den ich für BDRs gestaltet habe, damit sie eine Kampagne von der Zielgruppe bis zum Reporting führen, ohne zwischen getrennten Tools zu wechseln.",
     },
     details: {
       label: "Details",
@@ -55,18 +56,18 @@ export const entry: CaseStudyEntry = {
     summary: [
       {
         label: "Problem",
-        name: "Digitales Chaos",
-        body: "Vor LeadFlo mussten BDRs zwischen mehr als fünf getrennten Legacy-Tools wechseln. Die hohe kognitive Last wurde zum Engpass, schon um eine einzige Kampagne zu starten.",
+        name: "Fünf Tools, eine Kampagne.",
+        body: "BDRs wechselten zwischen getrennten Tools, um Leads zu finden, Daten anzureichern, Kampagnen zu starten und Ergebnisse zu berichten. Der zersplitterte Ablauf machte selbst einfache Aufgaben mühsamer.",
       },
       {
         label: "Lösung",
-        name: "Ein gemeinsamer Arbeitsbereich.",
-        body: "Ich habe den Neuaufbau des Ökosystems rund um ein gemeinsames Objektmodell geleitet, das Leads, Accounts, Kampagnen und Ergebnisse in einem Fluss verbindet. Ziel war, dass sich die Komplexität des Legacy-Systems für unsere Teams einfacher anfühlt.",
+        name: "Ein Arbeitsbereich, durchdacht verbunden.",
+        body: "Ich habe das Redesign rund um ein gemeinsames Objektmodell geleitet und Leads, Accounts, Kampagnen und Ergebnisse in einem verbundenen Arbeitsbereich zusammengeführt.",
       },
       {
         label: "Ergebnis",
-        name: "Eine bessere Grundlage",
-        body: "Der neu gestaltete Arbeitsbereich bringt Zielgruppenauswahl, Anreicherung, Kampagnenausführung und Reporting in einen vereinten Fluss. Das Designsystem mit über 100 Komponenten schafft eine konsistente Grundlage für die weitere Produktentwicklung.",
+        name: "Eine klarere Grundlage für Kampagnenarbeit.",
+        body: "Der neu gestaltete Arbeitsbereich verbindet den gesamten Kampagnenzyklus an einem Ort, getragen von einem Designsystem mit über 100 Komponenten für Konsistenz und künftige Produktentwicklung.",
       },
     ],
     metrics: {
@@ -75,47 +76,44 @@ export const entry: CaseStudyEntry = {
         {
           figure: "5 → 1",
           label: "Tools vereint",
-          caption: "Von der Zielgruppe bis zum Reporting in einem Arbeitsbereich.",
+          caption:
+            "Zielgruppenauswahl, Anreicherung, Kampagnenausführung und Reporting in einem Arbeitsbereich.",
         },
         {
           figure: "100+",
           label: "Designsystem-Komponenten",
           caption:
-            "Eine wiederverwendbare Grundlage für konsistente Produktentwicklung.",
+            "Eine wiederverwendbare Grundlage für konsistente Produktentwicklung im gesamten Arbeitsbereich.",
         },
         {
           figure: "4 → 1",
-          label: "Vernetzter Ablauf",
+          label: "Verbundener Ablauf",
           caption:
-            "Zielgruppenauswahl, Anreicherung, Kampagnenausführung und Reporting in einem Fluss, um Tool-Wechsel und kognitive Last zu verringern.",
+            "Der Kampagnenzyklus an einem Ort, um Tool-Wechsel zu verringern und die Arbeit leichter nachvollziehbar zu machen.",
         },
       ],
     },
     context: {
       label: "Kontext",
-      heading:
-        "Nexsales ist ein B2B-Unternehmen für Demand Generation und Daten, das Unternehmen hilft, die richtigen Zielgruppen zu erreichen.",
-      emphasis: ["Demand Generation", "die richtigen Zielgruppen"],
+      heading: "Nexsales hilft Unternehmen, die richtigen Zielgruppen zu erreichen.",
+      emphasis: ["die richtigen Zielgruppen"],
       body: [
-        "Seine Business Development Reps ziehen Leadlisten, reichern sie an und prüfen sie, führen Kampagnen durch und berichten Kunden, was funktioniert hat.",
-        "Vor LeadFlo verteilten sich diese Aufgaben auf Legacy-Tools und Offline-Arbeit, was eine zersplitterte Arbeitsumgebung schuf. Sieben Monate lang habe ich den Umbau dieses Ökosystems zu einem einzigen Arbeitsbereich geleitet.",
+        "Nexsales ist ein B2B-Unternehmen für Demand Generation und Daten. Seine Business Development Reps arbeiten an Leadgenerierung, Datenanreicherung, Kampagnenausführung und Reporting, damit Kunden ihre Zielgruppen erreichen und verstehen.",
+        "Vor LeadFlo verteilten sich diese Aufgaben auf Legacy-Tools und Offline-Prozesse. Jedes Tool übernahm einen Teil der Arbeit, aber die Kampagne selbst hatte keinen eigenen Ort.",
+        "Sieben Monate lang habe ich den Umbau dieses Ökosystems zu einem verbundenen Arbeitsbereich geleitet.",
       ],
     },
     problem: {
       label: "Problem",
-      heading: "BDRs verloren jede Woche Stunden durch Tool-Hopping.",
-      emphasis: ["jede Woche Stunden"],
+      heading: "BDRs verloren Zeit durch Tool-Hopping.",
+      emphasis: ["verloren Zeit"],
       body: [
-        "Fünf Tools standen zwischen ihnen und einer Kampagne. Um eine einzige Kampagne zu starten und darüber zu berichten, musste ein BDR:",
+        "Eine einzige Kampagne konnte fünf verschiedene Tools umfassen.",
+        "BDRs mussten Leadlisten aus Goldmine ziehen, sie anreichern und prüfen, Kampagnen in einem separaten Ausführungstool aufsetzen und für individuelle Berichte auf Analysten zurückgreifen.",
+        "Das Problem war nicht nur die Zahl der Tools. Es war die Arbeit zwischen ihnen.",
+        "Datensätze waren doppelt. Kennzahlen stimmten nicht immer überein. Und eine einfache Kundenfrage zu beantworten konnte bedeuten, auf jemanden aus einem anderen Modul zu warten.",
+        "Der Ablauf ließ BDRs das System verwalten, statt sich auf die Kampagne zu konzentrieren.",
       ],
-      painPoints: [
-        "Leadlisten aus Goldmine ziehen.",
-        "Sie anreichern und prüfen.",
-        "Kampagnen in einem separaten Ausführungstool aufsetzen.",
-        "Analysten um individuelle Berichte bitten.",
-      ],
-      after:
-        "Das führte zu doppelten Datensätzen, uneinheitlichen Kennzahlen und einem Ablauf, in dem selbst einfache Kundenfragen zu Analystenanfragen werden konnten.",
       media: {
         kind: "image",
         ratio: "16/9",
@@ -127,20 +125,20 @@ export const entry: CaseStudyEntry = {
       heading: "Ein Tool, von der Zielgruppe bis zum Reporting.",
       emphasis: ["von der Zielgruppe bis zum Reporting"],
       body: [
-        "Ziel war ein einziger Arbeitsbereich, mit dem BDRs schneller starten und Ergebnisse selbst erklären können.",
+        "Ziel war ein Arbeitsbereich, mit dem BDRs den Kampagnenzyklus mit weniger Wechseln und mehr Selbstständigkeit durchlaufen.",
       ],
       items: [
         {
-          lead: "Tools vereinen",
-          body: "Zielgruppenauswahl, Anreicherung, Ausführung und Reporting in einen zusammenhängenden Fluss bringen.",
+          lead: "Den Ablauf vereinen",
+          body: "Zielgruppenauswahl, Anreicherung, Kampagnenausführung und Reporting in einer verbundenen Erfahrung zusammenführen.",
         },
         {
-          lead: "Schneller starten",
+          lead: "Mit weniger Reibung starten",
           body: "Zeit und Kontextwechsel beim Aufsetzen einer Kampagne verringern.",
         },
         {
-          lead: "Künftige Arbeit skalieren",
-          body: "Ein Designsystem bauen, das künftige Funktionen leichter gestalten und ausliefern lässt.",
+          lead: "Für das Kommende bauen",
+          body: "Ein Designsystem und eine Produktgrundlage schaffen, die künftige Funktionen tragen, ohne bei null anzufangen.",
         },
       ],
       media: {
@@ -152,34 +150,45 @@ export const entry: CaseStudyEntry = {
     process: {
       label: "Prozess + zentrale Erkenntnisse",
       heading:
-        "Ich habe Einzelgespräche mit allen Modulverantwortlichen geführt und BDRs in laufenden Sitzungen begleitet, um den gesamten Kampagnenablauf zu kartieren.",
-      emphasis: [
-        "Einzelgespräche mit allen Modulverantwortlichen",
-        "BDRs in laufenden Sitzungen begleitet",
+        "Ich habe den Kampagnenablauf mit den Menschen kartiert, die ihn nutzten.",
+      emphasis: ["den Menschen"],
+      body: [
+        "Ich habe Einzelgespräche mit Modulverantwortlichen geführt und BDRs in laufenden Sitzungen begleitet, um zu verstehen, wie Kampagnen durch das bestehende Ökosystem liefen.",
+        "Die Recherche zeigte mir, wo der Ablauf ins Stocken geriet — und wo sich die zugrunde liegende Produktstruktur ändern musste.",
       ],
-      body: ["Drei Erkenntnisse prägten das Redesign."],
       insights: [
         {
           lead: "Erkenntnis 1: Fünf Tools, eine Aufgabe.",
-          body: "Jede Kampagne lief durch fünf getrennte Tools, was doppelte Datensätze und Kennzahlen erzeugte, die nicht immer übereinstimmten.",
+          body: [
+            "Jede Kampagne lief durch fünf getrennte Tools. Jedes übernahm einen anderen Teil des Prozesses, aber keines gab BDRs einen vollständigen Blick auf die Kampagne.",
+            "Das führte zu doppelten Datensätzen, uneinheitlichen Kennzahlen und unnötigem Aufwand, Informationen zwischen Systemen zu übertragen.",
+          ],
         },
         {
           lead: "Erkenntnis 2: Die BDR-Warteschlange.",
-          body: "Berichtsanfragen mussten über BDRs aus verschiedenen Modulen laufen, sodass selbst eine einfache Kundenfrage Warten auf jemand anderen bedeuten konnte.",
+          body: [
+            "Berichtsanfragen mussten oft über BDRs aus verschiedenen Modulen laufen.",
+            "Selbst eine einfache Kundenfrage konnte zu einer Anfrage an jemand anderen werden, sodass das Reporting von der Verfügbarkeit anderer abhing.",
+            "Die Chance lag darin, BDRs mehr der benötigten Informationen direkt im Arbeitsbereich zu geben.",
+          ],
         },
         {
           lead: "Erkenntnis 3: Reibung zeigt sich in der Praxis.",
-          body: "Echte BDRs bei der Arbeit zu beobachten zeigte, wo der Ablauf ins Stocken geriet — oft an Stellen, die aus Gesprächen mit Stakeholdern allein nicht offensichtlich waren.",
+          body: [
+            "Gespräche mit Stakeholdern halfen mir, das System zu verstehen, aber BDRs zu begleiten zeigte, wie sich der Ablauf tatsächlich verhielt.",
+            "Die größten Bremsen standen nicht immer in der Dokumentation. Sie zeigten sich in kleinen Momenten: beim Wechseln von Tools, beim Prüfen von Datensätzen und bei der Frage, was als Nächstes zu tun ist.",
+          ],
         },
       ],
     },
     solution: {
       label: "Lösung",
-      heading: "LeadFlo verbindet die Kampagne zu einem Fluss.",
-      emphasis: ["einem Fluss"],
+      heading: "LeadFlo verbindet die Kampagne in einem Arbeitsbereich.",
+      emphasis: ["einem Arbeitsbereich"],
       body: [
-        "Der neu gestaltete Arbeitsbereich verbindet Zielgruppenauswahl, Anreicherung, Kampagnenausführung und Reporting über ein gemeinsames Objektmodell.",
-        "Statt von Nutzern zu verlangen, dass sie verstehen, wie die zugrunde liegenden Tools zusammenhängen, hält LeadFlo den Ablauf für sie verbunden.",
+        "Das Redesign bringt Zielgruppenauswahl, Anreicherung, Kampagnenausführung und Reporting in einem vereinten Tool zusammen.",
+        "Statt von BDRs zu verlangen, dass sie verstehen, wie die zugrunde liegenden Tools zusammenhängen, hält LeadFlo die Kampagne für sie verbunden.",
+        "Der Arbeitsbereich gibt jeder Phase des Prozesses einen klareren Ort, während die gemeinsame Struktur Leads, Accounts, Kampagnen und Ergebnisse durchgehend miteinander verknüpft.",
       ],
       media: {
         kind: "image",
@@ -194,8 +203,10 @@ export const entry: CaseStudyEntry = {
           headline: "Ein vereintes Tool",
           benefit: "Leads, Accounts, Kampagnen und Ergebnisse verbinden.",
           body: [
-            "Bevor ich einen Screen angefasst habe, habe ich geklärt, wie die zentralen Objekte zusammenhängen.",
-            "Das wurde zur Grundlage des Arbeitsbereichs: Fünf Tools arbeiten als ein System, und es gibt weniger Datenabweichungen, die entstanden, weil jedes Tool seine eigene Version der Wahrheit führte.",
+            "Bevor ich einzelne Screens gestaltete, musste ich verstehen, wie die zentralen Objekte zusammenhängen.",
+            "Ein Lead konnte zu einem Account gehören. Ein Account konnte Teil einer Kampagne sein. Eine Kampagne konnte Ergebnisse liefern, die verstanden und berichtet werden mussten.",
+            "Diese Beziehungen zu kartieren wurde zur Grundlage des Arbeitsbereichs.",
+            "So konnte sich das Produkt von fünf getrennten Tools zu einem verbundenen System entwickeln, mit weniger Datenabweichungen, die entstanden, weil jedes Tool seine eigene Version der Wahrheit führte.",
           ],
           media: {
             kind: "image",
@@ -205,10 +216,12 @@ export const entry: CaseStudyEntry = {
         },
         {
           headline: "Das Designsystem",
-          benefit: "Jede neue Funktion konsistent halten.",
+          benefit: "Einen komplexen Arbeitsbereich leichter bauen und nutzen.",
           body: [
-            "Ich habe ein Designsystem mit über 100 Komponenten gebaut, um dem Arbeitsbereich eine konsistente Grundlage zu geben.",
-            "Das System fängt die Backend-Komplexität ohne dekorativen Lärm ab und macht künftige Funktionen in Goldmine und RightLeads schneller zu gestalten und auszuliefern.",
+            "LeadFlo vereinte viele Informationen und Funktionen. Ohne eine einheitliche visuelle und interaktive Sprache drohte jede neue Funktion mehr Komplexität hinzuzufügen.",
+            "Ich habe ein Designsystem mit über 100 Komponenten gebaut, um eine gemeinsame Grundlage für den gesamten Arbeitsbereich zu schaffen.",
+            "Das System half, wiederkehrende Muster zu vereinheitlichen, dichte Informationen leichter navigierbar zu machen und neue Funktionen konsistent zu halten.",
+            "Es gab dem Team außerdem einen verlässlicheren Weg, künftige Arbeit in Goldmine und RightLeads zu gestalten und auszuliefern.",
           ],
           media: {
             kind: "image",
@@ -225,23 +238,24 @@ export const entry: CaseStudyEntry = {
           mark: "1",
           lead: "Mit den Grundlagen beginnen.",
           body: [
-            "Zu klären, wie Leads, Accounts, Kampagnen und Ergebnisse zusammenhängen, war wichtiger als jede visuelle Änderung.",
-            "Ein klares Produkt machte alle weiteren Designentscheidungen leichter.",
+            "Zu verstehen, wie Leads, Accounts, Kampagnen und Ergebnisse zusammenhängen, war wichtiger als jede visuelle Änderung.",
+            "Sobald die Produktstruktur klar war, fielen die weiteren Designentscheidungen leichter.",
           ],
         },
         {
           mark: "2",
           lead: "Mit echten Nutzern gestalten.",
           body: [
-            "BDRs zu begleiten zeigte, wo der Ablauf wirklich ins Stocken geriet.",
-            "Das Testen des Reportings half, aus diesen Beobachtungen etwas zu machen, das Menschen nutzen konnten.",
+            "BDRs zu begleiten zeigte mir, wo der Ablauf wirklich ins Stocken geriet.",
+            "Reporting-Abläufe zu testen half, aus diesen Beobachtungen Entscheidungen zu machen, die darauf beruhten, wie Menschen arbeiteten — nicht darauf, wie das System funktionieren sollte.",
           ],
         },
         {
           mark: "3",
           lead: "In kleinen Schritten verbessern.",
           body: [
-            "Jeden Schritt zu messen gab mir die Möglichkeit, die Abläufe auf Basis von Belegen statt Annahmen anzupassen.",
+            "Jeden Schritt des Ablaufs zu messen gab mir die Möglichkeit, Reibung zu erkennen und die Erfahrung auf Basis von Belegen anzupassen.",
+            "Die größten Verbesserungen kamen nicht durch mehr Funktionen. Sie kamen daher, die bestehende Arbeit leichter verständlich und leichter erledigbar zu machen.",
           ],
         },
       ],

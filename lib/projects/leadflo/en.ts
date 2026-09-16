@@ -17,8 +17,14 @@ export const entry: CaseStudyEntry = {
     overviewLabel: "Overview",
     hero: {
       headline:
-        "Accelerating BDR workflows to deliver faster marketing campaigns",
-      tags: ["7 months", "0 to 1 Product Design", "Design Systems", "Shipped"],
+        "Accelerating BDR workflows through a unified campaign workspace",
+      tags: [
+        "7 months",
+        "0 to 1",
+        "Product Design",
+        "Design Systems",
+        "Shipped",
+      ],
       media: {
         kind: "image",
         ratio: "3/2",
@@ -29,7 +35,7 @@ export const entry: CaseStudyEntry = {
     product: {
       label: "Product",
       name: "LeadFlo",
-      body: "A unified campaign workspace designed to accelerate business development workflows. By bringing targeting, enrichment, campaign execution, and reporting into one connected flow, LeadFlo helps BDRs move from planning to results with less friction.",
+      body: "A campaign workspace I designed for BDRs to take a campaign from targeting to reporting without moving between disconnected tools.",
     },
     details: {
       label: "Details",
@@ -43,26 +49,25 @@ export const entry: CaseStudyEntry = {
         },
         {
           label: "Scope",
-          value:
-            "UX ∙ UI ∙ Product architecture ∙ Design system ∙ Handoff",
+          value: "UX ∙ UI ∙ Product architecture ∙ Design system ∙ Handoff",
         },
       ],
     },
     summary: [
       {
         label: "Problem",
-        name: "Digital Chaos",
-        body: "Before LeadFlo, BDRs had to move between 5+ disconnected legacy tools, causing high cognitive load that created a bottleneck just to launch a single campaign.",
+        name: "Five tools, one campaign.",
+        body: "BDRs were switching between disconnected tools to find leads, enrich data, launch campaigns, and report results. The fragmented workflow made even simple tasks harder to complete.",
       },
       {
         label: "Solution",
-        name: "One shared workspace.",
-        body: "I led the rebuild of the ecosystem around a shared object model, connecting leads, accounts, campaigns, and results in one flow. The goal was to make the complexity of the legacy system feel simpler for our teams using it.",
+        name: "One workspace, connected by design.",
+        body: "I led the redesign around a shared object model, bringing leads, accounts, campaigns, and results into one connected workspace.",
       },
       {
         label: "Result",
-        name: "Better foundation",
-        body: "The redesigned workspace brings targeting, enrichment, campaign execution, and reporting into one unified flow. The 100+ component design system creates a consistent foundation for future product development.",
+        name: "A clearer foundation for campaign work.",
+        body: "The redesigned workspace connects the campaign lifecycle in one place, supported by a 100+ component design system built for consistency and future product development.",
       },
     ],
     metrics: {
@@ -71,46 +76,44 @@ export const entry: CaseStudyEntry = {
         {
           figure: "5 → 1",
           label: "Tools consolidated",
-          caption: "From targeting to reporting in one workspace.",
+          caption:
+            "Targeting, enrichment, campaign execution, and reporting brought into one workspace.",
         },
         {
           figure: "100+",
           label: "Design system components",
-          caption: "A reusable foundation for consistent product development.",
+          caption:
+            "A reusable foundation for consistent product development across the workspace.",
         },
         {
           figure: "4 → 1",
-          label: "Connected flow",
+          label: "Connected workflow",
           caption:
-            "Targeting, enrichment, campaign execution, and reporting brought into one flow, designed to reduce tool-switching and cognitive load.",
+            "The campaign lifecycle brought together to reduce tool-switching and make the work easier to follow.",
         },
       ],
     },
     context: {
       label: "Context",
-      heading:
-        "Nexsales is a B2B demand-generation and data company focused on helping businesses reach the right audiences.",
-      emphasis: ["demand-generation", "the right audiences"],
+      heading: "Nexsales helps businesses reach the right audiences.",
+      emphasis: ["the right audiences"],
       body: [
-        "Its business development reps pull lead lists, enrich and validate them, run campaigns, and report back to clients on what worked.",
-        "Before LeadFlo, these activities were spread across legacy tools and offline work, creating a fragmented environment. Over seven months, I led the redesign of that ecosystem into a single workspace.",
+        "Nexsales is a B2B demand-generation and data company. Its business development reps work across lead generation, data enrichment, campaign execution, and reporting to help clients reach and understand their audiences.",
+        "Before LeadFlo, these activities were spread across legacy tools and offline processes. Each tool handled part of the work, but the campaign itself had no single place to live.",
+        "Over seven months, I led the redesign of this ecosystem into a connected workspace.",
       ],
     },
     problem: {
       label: "Problem",
-      heading: "BDRs were losing hours every week to tool-hopping.",
-      emphasis: ["losing hours every week"],
+      heading: "BDRs were losing time to tool-hopping.",
+      emphasis: ["losing time"],
       body: [
-        "Five tools stood between them and one campaign. To launch and report on a single campaign, a BDR had to:",
+        "A single campaign could involve five different tools.",
+        "BDRs had to pull lead lists from Goldmine, enrich and validate them, set up campaigns in a separate execution tool, and rely on analysts for custom reports.",
+        "The problem wasn’t just the number of tools. It was the work between them.",
+        "Records were duplicated. Metrics did not always match. And answering a simple client question could mean waiting for someone from another module.",
+        "The workflow made BDRs manage the system instead of focusing on the campaign.",
       ],
-      painPoints: [
-        "Pull lead lists from Goldmine.",
-        "Enrich and validate them.",
-        "Set up campaigns in a separate execution tool.",
-        "Ping analysts for custom reports.",
-      ],
-      after:
-        "This created duplicate records, inconsistent metrics, and a workflow where even simple client questions could become analyst requests.",
       media: {
         kind: "image",
         ratio: "16/9",
@@ -122,20 +125,20 @@ export const entry: CaseStudyEntry = {
       heading: "One tool, from targeting to reporting.",
       emphasis: ["from targeting to reporting"],
       body: [
-        "The goal was to design one workspace that helps BDRs launch faster and explain results on their own.",
+        "The goal was to design a workspace that helped BDRs move through the campaign lifecycle with less switching and more independence.",
       ],
       items: [
         {
-          lead: "Unify tools",
-          body: "Bring targeting, enrichment, execution, and reporting into one cohesive flow.",
+          lead: "Unify the workflow",
+          body: "Bring targeting, enrichment, campaign execution, and reporting into one connected experience.",
         },
         {
-          lead: "Launch faster",
+          lead: "Launch with less friction",
           body: "Reduce the time and context-switching involved in setting up a campaign.",
         },
         {
-          lead: "Scale future work",
-          body: "Build a design system that makes future features easier to design and ship.",
+          lead: "Build for what comes next",
+          body: "Create a design system and product foundation that could support future features without starting from scratch.",
         },
       ],
       media: {
@@ -146,32 +149,45 @@ export const entry: CaseStudyEntry = {
     },
     process: {
       label: "Process + Key Insights",
-      heading:
-        "I ran 1:1s with every module owner and shadowed BDRs in live sessions to map the full campaign workflow.",
-      emphasis: ["1:1s with every module owner", "shadowed BDRs"],
-      body: ["Three insights shaped the redesign."],
+      heading: "I mapped the campaign workflow from the people who used it.",
+      emphasis: ["the people who used it"],
+      body: [
+        "I ran 1:1s with module owners and shadowed BDRs during live sessions to understand how campaigns moved through the existing ecosystem.",
+        "The research helped me see where the workflow broke down — and where the underlying product structure needed to change.",
+      ],
       insights: [
         {
           lead: "Key Insight 1: Five tools, one job.",
-          body: "Every campaign passed through five disconnected tools, creating duplicate records and metrics that didn't always match.",
+          body: [
+            "Every campaign passed through five disconnected tools. Each handled a different part of the process, but none gave BDRs a complete view of the campaign.",
+            "This created duplicate records, inconsistent metrics, and unnecessary effort moving information between systems.",
+          ],
         },
         {
           lead: "Key Insight 2: The BDR queue.",
-          body: "Report requests had to pass through BDRs from different modules, so answering even a simple client question could mean waiting on someone else.",
+          body: [
+            "Reporting requests often had to pass through BDRs from different modules.",
+            "Even a simple client question could become a request to someone else, making the reporting process dependent on other people’s availability.",
+            "The opportunity was to give BDRs more of the information they needed directly in the workspace.",
+          ],
         },
         {
           lead: "Key Insight 3: Friction hides in practice.",
-          body: "Watching real BDRs at work showed where the workflow slowed down — often in places that weren't obvious from stakeholder conversations alone.",
+          body: [
+            "Stakeholder conversations helped me understand the system, but shadowing BDRs showed how the workflow actually behaved.",
+            "The biggest slowdowns were not always obvious in documentation. They appeared in the small moments of switching tools, checking records, and figuring out what to do next.",
+          ],
         },
       ],
     },
     solution: {
       label: "Solution",
-      heading: "LeadFlo connects the campaign into one flow.",
-      emphasis: ["one flow"],
+      heading: "LeadFlo connects the campaign into one workspace.",
+      emphasis: ["one workspace"],
       body: [
-        "The redesigned workspace brings targeting, enrichment, campaign execution, and reporting together through a shared object model.",
-        "Instead of asking users to understand how the underlying tools connect, LeadFlo keeps the workflow connected for them.",
+        "The redesign brings targeting, enrichment, campaign execution, and reporting together through a unified tool.",
+        "Instead of asking BDRs to understand how the underlying tools connect, LeadFlo keeps the campaign connected for them.",
+        "The workspace gives each stage of the process a clearer place to happen, while the shared structure keeps leads, accounts, campaigns, and results related throughout the experience.",
       ],
       media: {
         kind: "image",
@@ -186,8 +202,10 @@ export const entry: CaseStudyEntry = {
           headline: "A Unified Tool",
           benefit: "Connecting leads, accounts, campaigns, and results.",
           body: [
-            "Before touching a screen, I got clear on how the core objects connected.",
-            "That became the foundation for the workspace, allowing five tools to work as one system and reducing the data mismatches that came from each tool keeping its own version of the truth.",
+            "Before designing individual screens, I needed to understand how the core objects connected.",
+            "A lead could belong to an account. An account could be part of a campaign. A campaign could produce results that needed to be understood and reported.",
+            "Mapping these relationships became the foundation for the workspace.",
+            "It allowed the product to move from five separate tools toward one connected system, while reducing the data mismatches that came from each tool maintaining its own version of the truth.",
           ],
           media: {
             kind: "image",
@@ -197,10 +215,12 @@ export const entry: CaseStudyEntry = {
         },
         {
           headline: "The Design System",
-          benefit: "Keeping every new feature consistent.",
+          benefit: "Making a complex workspace easier to build and use.",
           body: [
-            "I built a 100+ component design system to give the workspace a consistent foundation.",
-            "The system helps mask back-end complexity without ornamental noise, while making future features faster to design and ship across Goldmine and RightLeads.",
+            "LeadFlo brought together a large amount of information and functionality. Without a consistent visual and interaction language, every new feature risked adding more complexity.",
+            "I built a 100+ component design system to create a shared foundation across the workspace.",
+            "The system helped standardize recurring patterns, make dense information easier to navigate, and keep new features consistent.",
+            "It also gave the team a more reliable way to design and ship future work across Goldmine and RightLeads.",
           ],
           media: {
             kind: "image",
@@ -217,23 +237,24 @@ export const entry: CaseStudyEntry = {
           mark: "1",
           lead: "Start with the basics.",
           body: [
-            "Getting clear on how leads, accounts, campaigns and results connect mattered more than changing the visuals.",
-            "A clear product made the rest of the design decisions easier.",
+            "Understanding how leads, accounts, campaigns, and results connected mattered more than changing the visuals.",
+            "Once the product structure was clear, the rest of the design decisions became easier to make.",
           ],
         },
         {
           mark: "2",
           lead: "Design with real users.",
           body: [
-            "Shadowing BDRs showed where the workflow actually broke down.",
-            "Testing reporting helped turn those observations into something people could use.",
+            "Shadowing BDRs showed me where the workflow actually broke down.",
+            "Testing reporting flows helped turn those observations into decisions grounded in how people worked, rather than how the system was supposed to work.",
           ],
         },
         {
           mark: "3",
           lead: "Improve in small steps.",
           body: [
-            "Tracking each step gave me a way to adjust the flows based on evidence instead of assumptions.",
+            "Tracking each step of the workflow gave me a way to identify friction and adjust the experience based on evidence.",
+            "The biggest improvements did not come from adding more features. They came from making the existing work easier to understand and complete.",
           ],
         },
       ],

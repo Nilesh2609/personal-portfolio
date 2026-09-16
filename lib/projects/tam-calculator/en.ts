@@ -18,8 +18,14 @@ export const entry: CaseStudyEntry = {
     overviewLabel: "Overview",
     hero: {
       headline:
-        "Accelerating data discovery through a purpose-built calculation tool",
-      tags: ["0 to 1 Product Design", "Market Sizing", "11 months", "Shipped"],
+        "Accelerating data discovery with an interactive calculator app",
+      tags: [
+        "11 months",
+        "0 to 1",
+        "Product Design",
+        "Design Systems",
+        "Shipped",
+      ],
       media: {
         kind: "image",
         ratio: "3/2",
@@ -30,61 +36,101 @@ export const entry: CaseStudyEntry = {
     product: {
       label: "Product",
       name: "TAM Calculator",
-      body: "A market sizing tool for PMs, RevOps and Finance that feels as simple as a calculator. By showing the math behind every number, TAM Calculator helps teams build TAM, SAM and SOM without breakable spreadsheets and explain them in any review.",
+      body: "I designed a market-sizing tool that helps PMs, RevOps, and Finance teams discover and evaluate market opportunities without wrestling with complex spreadsheets. The calculator makes the logic behind each number visible, helping teams understand their assumptions, compare scenarios, and share board-ready results.",
     },
     details: {
       label: "Details",
       rows: [
-        { label: "Surface", value: "Web-based B2B SaaS tool" },
-        { label: "Role", value: "Product Designer (solo)" },
+        { label: "Surface", value: "Web" },
+        { label: "Role", value: "Product Designer ∙ Solo" },
         {
           label: "Team",
-          value: "PM ∙ delivery manager ∙ engineers ∙ data analyst ∙ QA",
+          value:
+            "Product Manager ∙ Delivery Manager ∙ Frontend & Backend Engineers ∙ Data Analyst ∙ QA",
         },
         {
           label: "Scope",
-          value: "UX ∙ IA & product architecture ∙ prototyping ∙ analytics",
+          value:
+            "UX ∙ Market Research ∙ IA & Product Architecture ∙ Visual Design ∙ Design Systems ∙ Prototyping",
         },
       ],
     },
     summary: [
       {
         label: "Problem",
-        name: "Spreadsheet Doubt",
-        body: "Teams sized markets in big Excel files that were slow to update and easy to break, so people started doubting the numbers. Even when the math was right, it was hard to explain in a review.",
+        name: "Market sizing was slow and difficult to trust.",
+        body: "Teams relied on large Excel files to calculate TAM, but the files were time-consuming to update and easy to break. Even when the numbers were correct, explaining how they were calculated was difficult, so reviews often became discussions about the spreadsheet rather than the market itself.",
       },
       {
         label: "Solution",
-        name: "Show the Math",
-        body: "I designed a calculator that keeps every input and formula visible, with TAM, SAM and Customer Fit built as one connected system.",
+        name: "A calculator built around clarity.",
+        body: "I designed a workspace that makes market-sizing assumptions, calculations, and outputs easier to follow, allowing users to explore scenarios, understand the math behind each number, and export results with clear footnotes.",
       },
       {
         label: "Result",
-        name: "Numbers People Trust",
-        body: "Data discovery dropped from 4 weeks to under 1, and business leaders said the numbers were “much easier to trust” in reviews. Developers called the handoff “straightforward”.",
+        name: "From four weeks of data discovery to less than one.",
+        body: "The redesigned calculator reduced data discovery time from 4 weeks to less than 1 week, helping teams move from finding and organizing market data to evaluating opportunities much faster.",
       },
     ],
+    metrics: {
+      label: "Impact",
+      items: [
+        {
+          figure: "4 → <1",
+          label: "Weeks of data discovery",
+          caption:
+            "The time required to discover and organize the data needed for market sizing.",
+        },
+        {
+          figure: "1 workspace",
+          label: "From inputs to market insights",
+          caption:
+            "A connected experience for building, understanding, and sharing TAM reports.",
+        },
+        {
+          figure: "Board-ready",
+          label: "Charts with clear footnotes",
+          caption:
+            "Exportable outputs that make assumptions and calculations easier to communicate during reviews.",
+        },
+      ],
+    },
     context: {
       label: "Context",
-      heading:
-        "TAM Calculator is a market sizing tool for PMs, RevOps and Finance teams.",
-      emphasis: ["market sizing tool", "PMs, RevOps and Finance"],
+      heading: "Market sizing is more than a number.",
+      emphasis: ["more than a number"],
       body: [
-        "and what does it size? Total Addressable Market in the free version, with Serviceable Addressable Market and Customer Fit added in the paid version.",
-        "Every number comes with the math behind it, and teams can export board-ready charts with clear footnotes to share across departments.",
+        "TAM Calculator was designed for PMs, RevOps, and Finance teams who need to understand the size of a market and communicate that understanding to others.",
+        "The existing process relied heavily on spreadsheets. While flexible, they made it difficult to maintain calculations, explain assumptions, and compare different market scenarios.",
+        "The opportunity was to turn a familiar calculation process into a more structured product experience — one that could start with TAM and grow into SAM and Customer Fit.",
+        "Over 11 months, I worked as the solo product designer to shape the experience from discovery through design and iteration.",
       ],
     },
     problem: {
       label: "Problem",
-      heading:
-        "Teams were sizing markets in spreadsheets nobody quite trusted, with numbers nobody could easily explain.",
-      emphasis: ["nobody quite trusted", "nobody could easily explain"],
-      body: "Market sizing lived in big, fragile Excel files. This is what teams were dealing with,",
-      painPoints: [
-        "Spreadsheets that were slow to update and easy to break",
-        "Numbers that were hard to walk others through in a review",
-        "A free tier and a paid tier that felt like two separate products",
+      heading: "The spreadsheet was doing too much.",
+      emphasis: ["doing too much"],
+      body: [
+        "Market sizing often started with a large Excel file.",
+        "Users had to collect data, organize it, apply assumptions, calculate market segments, and prepare the results for review. As the file grew, so did the effort required to maintain it.",
+        "Three problems stood out:",
       ],
+      items: [
+        {
+          lead: "Slow discovery",
+          body: "Finding and preparing the data needed for market sizing could take weeks.",
+        },
+        {
+          lead: "Difficult explanations",
+          body: "Users struggled to explain how the final numbers were calculated, making reviews harder.",
+        },
+        {
+          lead: "Disconnected product experiences",
+          body: "The free TAM experience and the paid SAM and Customer Fit capabilities needed to feel like parts of the same product, rather than separate tools.",
+        },
+      ],
+      after:
+        "The challenge was not simply to replace Excel with a prettier interface. It was to make the underlying process easier to understand and use.",
       media: {
         kind: "image",
         ratio: "16/9",
@@ -93,25 +139,27 @@ export const entry: CaseStudyEntry = {
     },
     goals: {
       label: "Goals + North Star",
-      heading:
-        "To design a calculator that feels simple, shows its math, and grows with the team from TAM to SAM and Customer Fit.",
-      emphasis: ["shows its math", "grows with the team"],
+      heading: "Make market sizing easier to discover, understand, and share.",
+      emphasis: ["discover, understand, and share"],
+      body: [
+        "The goal was to create a calculator that could simplify the work without hiding the logic behind the numbers.",
+      ],
       items: [
         {
-          lead: "Build Trust",
-          body: "Show inputs and formulas clearly so every number can be checked and explained.",
+          lead: "Reduce discovery time",
+          body: "Help users move from finding market data to working with it more efficiently.",
         },
         {
-          lead: "Replace Spreadsheets",
-          body: "Let teams size markets without wrestling big, breakable Excel files.",
+          lead: "Make the math visible",
+          body: "Show assumptions, inputs, and calculations clearly so users could explain and trust the results.",
         },
         {
-          lead: "Connect the Tiers",
-          body: "Make the upgrade from free TAM to paid SAM and Customer Fit feel like one system.",
+          lead: "Support deeper analysis",
+          body: "Create a connected foundation for TAM, SAM, and Customer Fit as users move from basic market sizing to more advanced evaluation.",
         },
         {
-          lead: "Grow Power Users",
-          body: "Turn casual users into power users as they go deeper.",
+          lead: "Make outputs easier to communicate",
+          body: "Help teams compare scenarios and export board-ready charts with consistent footnotes.",
         },
       ],
       media: {
@@ -122,29 +170,49 @@ export const entry: CaseStudyEntry = {
     },
     process: {
       label: "Process + Key Insights",
-      heading:
-        "I interviewed PMs, RevOps and Finance, researched comparable tools, and watched real behaviour after launch with MS Clarity.",
-      emphasis: ["PMs, RevOps and Finance", "MS Clarity"],
+      heading: "I started by understanding how teams size markets today.",
+      emphasis: ["how teams size markets today"],
+      body: [
+        "I conducted stakeholder interviews with PM, RevOps, and Finance teams to understand how they approached market sizing, what they needed from the calculator, and where the existing process created friction.",
+        "I also reviewed similar tools in the market to understand common patterns, gaps, and opportunities.",
+        "The research helped me identify where the experience needed to be simpler — and where it needed to expose more detail.",
+      ],
       insights: [
         {
-          lead: "Key Insight 1: Fragile Spreadsheets",
-          body: "Big Excel files took time to update and often broke, so people started doubting the numbers inside them.",
+          lead: "Key Insight 1: The number is only as useful as the explanation.",
+          body: [
+            "Users needed more than a final market-size figure.",
+            "They needed to understand where the number came from, which assumptions shaped it, and how to explain it to someone else.",
+            "This made transparency a core design principle: the calculator should show the reasoning behind the result, not just the result itself.",
+          ],
         },
         {
-          lead: "Key Insight 2: The Explanation Gap",
-          body: "PMs and RevOps struggled to walk others through how TAM was calculated, which made every review harder.",
+          lead: "Key Insight 2: Discovery is part of the calculation.",
+          body: [
+            "The work did not begin when users entered numbers into a calculator.",
+            "A significant amount of time was spent finding, preparing, and organizing the data needed to build a market.",
+            "The opportunity was to bring that discovery process closer to the calculation experience, reducing the gap between finding data and using it.",
+          ],
         },
         {
-          lead: "Key Insight 3: Two Tools in Disguise",
-          body: "Free and paid felt disconnected, so growing from TAM into SAM and Customer Fit felt like starting over.",
+          lead: "Key Insight 3: A simple starting point needs room to grow.",
+          body: [
+            "TAM was the entry point, but the product needed to support more advanced market analysis over time.",
+            "The free and paid experiences therefore needed to feel connected from the beginning, so users could move into SAM and Customer Fit without having to learn an entirely new product.",
+          ],
         },
       ],
     },
     solution: {
       label: "Solution",
-      heading:
-        "TAM Calculator, a transparent market sizing tool that shows the math behind every number and grows from TAM to SAM and Customer Fit in one system.",
-      emphasis: ["shows the math behind every number", "one system"],
+      heading: "A calculator that makes the work visible.",
+      emphasis: ["makes the work visible"],
+      body: [
+        "I designed TAM Calculator around three principles: clarity, structure, and continuity.",
+        "The experience guides users through market sizing without hiding the underlying logic. Inputs, assumptions, calculations, and outputs are organized into a more understandable flow.",
+        "Instead of treating the calculator as a single form, I designed it as a workspace where users can explore market scenarios, understand the numbers, and prepare results for others.",
+        "The foundation also supports the product’s wider direction — from TAM to SAM and Customer Fit.",
+      ],
       media: {
         kind: "image",
         ratio: "16/9",
@@ -155,9 +223,14 @@ export const entry: CaseStudyEntry = {
       label: "Design deep-dives",
       items: [
         {
-          headline: "Visible Inputs & Formulas",
-          benefit: "numbers anyone can check",
-          body: "Every input and formula stays on screen on purpose. Showing the math built more trust than adding advanced controls would have, and it gave PMs and RevOps a way to walk others through each number in a review.",
+          headline: "Making the math understandable",
+          benefit: "Showing how each number is built.",
+          body: [
+            "Market sizing can become difficult to explain when the calculation is hidden inside a spreadsheet.",
+            "I designed the experience to make assumptions and formulas visible, so users could understand how the final number was produced.",
+            "This helped shift the calculator from a tool that simply generated a result into one that could support discussion and review.",
+            "The goal was not to remove complexity from the calculation itself, but to make that complexity easier to follow.",
+          ],
           media: {
             kind: "image",
             ratio: "16/9",
@@ -165,25 +238,60 @@ export const entry: CaseStudyEntry = {
           },
         },
         {
-          headline: "Board-Ready Charts",
-          benefit: "sharing scenarios across departments",
-          body: "Teams compare TAM scenarios and export charts with consistent footnotes, so the same numbers read the same way in every department's review.",
+          headline: "A clearer information architecture",
+          benefit: "Organizing the work around how users think.",
+          body: [
+            "The calculator needed to support several types of information: market inputs, segments, filters, calculations, and outputs.",
+            "I worked on the information architecture to establish a more logical relationship between these elements.",
+            "The structure helped users move through the process with a clearer sense of where they were, what they were working on, and how each decision affected the result.",
+            "It also created a foundation that could support additional capabilities without making the experience feel fragmented.",
+          ],
           media: {
             kind: "image",
             ratio: "16/9",
-            alt: "Board-ready charts",
+            alt: "The calculator's information architecture",
           },
         },
         {
-          headline: "One Connected System",
-          benefit: "upgrading without starting over",
-          body: "I designed TAM, SAM and Customer Fit as one system rather than three tools. Free and paid share the same structure, so upgrading adds depth instead of sending users back to the start.",
+          headline: "From TAM to a broader market-sizing system",
+          benefit: "Designing beyond the first calculation.",
+          body: [
+            "TAM was the starting point, but the product needed to grow into SAM and Customer Fit.",
+            "I designed the experience so these capabilities could feel like connected parts of one system.",
+            "That meant thinking beyond individual screens and considering how users would move between different types of market analysis, how their work would carry forward, and how the product could support more advanced needs over time.",
+          ],
           media: {
             kind: "image",
             ratio: "16/9",
-            alt: "One connected system",
+            alt: "TAM, SAM and Customer Fit as one system",
           },
         },
+        {
+          headline: "A design system for a complex product",
+          benefit: "Consistency without slowing down the work.",
+          body: [
+            "The calculator brought together dense information, complex inputs, and multiple types of outputs.",
+            "I created a reusable design system to establish consistent patterns across the product.",
+            "The system helped standardize components, improve visual consistency, and make it easier to design and develop new features.",
+            "It also gave the team a shared foundation for translating the experience into a maintainable product.",
+          ],
+          media: {
+            kind: "image",
+            ratio: "16/9",
+            alt: "The design system",
+          },
+        },
+      ],
+    },
+    outcomes: {
+      label: "Outcomes",
+      heading: "Faster discovery, clearer decisions.",
+      emphasis: ["clearer decisions"],
+      body: [
+        "The redesigned calculator reduced data discovery time from 4 weeks to less than 1 week.",
+        "Beyond the time saved, the new experience made market-sizing work easier to explain and share.",
+        "Business leaders said the assumptions and numbers were “much easier to trust” during reviews. Teams also valued comparing TAM scenarios and exporting board-ready charts with consistent footnotes.",
+        "For developers, the structured design and handoff made it easier to translate the flows into a maintainable codebase.",
       ],
     },
     reflections: {
@@ -191,28 +299,34 @@ export const entry: CaseStudyEntry = {
       items: [
         {
           mark: "1",
-          lead: "Clarity Beats Complexity",
-          body: "Showing inputs and formulas clearly built more trust than adding advanced controls.",
+          lead: "Clarity is a product decision.",
+          body: [
+            "In a tool built around calculations, it is tempting to focus on adding more controls and capabilities.",
+            "But showing the inputs, assumptions, and formulas clearly can be more valuable than adding another advanced feature.",
+          ],
         },
         {
           mark: "2",
-          lead: "Agree on Definitions Early",
-          body: "Shared terminology for segments, filters and outputs made the calculator easier to build and maintain.",
+          lead: "Design and development need shared definitions.",
+          body: [
+            "A calculator depends on precise relationships between segments, filters, inputs, and outputs.",
+            "Aligning on those definitions early helped make the experience easier to design, build, and maintain.",
+          ],
         },
         {
           mark: "3",
-          lead: "Free and Paid Must Connect",
-          body: "Designing TAM, SAM and Customer Fit as one system avoided dead ends when users upgraded.",
+          lead: "Design for the next stage, not just the first release.",
+          body: [
+            "TAM was the entry point, but the product needed to support more advanced market analysis.",
+            "Thinking about TAM, SAM, and Customer Fit as one system helped avoid designing isolated experiences that would become difficult to connect later.",
+          ],
         },
-      ],
-    },
-    nextSteps: {
-      label: "What I'd do next",
-      items: [
         {
-          heading: "Build out Customer Fit with an Ideal Customer Profile",
-          emphasis: ["Ideal Customer Profile"],
-          body: "Customer Fit was set to grow further, with an Ideal Customer Profile and a “Clone Your Customer” feature next on the roadmap.",
+          mark: "4",
+          lead: "Analytics can make iteration more grounded.",
+          body: [
+            "Using MS Clarity alongside stakeholder feedback helped identify areas for refinement and supported decisions based on observed behavior rather than assumptions.",
+          ],
         },
       ],
     },

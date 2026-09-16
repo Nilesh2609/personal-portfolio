@@ -14,10 +14,11 @@ export const entry: CaseStudyEntry = {
   },
   page: {
     slug: "leadflo",
+    overviewLabel: "Overview",
     hero: {
       headline:
-        "Accelerating BDR workflows through a unified campaign workspace",
-      tags: ["0 to 1 Product Design", "Design Systems", "7 months", "Shipped"],
+        "Accelerating BDR workflows to deliver faster marketing campaigns",
+      tags: ["7 months", "0 to 1 Product Design", "Design Systems", "Shipped"],
       media: {
         kind: "image",
         ratio: "3/2",
@@ -28,151 +29,184 @@ export const entry: CaseStudyEntry = {
     product: {
       label: "Product",
       name: "LeadFlo",
-      body: "A unified workspace for business development teams. By bringing targeting, enrichment, campaign execution and reporting into one flow, LeadFlo helps BDRs launch campaigns faster and explain results without relying on analysts.",
+      body: "A unified campaign workspace designed to accelerate business development workflows. By bringing targeting, enrichment, campaign execution, and reporting into one connected flow, LeadFlo helps BDRs move from planning to results with less friction.",
     },
     details: {
       label: "Details",
       rows: [
-        { label: "surface", value: "Web-based B2B SaaS workspace" },
-        { label: "role", value: "UI/UX Designer (lead, ~80% contribution)" },
+        { label: "Surface", value: "Web-based B2B SaaS workspace" },
+        { label: "Role", value: "Product Designer" },
         {
-          label: "team members",
+          label: "Team",
           value:
-            "Product directors ∙ PM ∙ delivery manager ∙ engineers ∙ data analyst ∙ QA",
+            "Product directors ∙ Delivery Manager ∙ Engineers ∙ Data Analyst ∙ QA",
         },
         {
-          label: "scope",
-          value: "UX ∙ IA & product architecture ∙ design system ∙ handoff",
+          label: "Scope",
+          value:
+            "UX ∙ UI ∙ Product architecture ∙ Design system ∙ Handoff",
         },
       ],
     },
     summary: [
       {
         label: "Problem",
-        name: "Tool-Hopping",
-        body: "BDRs juggled five disconnected tools just to launch one campaign, causing duplicate records, inconsistent metrics and constant context-switching. Analysts became the bottleneck for every report.",
+        name: "Digital Chaos",
+        body: "Before LeadFlo, BDRs had to move between 5+ disconnected legacy tools, causing high cognitive load that created a bottleneck just to launch a single campaign.",
       },
       {
         label: "Solution",
-        name: "One Shared Workspace",
-        body: "I led the end-to-end redesign that unified those tools into one workspace on a shared object model, from targeting through to reporting.",
+        name: "One shared workspace.",
+        body: "I led the rebuild of the ecosystem around a shared object model, connecting leads, accounts, campaigns, and results in one flow. The goal was to make the complexity of the legacy system feel simpler for our teams using it.",
       },
       {
         label: "Result",
-        name: "Faster, Self-Serve Teams",
-        body: "In a 3-month pilot, BDRs set up campaigns up to 35% faster and analyst-dependent report requests dropped by around 30%. A 100+ component design system now keeps new work consistent.",
+        name: "Better foundation",
+        body: "The redesigned workspace brings targeting, enrichment, campaign execution, and reporting into one unified flow. The 100+ component design system creates a consistent foundation for future product development.",
       },
     ],
     metrics: {
       label: "Impact",
       items: [
         {
-          figure: "35%",
-          label: "Faster Campaign Setup",
-          caption: "Up to 35%, measured over a 3-month pilot",
+          figure: "5 → 1",
+          label: "Tools consolidated",
+          caption: "From targeting to reporting in one workspace.",
         },
         {
-          figure: "30%",
-          label: "Fewer Analyst Requests",
-          caption: "Analyst-dependent report requests, down around 30%",
+          figure: "100+",
+          label: "Design system components",
+          caption: "A reusable foundation for consistent product development.",
         },
         {
-          figure: "5→1",
-          label: "Tools Consolidated",
-          caption: "From targeting to reporting in one workspace",
+          figure: "4 → 1",
+          label: "Connected flow",
+          caption:
+            "Targeting, enrichment, campaign execution, and reporting brought into one flow, designed to reduce tool-switching and cognitive load.",
         },
       ],
     },
     context: {
       label: "Context",
       heading:
-        "Nexsales is a B2B demand-generation and data company serving global enterprise and SaaS clients.",
-      emphasis: ["demand-generation", "global enterprise and SaaS clients"],
+        "Nexsales is a B2B demand-generation and data company focused on helping businesses reach the right audiences.",
+      emphasis: ["demand-generation", "the right audiences"],
       body: [
-        "and how do they do that? Their business development reps pull lead lists, enrich and validate them, run campaigns and report back to clients on what worked.",
-        "Before LeadFlo, every one of those steps lived in a different tool. I led the redesign of that ecosystem into a single workspace over seven months.",
+        "Its business development reps pull lead lists, enrich and validate them, run campaigns, and report back to clients on what worked.",
+        "Before LeadFlo, these activities were spread across legacy tools and offline work, creating a fragmented environment. Over seven months, I led the redesign of that ecosystem into a single workspace.",
       ],
     },
     problem: {
       label: "Problem",
-      heading:
-        "BDRs were losing hours every week to tool-hopping. Five tools stood between them and one campaign.",
-      emphasis: ["losing hours every week", "one campaign"],
-      body: "To launch and report on a single campaign, a BDR had to move through every tool in turn. This is what they were dealing with,",
-      painPoints: [
-        "Pulling lead lists from Goldmine",
-        "Enriching and validating them in RightLeads",
-        "Setting up campaigns in a separate execution tool",
-        "Pinging analysts for every custom report",
+      heading: "BDRs were losing hours every week to tool-hopping.",
+      emphasis: ["losing hours every week"],
+      body: [
+        "Five tools stood between them and one campaign. To launch and report on a single campaign, a BDR had to:",
       ],
+      painPoints: [
+        "Pull lead lists from Goldmine.",
+        "Enrich and validate them.",
+        "Set up campaigns in a separate execution tool.",
+        "Ping analysts for custom reports.",
+      ],
+      after:
+        "This created duplicate records, inconsistent metrics, and a workflow where even simple client questions could become analyst requests.",
+      media: {
+        kind: "image",
+        ratio: "16/9",
+        alt: "The five tools BDRs moved between",
+      },
     },
     goals: {
-      label: "Goals + north star",
-      heading:
-        "To design one workspace that takes a campaign from targeting to reporting, so BDRs can launch faster and explain results on their own.",
-      emphasis: ["one workspace", "on their own"],
+      label: "Goals + North Star",
+      heading: "One tool, from targeting to reporting.",
+      emphasis: ["from targeting to reporting"],
+      body: [
+        "The goal was to design one workspace that helps BDRs launch faster and explain results on their own.",
+      ],
       items: [
         {
-          lead: "Unify Tools",
-          body: "Bring Goldmine, RightLeads, execution and reporting into one cohesive flow.",
+          lead: "Unify tools",
+          body: "Bring targeting, enrichment, execution, and reporting into one cohesive flow.",
         },
         {
-          lead: "Launch Faster",
-          body: "Cut the time and context-switching it takes to set up a campaign.",
+          lead: "Launch faster",
+          body: "Reduce the time and context-switching involved in setting up a campaign.",
         },
         {
-          lead: "Self-Serve Reporting",
-          body: "Let teams answer client questions without queuing behind an analyst.",
-        },
-        {
-          lead: "Scale Future Work",
-          body: "Build a design system that speeds up everything that comes after, instead of slowing it down.",
+          lead: "Scale future work",
+          body: "Build a design system that makes future features easier to design and ship.",
         },
       ],
+      media: {
+        kind: "image",
+        ratio: "16/9",
+        alt: "The goals and north star mapped out",
+      },
     },
     process: {
-      label: "Process + key insights",
+      label: "Process + Key Insights",
       heading:
-        "I ran 1:1s with every module owner and shadowed BDRs and analysts in live sessions to map the full campaign workflow.",
-      emphasis: ["1:1s with every module owner", "shadowed BDRs and analysts"],
+        "I ran 1:1s with every module owner and shadowed BDRs in live sessions to map the full campaign workflow.",
+      emphasis: ["1:1s with every module owner", "shadowed BDRs"],
+      body: ["Three insights shaped the redesign."],
       insights: [
         {
-          lead: "Key Insight 1: Five Tools, One Job",
-          body: "Every campaign passed through five disconnected tools, which created duplicate records and metrics that never quite matched.",
+          lead: "Key Insight 1: Five tools, one job.",
+          body: "Every campaign passed through five disconnected tools, creating duplicate records and metrics that didn't always match.",
         },
         {
-          lead: "Key Insight 2: The Analyst Queue",
-          body: "Report requests had to go through analysts, so answering even a simple client question meant waiting on one.",
+          lead: "Key Insight 2: The BDR queue.",
+          body: "Report requests had to pass through BDRs from different modules, so answering even a simple client question could mean waiting on someone else.",
         },
         {
-          lead: "Key Insight 3: Friction Hides in Practice",
-          body: "Watching real BDRs at work showed where the friction actually was, which wasn't always where stakeholders assumed.",
+          lead: "Key Insight 3: Friction hides in practice.",
+          body: "Watching real BDRs at work showed where the workflow slowed down — often in places that weren't obvious from stakeholder conversations alone.",
         },
       ],
     },
     solution: {
       label: "Solution",
-      heading:
-        "LeadFlo, a unified sales workspace built on a shared object model that takes BDRs from targeting to reporting without leaving one flow.",
-      emphasis: ["shared object model", "without leaving one flow"],
+      heading: "LeadFlo connects the campaign into one flow.",
+      emphasis: ["one flow"],
+      body: [
+        "The redesigned workspace brings targeting, enrichment, campaign execution, and reporting together through a shared object model.",
+        "Instead of asking users to understand how the underlying tools connect, LeadFlo keeps the workflow connected for them.",
+      ],
+      media: {
+        kind: "image",
+        ratio: "16/9",
+        alt: "The unified LeadFlo workspace",
+      },
     },
     deepDives: {
       label: "Design deep-dives",
       items: [
         {
-          headline: "The Shared Object Model",
-          benefit: "connecting leads, accounts, campaigns and results",
-          body: "Before touching a screen, I got clear on how leads, accounts, campaigns and results connect. That shared model let five tools become one workspace, and it cut the data mismatches that came from each tool keeping its own version of the truth.",
-        },
-        {
-          headline: "Template-First Reporting",
-          benefit: "answering client questions without an analyst",
-          body: "Reports start from templates, with “explain this” nudges that walk BDRs through what a number means. Together they increased self-serve reporting and cut the ad-hoc “can you pull this?” requests that used to land on analysts.",
+          headline: "A Unified Tool",
+          benefit: "Connecting leads, accounts, campaigns, and results.",
+          body: [
+            "Before touching a screen, I got clear on how the core objects connected.",
+            "That became the foundation for the workspace, allowing five tools to work as one system and reducing the data mismatches that came from each tool keeping its own version of the truth.",
+          ],
+          media: {
+            kind: "image",
+            ratio: "16/9",
+            alt: "The shared object model",
+          },
         },
         {
           headline: "The Design System",
-          benefit: "keeping every new feature consistent",
-          body: "I built a 100+ component design system so the interface could mask back-end complexity without ornamental noise. It now supports faster feature shipping across Goldmine and RightLeads.",
+          benefit: "Keeping every new feature consistent.",
+          body: [
+            "I built a 100+ component design system to give the workspace a consistent foundation.",
+            "The system helps mask back-end complexity without ornamental noise, while making future features faster to design and ship across Goldmine and RightLeads.",
+          ],
+          media: {
+            kind: "image",
+            ratio: "16/9",
+            alt: "The design system",
+          },
         },
       ],
     },
@@ -181,24 +215,28 @@ export const entry: CaseStudyEntry = {
       items: [
         {
           mark: "1",
-          lead: "Start with the Basics",
-          body: "Getting clear on how leads, accounts, campaigns and results connect mattered more than changing the visuals.",
+          lead: "Start with the basics.",
+          body: [
+            "Getting clear on how leads, accounts, campaigns and results connect mattered more than changing the visuals.",
+            "A clear product made the rest of the design decisions easier.",
+          ],
         },
         {
           mark: "2",
-          lead: "Design with Real Users",
-          body: "Shadowing BDRs and analysts and testing template-first reports drove adoption more than stakeholder assumptions did.",
+          lead: "Design with real users.",
+          body: [
+            "Shadowing BDRs showed where the workflow actually broke down.",
+            "Testing reporting helped turn those observations into something people could use.",
+          ],
         },
         {
           mark: "3",
-          lead: "Improve in Small Steps",
-          body: "Running a pilot and tracking setup time and tool-switching let us adjust the flows on evidence instead of guessing.",
+          lead: "Improve in small steps.",
+          body: [
+            "Tracking each step gave me a way to adjust the flows based on evidence instead of assumptions.",
+          ],
         },
       ],
-    },
-    closing: {
-      line: "LeadFlo's BDRs launched their campaigns without waiting on an analyst ever after.",
-      signOff: "fin.",
     },
   },
 };

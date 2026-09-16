@@ -66,7 +66,7 @@ export const SUB_HEADING =
 
 /** For a statement that carries its section alone, with no prose beside it. */
 export const STATEMENT_HEADING =
-  "text-ink font-serif m-0 max-w-[26ch] text-[32px] leading-[1.18] font-light tracking-[-.015em] text-pretty md:text-[40px]";
+  "text-ink font-serif m-0 text-[32px] leading-[1.18] font-light tracking-[-.015em] text-pretty md:text-[40px]";
 
 /** A note that runs the whole measure: quieter than a statement, and wider. */
 export const NOTE_HEADING =

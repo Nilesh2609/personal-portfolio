@@ -15,6 +15,7 @@ export const entry: CaseStudyEntry = {
   },
   page: {
     slug: "tam-calculator",
+    overviewLabel: "Overview",
     hero: {
       headline:
         "Accelerating data discovery through a purpose-built calculation tool",
@@ -34,14 +35,14 @@ export const entry: CaseStudyEntry = {
     details: {
       label: "Details",
       rows: [
-        { label: "surface", value: "Web-based B2B SaaS tool" },
-        { label: "role", value: "Product Designer (solo)" },
+        { label: "Surface", value: "Web-based B2B SaaS tool" },
+        { label: "Role", value: "Product Designer (solo)" },
         {
-          label: "team members",
+          label: "Team",
           value: "PM ∙ delivery manager ∙ engineers ∙ data analyst ∙ QA",
         },
         {
-          label: "scope",
+          label: "Scope",
           value: "UX ∙ IA & product architecture ∙ prototyping ∙ analytics",
         },
       ],
@@ -84,9 +85,14 @@ export const entry: CaseStudyEntry = {
         "Numbers that were hard to walk others through in a review",
         "A free tier and a paid tier that felt like two separate products",
       ],
+      media: {
+        kind: "image",
+        ratio: "16/9",
+        alt: "The spreadsheets teams used to size markets",
+      },
     },
     goals: {
-      label: "Goals + north star",
+      label: "Goals + North Star",
       heading:
         "To design a calculator that feels simple, shows its math, and grows with the team from TAM to SAM and Customer Fit.",
       emphasis: ["shows its math", "grows with the team"],
@@ -108,9 +114,14 @@ export const entry: CaseStudyEntry = {
           body: "Turn casual users into power users as they go deeper.",
         },
       ],
+      media: {
+        kind: "image",
+        ratio: "16/9",
+        alt: "The goals and north star mapped out",
+      },
     },
     process: {
-      label: "Process + key insights",
+      label: "Process + Key Insights",
       heading:
         "I interviewed PMs, RevOps and Finance, researched comparable tools, and watched real behaviour after launch with MS Clarity.",
       emphasis: ["PMs, RevOps and Finance", "MS Clarity"],
@@ -134,6 +145,11 @@ export const entry: CaseStudyEntry = {
       heading:
         "TAM Calculator, a transparent market sizing tool that shows the math behind every number and grows from TAM to SAM and Customer Fit in one system.",
       emphasis: ["shows the math behind every number", "one system"],
+      media: {
+        kind: "image",
+        ratio: "16/9",
+        alt: "The TAM Calculator interface",
+      },
     },
     deepDives: {
       label: "Design deep-dives",
@@ -142,16 +158,31 @@ export const entry: CaseStudyEntry = {
           headline: "Visible Inputs & Formulas",
           benefit: "numbers anyone can check",
           body: "Every input and formula stays on screen on purpose. Showing the math built more trust than adding advanced controls would have, and it gave PMs and RevOps a way to walk others through each number in a review.",
+          media: {
+            kind: "image",
+            ratio: "16/9",
+            alt: "Visible inputs and formulas",
+          },
         },
         {
           headline: "Board-Ready Charts",
           benefit: "sharing scenarios across departments",
           body: "Teams compare TAM scenarios and export charts with consistent footnotes, so the same numbers read the same way in every department's review.",
+          media: {
+            kind: "image",
+            ratio: "16/9",
+            alt: "Board-ready charts",
+          },
         },
         {
           headline: "One Connected System",
           benefit: "upgrading without starting over",
           body: "I designed TAM, SAM and Customer Fit as one system rather than three tools. Free and paid share the same structure, so upgrading adds depth instead of sending users back to the start.",
+          media: {
+            kind: "image",
+            ratio: "16/9",
+            alt: "One connected system",
+          },
         },
       ],
     },
@@ -184,10 +215,6 @@ export const entry: CaseStudyEntry = {
           body: "Customer Fit was set to grow further, with an Ideal Customer Profile and a “Clone Your Customer” feature next on the roadmap.",
         },
       ],
-    },
-    closing: {
-      line: "TAM Calculator's teams sized their markets without a single broken spreadsheet ever after.",
-      signOff: "fin.",
     },
   },
 };

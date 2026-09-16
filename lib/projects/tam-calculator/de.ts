@@ -15,6 +15,7 @@ export const entry: CaseStudyEntry = {
   },
   page: {
     slug: "tam-calculator",
+    overviewLabel: "Überblick",
     hero: {
       headline:
         "Datenrecherche durch ein maßgeschneidertes Berechnungstool beschleunigen",
@@ -92,6 +93,11 @@ export const entry: CaseStudyEntry = {
         "Zahlen, die sich im Review schwer erklären ließen",
         "Eine kostenlose und eine bezahlte Stufe, die wie zwei getrennte Produkte wirkten",
       ],
+      media: {
+        kind: "image",
+        ratio: "16/9",
+        alt: "Die Tabellen, mit denen Teams Märkte berechneten",
+      },
     },
     goals: {
       label: "Ziele + Nordstern",
@@ -116,6 +122,11 @@ export const entry: CaseStudyEntry = {
           body: "Gelegenheitsnutzer zu Power-Usern machen, je tiefer sie einsteigen.",
         },
       ],
+      media: {
+        kind: "image",
+        ratio: "16/9",
+        alt: "Die Ziele und der Nordstern im Überblick",
+      },
     },
     process: {
       label: "Prozess + zentrale Erkenntnisse",
@@ -142,6 +153,11 @@ export const entry: CaseStudyEntry = {
       heading:
         "TAM Calculator, ein transparentes Werkzeug zur Marktdimensionierung, das die Rechnung hinter jeder Zahl zeigt und in einem System von TAM zu SAM und Customer Fit wächst.",
       emphasis: ["die Rechnung hinter jeder Zahl", "einem System"],
+      media: {
+        kind: "image",
+        ratio: "16/9",
+        alt: "Die Oberfläche des TAM Calculator",
+      },
     },
     deepDives: {
       label: "Design im Detail",
@@ -150,16 +166,31 @@ export const entry: CaseStudyEntry = {
           headline: "Sichtbare Eingaben & Formeln",
           benefit: "Zahlen, die jeder prüfen kann",
           body: "Jede Eingabe und Formel bleibt bewusst sichtbar. Die Rechnung zu zeigen schuf mehr Vertrauen, als zusätzliche Regler es getan hätten, und gab PMs und RevOps eine Möglichkeit, jede Zahl im Review nachvollziehbar zu erklären.",
+          media: {
+            kind: "image",
+            ratio: "16/9",
+            alt: "Sichtbare Eingaben & Formeln",
+          },
         },
         {
           headline: "Board-taugliche Diagramme",
           benefit: "Szenarien abteilungsübergreifend teilen",
           body: "Teams vergleichen TAM-Szenarien und exportieren Diagramme mit einheitlichen Fußnoten, sodass dieselben Zahlen in jedem Review gleich gelesen werden.",
+          media: {
+            kind: "image",
+            ratio: "16/9",
+            alt: "Board-taugliche Diagramme",
+          },
         },
         {
           headline: "Ein zusammenhängendes System",
           benefit: "upgraden, ohne neu anzufangen",
           body: "Ich habe TAM, SAM und Customer Fit als ein System statt als drei Werkzeuge gestaltet. Kostenlos und bezahlt teilen dieselbe Struktur, sodass ein Upgrade Tiefe hinzufügt, statt zurück an den Anfang zu schicken.",
+          media: {
+            kind: "image",
+            ratio: "16/9",
+            alt: "Ein zusammenhängendes System",
+          },
         },
       ],
     },
@@ -192,10 +223,6 @@ export const entry: CaseStudyEntry = {
           body: "Customer Fit sollte weiter wachsen — mit einem Ideal Customer Profile und einer „Clone Your Customer“-Funktion als nächstem Schritt auf der Roadmap.",
         },
       ],
-    },
-    closing: {
-      line: "Und die Teams des TAM Calculator berechneten ihre Märkte fortan ohne eine einzige kaputte Tabelle.",
-      signOff: "fin.",
     },
   },
 };

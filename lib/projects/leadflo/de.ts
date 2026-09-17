@@ -114,11 +114,6 @@ export const entry: CaseStudyEntry = {
         "Datensätze waren doppelt. Kennzahlen stimmten nicht immer überein. Und eine einfache Kundenfrage zu beantworten konnte bedeuten, auf jemanden aus einem anderen Modul zu warten.",
         "Der Ablauf ließ BDRs das System verwalten, statt sich auf die Kampagne zu konzentrieren.",
       ],
-      media: {
-        kind: "image",
-        ratio: "16/9",
-        alt: "Die fünf Tools, zwischen denen BDRs wechselten",
-      },
     },
     goals: {
       label: "Ziele + Nordstern",
@@ -141,11 +136,6 @@ export const entry: CaseStudyEntry = {
           body: "Ein Designsystem und eine Produktgrundlage schaffen, die künftige Funktionen tragen, ohne bei null anzufangen.",
         },
       ],
-      media: {
-        kind: "image",
-        ratio: "16/9",
-        alt: "Die Ziele und der Nordstern im Überblick",
-      },
     },
     process: {
       label: "Prozess + zentrale Erkenntnisse",
@@ -193,6 +183,7 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "16/9",
+        src: "/leadflo-workspace.webp",
         alt: "Der vereinte LeadFlo-Arbeitsbereich",
       },
     },
@@ -211,6 +202,7 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
+            src: "/leadflo-object-model.webp",
             alt: "Das gemeinsame Objektmodell",
           },
         },
@@ -226,8 +218,38 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
+            src: "/leadflo-design-system.webp",
             alt: "Das Designsystem",
           },
+        },
+      ],
+    },
+    gallery: {
+      label: "Quer durch den Arbeitsbereich",
+      items: [
+        {
+          kind: "image",
+          ratio: "16/9",
+          src: "/leadflo-clients.webp",
+          alt: "Client Management",
+        },
+        {
+          kind: "image",
+          ratio: "16/9",
+          src: "/leadflo-leads.webp",
+          alt: "Die Lead-Datenbank",
+        },
+        {
+          kind: "image",
+          ratio: "16/9",
+          src: "/leadflo-accounts.webp",
+          alt: "Account-Insights in RightLeads",
+        },
+        {
+          kind: "image",
+          ratio: "16/9",
+          src: "/leadflo-gift-cards.webp",
+          alt: "Gift-Card-Überblick",
         },
       ],
     },

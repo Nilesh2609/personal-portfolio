@@ -9,7 +9,7 @@ export const entry: CaseStudyEntry = {
     oneLiner:
       "I redesigned a local hotel's website and booking journey that consistently delivered NPS >50.",
     highlight: "NPS >50",
-    tags: ["Modernization", "Founding Designer", "Live"],
+    tags: ["Modernization", "Digital Representation", "Live"],
     cover: "/cover-hotel-rennschuh.webp",
     viewed: true,
   },
@@ -22,7 +22,7 @@ export const entry: CaseStudyEntry = {
       tags: [
         "9 months",
         "Modernization",
-        "Founding Designer",
+        "Digital Representation",
         "Booking Journey",
         "Visual Design",
       ],
@@ -126,6 +126,7 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "16/9",
+        src: "/hotel-rennschuh-old-site.webp",
         alt: "The hotel's website before the redesign",
       },
     },
@@ -157,7 +158,8 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "16/9",
-        alt: "The goals and north star mapped out",
+        src: "/hotel-rennschuh-guest-segments.webp",
+        alt: "Guest segments from an early design review",
       },
     },
     process: {
@@ -190,6 +192,7 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "16/9",
+        src: "/hotel-rennschuh-new-site.webp",
         alt: "The redesigned website and booking journey",
       },
     },
@@ -207,6 +210,7 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
+            src: "/hotel-rennschuh-navigation.webp",
             alt: "The new navigation model",
           },
         },
@@ -221,6 +225,7 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
+            src: "/hotel-rennschuh-visual-language.webp",
             alt: "The new visual language",
           },
         },
@@ -235,6 +240,7 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
+            src: "/hotel-rennschuh-booking-journey.webp",
             alt: "The redesigned booking journey",
           },
         },

@@ -7,6 +7,7 @@ import { VerticalRule } from "@/components/ink/vertical-rule";
 import { Reveal } from "@/components/case-study/reveal";
 import { MediaPlate } from "@/components/case-study/media-plate";
 import { Reflections } from "@/components/case-study/reflections";
+import { Gallery } from "@/components/case-study/gallery";
 import {
   BODY,
   BlockTitle,
@@ -287,6 +288,15 @@ export function CaseStudyTemplateBody({
             </Reveal>
           ))}
         </section>
+      )}
+
+      {page.gallery && (
+        <Reveal id={SECTION_IDS.gallery}>
+          <section className="flex flex-col gap-7">
+            <SectionHeading label={page.gallery.label} weight="medium" brush />
+            <Gallery items={page.gallery.items} />
+          </section>
+        </Reveal>
       )}
 
       {page.outcomes && (

@@ -109,6 +109,8 @@ export interface CaseStudyTemplate {
   };
   /** Each dive is stamped with its place in the run — 1/3, 2/3, 3/3. */
   deepDives?: { label: string; items: DeepDive[] };
+  /** Screens that show the work without each needing its own argument. */
+  gallery?: { label: string; items: Media[] };
   outcomes?: {
     label: string;
     heading: string;
@@ -151,6 +153,7 @@ export const SECTION_IDS = {
   solution: "solution",
   branding: "branding",
   deepDives: "deep-dives",
+  gallery: "gallery",
   reflections: "reflections",
   nextSteps: "next-steps",
   idea: "idea",
@@ -183,6 +186,7 @@ export function getContents(page: CaseStudyTemplate): ContentsEntry[] {
     { id: SECTION_IDS.solution, label: page.solution?.label },
     { id: SECTION_IDS.branding, label: page.branding?.label },
     { id: SECTION_IDS.deepDives, label: page.deepDives?.label },
+    { id: SECTION_IDS.gallery, label: page.gallery?.label },
     { id: SECTION_IDS.outcome, label: page.outcomes?.label },
     { id: SECTION_IDS.reflections, label: page.reflections?.label },
     { id: SECTION_IDS.nextSteps, label: page.nextSteps?.label },

@@ -129,11 +129,6 @@ export const entry: CaseStudyEntry = {
           body: "The free TAM experience and the paid SAM and Customer Fit capabilities needed to feel like parts of the same product, rather than separate tools.",
         },
       ],
-      media: {
-        kind: "image",
-        ratio: "16/9",
-        alt: "The spreadsheets teams used to size markets",
-      },
     },
     goals: {
       label: "Goals + North Star",
@@ -160,11 +155,6 @@ export const entry: CaseStudyEntry = {
           body: "Help teams compare scenarios and export board-ready charts with consistent footnotes.",
         },
       ],
-      media: {
-        kind: "image",
-        ratio: "16/9",
-        alt: "The goals and north star mapped out",
-      },
     },
     process: {
       label: "Process + Key Insights",
@@ -213,7 +203,8 @@ export const entry: CaseStudyEntry = {
       ],
       media: {
         kind: "image",
-        ratio: "16/9",
+        ratio: "4/3",
+        src: "/tam-calculator-inputs.webp",
         alt: "The TAM Calculator interface",
       },
     },
@@ -231,7 +222,8 @@ export const entry: CaseStudyEntry = {
           ],
           media: {
             kind: "image",
-            ratio: "16/9",
+            ratio: "4/3",
+            src: "/tam-calculator-compare.webp",
             alt: "Visible inputs and formulas",
           },
         },
@@ -246,7 +238,8 @@ export const entry: CaseStudyEntry = {
           ],
           media: {
             kind: "image",
-            ratio: "16/9",
+            ratio: "4/3",
+            src: "/tam-calculator-dashboard.webp",
             alt: "The calculator's information architecture",
           },
         },
@@ -260,7 +253,8 @@ export const entry: CaseStudyEntry = {
           ],
           media: {
             kind: "image",
-            ratio: "16/9",
+            ratio: "4/3",
+            src: "/tam-calculator-clone.webp",
             alt: "TAM, SAM and Customer Fit as one system",
           },
         },
@@ -273,11 +267,35 @@ export const entry: CaseStudyEntry = {
             "The system helped standardize components, improve visual consistency, and make it easier to design and develop new features.",
             "It also gave the team a shared foundation for translating the experience into a maintainable product.",
           ],
-          media: {
-            kind: "image",
-            ratio: "16/9",
-            alt: "The design system",
-          },
+        },
+      ],
+    },
+    gallery: {
+      label: "Across the tool",
+      items: [
+        {
+          kind: "image",
+          ratio: "4/3",
+          src: "/tam-calculator-sam.webp",
+          alt: "Serviceable Available Market inputs",
+        },
+        {
+          kind: "image",
+          ratio: "4/3",
+          src: "/tam-calculator-upload.webp",
+          alt: "Uploading a customer list",
+        },
+        {
+          kind: "image",
+          ratio: "4/3",
+          src: "/tam-calculator-file-status.webp",
+          alt: "File status after processing",
+        },
+        {
+          kind: "image",
+          ratio: "4/3",
+          src: "/tam-calculator-add-filter.webp",
+          alt: "Starting a new comparison",
         },
       ],
     },

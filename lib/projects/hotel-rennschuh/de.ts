@@ -9,7 +9,7 @@ export const entry: CaseStudyEntry = {
     oneLiner:
       "Ich habe Website und Buchungsstrecke eines lokalen Hotels neu gestaltet — dauerhaft mit einem NPS über 50.",
     highlight: "NPS über 50",
-    tags: ["Modernisierung", "Founding Designer", "Live"],
+    tags: ["Modernisierung", "Digitale Präsenz", "Live"],
     cover: "/cover-hotel-rennschuh.webp",
     viewed: true,
   },
@@ -22,7 +22,7 @@ export const entry: CaseStudyEntry = {
       tags: [
         "9 Monate",
         "Modernisierung",
-        "Founding Designer",
+        "Digitale Präsenz",
         "Buchungsstrecke",
         "Visual Design",
       ],
@@ -126,6 +126,7 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "16/9",
+        src: "/hotel-rennschuh-old-site.webp",
         alt: "Die Website des Hotels vor dem Redesign",
       },
     },
@@ -157,7 +158,8 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "16/9",
-        alt: "Die Ziele und der Nordstern im Überblick",
+        src: "/hotel-rennschuh-guest-segments.webp",
+        alt: "Gästesegmente aus einem frühen Design-Review",
       },
     },
     process: {
@@ -190,6 +192,7 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "16/9",
+        src: "/hotel-rennschuh-new-site.webp",
         alt: "Die neu gestaltete Website und Buchungsstrecke",
       },
     },
@@ -207,6 +210,7 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
+            src: "/hotel-rennschuh-navigation.webp",
             alt: "Das neue Navigationsmodell",
           },
         },
@@ -221,6 +225,7 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
+            src: "/hotel-rennschuh-visual-language.webp",
             alt: "Die neue Bildsprache",
           },
         },
@@ -235,6 +240,7 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
+            src: "/hotel-rennschuh-booking-journey.webp",
             alt: "Die neu gestaltete Buchungsstrecke",
           },
         },

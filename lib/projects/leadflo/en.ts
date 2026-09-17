@@ -114,11 +114,6 @@ export const entry: CaseStudyEntry = {
         "Records were duplicated. Metrics did not always match. And answering a simple client question could mean waiting for someone from another module.",
         "The workflow made BDRs manage the system instead of focusing on the campaign.",
       ],
-      media: {
-        kind: "image",
-        ratio: "16/9",
-        alt: "The five tools BDRs moved between",
-      },
     },
     goals: {
       label: "Goals + North Star",
@@ -141,11 +136,6 @@ export const entry: CaseStudyEntry = {
           body: "Create a design system and product foundation that could support future features without starting from scratch.",
         },
       ],
-      media: {
-        kind: "image",
-        ratio: "16/9",
-        alt: "The goals and north star mapped out",
-      },
     },
     process: {
       label: "Process + Key Insights",
@@ -192,6 +182,7 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "16/9",
+        src: "/leadflo-workspace.webp",
         alt: "The unified LeadFlo workspace",
       },
     },
@@ -210,6 +201,7 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
+            src: "/leadflo-object-model.webp",
             alt: "The shared object model",
           },
         },
@@ -225,8 +217,38 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
+            src: "/leadflo-design-system.webp",
             alt: "The design system",
           },
+        },
+      ],
+    },
+    gallery: {
+      label: "Across the workspace",
+      items: [
+        {
+          kind: "image",
+          ratio: "16/9",
+          src: "/leadflo-clients.webp",
+          alt: "Client management",
+        },
+        {
+          kind: "image",
+          ratio: "16/9",
+          src: "/leadflo-leads.webp",
+          alt: "The lead database",
+        },
+        {
+          kind: "image",
+          ratio: "16/9",
+          src: "/leadflo-accounts.webp",
+          alt: "Account insights in RightLeads",
+        },
+        {
+          kind: "image",
+          ratio: "16/9",
+          src: "/leadflo-gift-cards.webp",
+          alt: "Gift card overview",
         },
       ],
     },

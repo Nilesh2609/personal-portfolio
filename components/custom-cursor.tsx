@@ -32,10 +32,13 @@ export function CustomCursor({
   const enabled = useMediaQuery(CUSTOM_CURSOR.hoverQuery);
   const reduced = useMediaQuery(CUSTOM_CURSOR.reducedMotionQuery);
   const pathname = usePathname();
+  const quiet = CUSTOM_CURSOR.quietPaths.test(pathname);
+  const quietRef = useRef(quiet);
 
   useEffect(() => {
+    quietRef.current = quiet;
     refreshRef.current?.();
-  }, [pathname]);
+  }, [pathname, quiet]);
 
   useEffect(() => {
     const cursor = cursorRef.current;
@@ -155,6 +158,7 @@ export function CustomCursor({
 
     /** A cursor left still over nothing labelled turns up a strip of its own. */
     function rest() {
+      if (quietRef.current) return;
       const under = document.elementFromPoint(pointer.x, pointer.y);
       if (!seen || hovered || under?.closest(textFieldSelector)) return;
       resting = true;
@@ -180,7 +184,8 @@ export function CustomCursor({
         words!.style.opacity = "1";
       }
       unfurl(next);
-      if (!reduced) lingerTimer = window.setTimeout(linger, longHoverMs);
+      if (!reduced && !quietRef.current)
+        lingerTimer = window.setTimeout(linger, longHoverMs);
     }
 
     function onMove(event: PointerEvent) {

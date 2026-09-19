@@ -6,7 +6,6 @@ import { Seal } from "@/components/ink/seal";
 import { BrushRule } from "@/components/ink/brush-rule";
 import {
   PAPER_SHADOW,
-  REVEAL_STAGGER_MS,
   TAG_SEPARATOR,
 } from "@/lib/constants";
 import { Reveal } from "@/components/case-study/reveal";
@@ -159,8 +158,8 @@ export function SplitSection({
 export function LeadInBlocks({ items }: { items: LeadInBlock[] }) {
   return (
     <div className="flex max-w-[62ch] flex-col gap-5">
-      {items.map((item, i) => (
-        <Reveal key={item.lead} delay={i * REVEAL_STAGGER_MS}>
+      {items.map((item) => (
+        <Reveal key={item.lead}>
           <p className={BODY}>
             <span className="text-ink font-bold">{item.lead}</span>
             {" — "}
@@ -253,10 +252,9 @@ export function MarkedColumns({
         COLUMNS[Math.min(items.length, COLUMNS.length) - 1],
       )}
     >
-      {items.map((item, i) => (
+      {items.map((item) => (
         <Reveal
           key={item.lead}
-          delay={i * REVEAL_STAGGER_MS}
           className="flex flex-col gap-4"
         >
           {item.mark && <Seal size={26} rotate={-5} label={item.mark} />}
@@ -280,10 +278,9 @@ export function LeadInColumns({ items }: { items: Insight[] }) {
         COLUMNS[Math.min(items.length, COLUMNS.length) - 1],
       )}
     >
-      {items.map((item, i) => (
+      {items.map((item) => (
         <Reveal
           key={item.lead}
-          delay={i * REVEAL_STAGGER_MS}
           className="flex flex-col gap-1.5"
         >
           <p className="text-ink m-0 text-base leading-[1.5] font-bold text-pretty">

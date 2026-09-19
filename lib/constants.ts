@@ -108,6 +108,8 @@ export const CUSTOM_CURSOR = {
   crossfadeMs: 180,
   /** A pointer left this still over nothing labelled turns up the strip on its own. */
   idleMs: 6000,
+  /** Pages given over to reading: hover labels stay, the idle and long-hover notes keep quiet. */
+  quietPaths: /^\/(?:[a-z]{2}\/)?work\//,
   /** Fields that keep the native caret; the drawn cursor hides over them. */
   textFieldSelector:
     'input:not([type="checkbox"], [type="radio"], [type="button"], [type="submit"], [type="range"], [type="color"], [type="file"]), textarea, [contenteditable="true"]',

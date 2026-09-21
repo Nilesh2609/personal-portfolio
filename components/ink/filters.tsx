@@ -1,3 +1,21 @@
+/**
+ * Every brush edge, torn plate and rough bracket on the site comes from here.
+ * `feTurbulence` generates Perlin noise per pixel, so the cost is driven by the
+ * area a filter covers, not by how many elements use it — on the phone home
+ * page the site was rasterising 14.9 megapixels of noise for a 3 megapixel
+ * screen. Two things keep that down, neither of which changes the drawing:
+ *
+ * `colorInterpolationFilters="sRGB"` — SVG filters default to linearRGB, which
+ * converts every pixel into linear space and back again. These filters displace
+ * and mask rather than blend colour, so the conversion buys nothing.
+ *
+ * Tight filter regions — a region is the box the noise is generated across, and
+ * it only has to clear the displacement, which is `scale / 2` pixels. Anything
+ * beyond that is noise generated and thrown away: `brktRoughText` displaces by
+ * 1.2px, so 10% of the smallest element that uses it is already three times the
+ * margin it needs. **If you raise a `scale`, widen that filter's region to
+ * match**, or the edge will be clipped flat.
+ */
 export function InkFilters() {
   return (
     <svg
@@ -7,7 +25,14 @@ export function InkFilters() {
       className="pointer-events-none absolute opacity-0"
     >
       <defs>
-        <filter id="fray" x="-30%" y="-12%" width="160%" height="124%">
+        <filter
+          colorInterpolationFilters="sRGB"
+          id="fray"
+          x="-30%"
+          y="-12%"
+          width="160%"
+          height="124%"
+        >
           <feTurbulence
             type="fractalNoise"
             baseFrequency="0.045 0.7"
@@ -23,7 +48,14 @@ export function InkFilters() {
             yChannelSelector="G"
           />
         </filter>
-        <filter id="frayFine" x="-40%" y="-40%" width="180%" height="180%">
+        <filter
+          colorInterpolationFilters="sRGB"
+          id="frayFine"
+          x="-40%"
+          y="-40%"
+          width="180%"
+          height="180%"
+        >
           <feTurbulence
             type="fractalNoise"
             baseFrequency="0.14 0.9"
@@ -39,7 +71,14 @@ export function InkFilters() {
             yChannelSelector="G"
           />
         </filter>
-        <filter id="frayVert" x="-80%" y="-6%" width="260%" height="112%">
+        <filter
+          colorInterpolationFilters="sRGB"
+          id="frayVert"
+          x="-80%"
+          y="-6%"
+          width="260%"
+          height="112%"
+        >
           <feTurbulence
             type="fractalNoise"
             baseFrequency="0.05 0.9"
@@ -55,7 +94,14 @@ export function InkFilters() {
             yChannelSelector="G"
           />
         </filter>
-        <filter id="frayVertDry" x="-90%" y="-8%" width="280%" height="116%">
+        <filter
+          colorInterpolationFilters="sRGB"
+          id="frayVertDry"
+          x="-90%"
+          y="-8%"
+          width="280%"
+          height="116%"
+        >
           <feTurbulence
             type="fractalNoise"
             baseFrequency="0.09 1.4"
@@ -71,7 +117,14 @@ export function InkFilters() {
             yChannelSelector="G"
           />
         </filter>
-        <filter id="tornPlate" x="-8%" y="-8%" width="116%" height="116%">
+        <filter
+          colorInterpolationFilters="sRGB"
+          id="tornPlate"
+          x="-4%"
+          y="-4%"
+          width="108%"
+          height="108%"
+        >
           <feTurbulence
             type="fractalNoise"
             baseFrequency="0.015"
@@ -89,7 +142,14 @@ export function InkFilters() {
           />
           <feComposite in="SourceGraphic" in2="tpEdge" operator="in" />
         </filter>
-        <filter id="sheetEdge" x="-8%" y="-8%" width="116%" height="116%">
+        <filter
+          colorInterpolationFilters="sRGB"
+          id="sheetEdge"
+          x="-8%"
+          y="-8%"
+          width="116%"
+          height="116%"
+        >
           <feTurbulence
             type="fractalNoise"
             baseFrequency="0.015"
@@ -121,6 +181,7 @@ export function InkFilters() {
           />
         </filter>
         <filter
+          colorInterpolationFilters="sRGB"
           id="sheetEdgeSmall"
           x="-12%"
           y="-18%"
@@ -157,7 +218,14 @@ export function InkFilters() {
             yChannelSelector="G"
           />
         </filter>
-        <filter id="brktRough" x="-60%" y="-40%" width="220%" height="180%">
+        <filter
+          colorInterpolationFilters="sRGB"
+          id="brktRough"
+          x="-60%"
+          y="-40%"
+          width="220%"
+          height="180%"
+        >
           <feTurbulence
             type="fractalNoise"
             baseFrequency="0.05 0.55"
@@ -173,7 +241,14 @@ export function InkFilters() {
             yChannelSelector="G"
           />
         </filter>
-        <filter id="ibEdge" x="-60%" y="-40%" width="220%" height="180%">
+        <filter
+          colorInterpolationFilters="sRGB"
+          id="ibEdge"
+          x="-60%"
+          y="-40%"
+          width="220%"
+          height="180%"
+        >
           <feTurbulence
             type="fractalNoise"
             baseFrequency="0.05 0.55"
@@ -189,7 +264,14 @@ export function InkFilters() {
             yChannelSelector="G"
           />
         </filter>
-        <filter id="ibEdgeWorn" x="-65%" y="-45%" width="230%" height="190%">
+        <filter
+          colorInterpolationFilters="sRGB"
+          id="ibEdgeWorn"
+          x="-65%"
+          y="-45%"
+          width="230%"
+          height="190%"
+        >
           <feTurbulence
             type="fractalNoise"
             baseFrequency="0.06 0.6"
@@ -205,7 +287,14 @@ export function InkFilters() {
             yChannelSelector="G"
           />
         </filter>
-        <filter id="brktRoughText" x="-40%" y="-40%" width="180%" height="180%">
+        <filter
+          colorInterpolationFilters="sRGB"
+          id="brktRoughText"
+          x="-10%"
+          y="-10%"
+          width="120%"
+          height="120%"
+        >
           <feTurbulence
             type="fractalNoise"
             baseFrequency="0.05 0.5"
@@ -221,7 +310,14 @@ export function InkFilters() {
             yChannelSelector="G"
           />
         </filter>
-        <filter id="sgInkRough" x="-20%" y="-25%" width="140%" height="150%">
+        <filter
+          colorInterpolationFilters="sRGB"
+          id="sgInkRough"
+          x="-20%"
+          y="-25%"
+          width="140%"
+          height="150%"
+        >
           <feTurbulence
             type="fractalNoise"
             baseFrequency="0.02 0.15"
@@ -276,11 +372,12 @@ export function InkFilters() {
           />
         </clipPath>
         <filter
+          colorInterpolationFilters="sRGB"
           id="brktRoughSmall"
-          x="-40%"
-          y="-40%"
-          width="180%"
-          height="180%"
+          x="-8%"
+          y="-8%"
+          width="116%"
+          height="116%"
         >
           <feTurbulence
             type="fractalNoise"
@@ -297,7 +394,14 @@ export function InkFilters() {
             yChannelSelector="G"
           />
         </filter>
-        <filter id="quoteInkRough" x="-12%" y="-20%" width="126%" height="142%">
+        <filter
+          colorInterpolationFilters="sRGB"
+          id="quoteInkRough"
+          x="-12%"
+          y="-20%"
+          width="126%"
+          height="142%"
+        >
           <feTurbulence
             type="fractalNoise"
             baseFrequency="0.02 0.14"

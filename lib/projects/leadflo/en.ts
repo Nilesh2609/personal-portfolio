@@ -89,7 +89,7 @@ export const entry: CaseStudyEntry = {
           figure: "400+",
           label: "Enterprise users",
           caption:
-            "Internal staff across sales and analysis working in the redesigned workspace.",
+            "Sales and business teams inside the company, working in these tools day to day.",
         },
       ],
     },

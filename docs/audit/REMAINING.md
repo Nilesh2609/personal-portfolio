@@ -1,6 +1,6 @@
 # What's left
 
-**58 fixed · 10 closed by your decision · 20 open — and no P0s left.** As of 21 September 2026, branch `fix/launch-blockers`, open as PR #2.
+**59 fixed · 10 closed by your decision · 19 open — no P0s and no P1s left.** As of 21 September 2026 — shipped, live in production.
 
 Sorted by *what unblocks it*, not by severity — because a third of what's "open" is either your decision already made, or waiting on you.
 
@@ -72,12 +72,11 @@ batch; the suite has since grown to 22 pages and 88 viewport combinations, still
 
 ---
 
-## E. Needs a design call from you — 2
+## E. Needs a design call from you — 1
 
 | ID | What |
 |---|---|
-| **D-1** | `/about` blocks the main thread for **2.2 s** in script evaluation — the favourites grid. Splitting or deferring it changes how that section loads. |
-| **L-3** | 12 copyrighted book covers, film posters and album covers on About. Germany has no broad fair use. Verify with a lawyer, or replace with typographic cards in your ink style. |
+| **L-3** | 12 copyrighted book covers, film posters and album covers on About. Germany has no broad fair use. Verify with a lawyer, or replace with typographic cards in your ink style. *(The 14 Creative Commons photographs alongside them are now credited at `/credits` — that half is settled.)* |
 
 ---
 
@@ -125,12 +124,23 @@ Consistency sweeps and small a11y items. None would embarrass you; all are worth
 
 ## Suggested order
 
-Nothing is blocking launch any more. What is left is quality, not risk.
+**The site is live.** Shipped 21 Sep 2026: Convex deployed to production,
+`POSTCARD_MODERATION` on, PR #2 merged, Vercel green. No P0s and no P1s remain.
 
-1. **Ship it** — the four steps in section A, in that order.
-2. **Section E** — the three remaining design calls. **D-1** (`/about` blocking 2.2 s in script evaluation) is now the biggest single item left.
-3. **Section G** — polish, first week after launch.
-4. **A-16 follow-up, in the other repo** — repoint nileshai's résumé URL so both surfaces serve the same CV.
+Still yours, and the only live claim on the site not yet backed:
+
+1. **Accept the data processing agreement** in Vercel, Convex, Google AI Studio and Groq. `/privacy` states that transfers rest on those terms; that becomes true when you accept them.
+2. **Check your Gemini API tier** — on the free tier Google may retain or review prompts.
+
+Then, in order of what it is worth:
+
+3. **L-3** — the 12 copyrighted covers on About. The only open item with real-world risk, and it needs a lawyer or a design decision rather than code.
+4. **Section G** — polish, at whatever pace suits.
+5. **A-16 follow-up, in the other repo** — repoint nileshai's résumé URL so both surfaces serve the same CV.
+
+**D-1 is closed without a code change.** Its premise was stale and its prescription wrong: TBT on `/about` was 2,021 ms when the audit ran and is 557 ms live now, fixed as a side effect of D-2 and D-5. A control arm with the favourites grid **removed entirely** moved nothing (score 78 → 78), so the "heavy client component" it blamed costs approximately zero — the 224 KB chunk dominating bootup is `react-dom`.
+
+Measuring it did turn up something real: 14 Creative Commons photographs whose attributions were written but never rendered. Both CC families require attribution, so they are now listed at `/credits`, derived from the favourites data so they cannot drift.
 
 **D-2 and D-5 are done.** Together they took the mobile performance score from a median of 71 to 80, Speed Index from 3.8 s to 2.9 s, and rasterisation from 2,245 ms to 1,127 ms, with the drawing unchanged and CLS still 0. **D-2** cut TBT 30% by sizing filter regions to their displacement and skipping the linearRGB round-trip. **D-5** subset the brush face from 58 KB to 17 KB and collapsed the shipped font payload from 105 files / 1.70 MB to 13 / 0.25 MB.
 
@@ -138,6 +148,6 @@ Two things the audit got wrong, corrected in those rows: the 58 KB font was **Ne
 
 **If you add copy with an unusual character, run `node scripts/subset-brush-font.mjs`.** A glyph missing from the subset does not raise an error; the heading quietly falls back to `cursive`.
 
-One further step is available and deliberately not taken: One further step is available and deliberately not taken: dropping `tornPlate` from 3 noise octaves to 2 would save roughly another 145 ms of rasterisation, but it measurably changes the torn edge on every card. That is your aesthetic call, not mine; say the word and it is a one-character change.
+One further step is available and deliberately not taken: dropping `tornPlate` from 3 noise octaves to 2 would save roughly another 145 ms of rasterisation, but it measurably changes the torn edge on every card. That is your aesthetic call, not mine; say the word and it is a one-character change.
 
 **L-2** is worth one line of context now: `visited-work` is disclosed in the privacy policy, but disclosure is not consent, and under a strict reading of §25 TDDDG a comfort feature stored on someone's device wants consent. It never leaves the browser and identifies nobody, so the practical risk is very low — but it is a judgement call you have now made knowingly rather than by accident.

@@ -11,6 +11,7 @@ import {
   EXPLORE_PATHS,
   YEAR_TOKEN,
   PRIVACY_PATH,
+  CREDITS_PATH,
 } from "@/lib/constants";
 import { localePath } from "@/lib/i18n";
 import { getDictionary, getLocale } from "@/app/[lang]/dictionaries";
@@ -178,6 +179,14 @@ export async function Footer() {
               className="hover:text-seal underline decoration-dotted underline-offset-4 transition-colors"
             >
               {dict.legal.privacy}
+            </Link>
+            {" · "}
+            <Link
+              href={localePath(locale, CREDITS_PATH)}
+              data-cursor-label={dict.cursor.credits}
+              className="hover:text-seal underline decoration-dotted underline-offset-4 transition-colors"
+            >
+              {dict.legal.credits}
             </Link>
           </span>
         </div>

@@ -286,6 +286,14 @@ export const dictionary: Dictionary = {
   },
 
   legal: {
+    credits: "Bildnachweise",
+    creditsPage: {
+      title: { text: "Bildnachweise", width: 168, viewBoxWidth: 274 },
+      intro:
+        "Einige Fotografien auf der Seite Über mich stammen von anderen und stehen unter einer Creative-Commons-Lizenz. Die Lizenz verlangt, die Urheberin oder den Urheber zu nennen — hier sind sie.",
+      heading: "Fotografien",
+      note: "Alles andere auf dieser Seite — die Texte, die Zeichnungen, der Code — ist von mir.",
+    },
     privacy: "Datenschutz",
     updated: "Zuletzt geändert · {date}",
   },

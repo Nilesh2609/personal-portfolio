@@ -1,18 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import {
-  Newsreader,
-  Nunito_Sans,
-  DM_Mono,
-  Nanum_Brush_Script,
-} from "next/font/google";
+import { Newsreader, Nunito_Sans, DM_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "../globals.css";
 import { SITE_NAME, SITE_URL } from "@/lib/constants";
-import {
-  LOCALES,
-  OG_LOCALE,
-  localeAlternates,
-  localePath,
-} from "@/lib/i18n";
+import { LOCALES, OG_LOCALE, localeAlternates, localePath } from "@/lib/i18n";
 import { InkFilters } from "@/components/ink/filters";
 import { Footer } from "@/components/footer";
 import { WipBanner } from "@/components/wip-banner";
@@ -37,10 +28,19 @@ const dmMono = DM_Mono({
   weight: ["400", "500"],
 });
 
-const brush = Nanum_Brush_Script({
+/**
+ * Self-hosted subset rather than the Google loader: the full Latin cut of this
+ * Korean-capable face is 58 KB, and the site draws a known, finite set of
+ * characters in it. Regenerate with scripts/subset-brush-font.mjs after adding
+ * copy with a character the subset does not carry - the charset it was built
+ * from is app/fonts/charset.txt.
+ */
+const brush = localFont({
+  src: "../fonts/nanum-brush-script-subset.woff2",
   variable: "--font-brush-face",
-  subsets: ["latin"],
-  weight: ["400"],
+  weight: "400",
+  style: "normal",
+  display: "swap",
 });
 
 export function generateStaticParams() {

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { headers } from "next/headers";
-import { DM_Mono, Nanum_Brush_Script } from "next/font/google";
+import { DM_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { SITE_NAME, SOCIAL_LINKS } from "@/lib/constants";
 import { DEFAULT_LOCALE, LOCALES, type Locale } from "@/lib/i18n";
@@ -14,10 +15,12 @@ import { DEFAULT_LOCALE, LOCALES, type Locale } from "@/lib/i18n";
  * where the full locale context is available.
  */
 
-const brush = Nanum_Brush_Script({
+const brush = localFont({
+  src: "./fonts/nanum-brush-script-subset.woff2",
   variable: "--font-brush-face",
-  subsets: ["latin"],
-  weight: ["400"],
+  weight: "400",
+  style: "normal",
+  display: "swap",
 });
 
 const dmMono = DM_Mono({
@@ -58,7 +61,11 @@ async function requestedLocale(): Promise<Locale> {
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = copy[await requestedLocale()];
-  return { title: t.title, description: t.description, robots: { index: false } };
+  return {
+    title: t.title,
+    description: t.description,
+    robots: { index: false },
+  };
 }
 
 export default async function GlobalNotFound() {
@@ -67,7 +74,10 @@ export default async function GlobalNotFound() {
   const home = locale === DEFAULT_LOCALE ? "/" : `/${locale}`;
 
   return (
-    <html lang={locale} className={`${brush.variable} ${dmMono.variable} h-full`}>
+    <html
+      lang={locale}
+      className={`${brush.variable} ${dmMono.variable} h-full`}
+    >
       <body className="bg-canvas text-ink flex min-h-full flex-col items-center justify-center gap-5 px-8 py-40 text-center antialiased">
         <h1
           className="text-seal m-0 leading-none font-normal"

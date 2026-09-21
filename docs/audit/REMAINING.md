@@ -1,6 +1,6 @@
 # What's left
 
-**57 fixed · 10 closed by your decision · 21 open — and no P0s left.** As of 21 September 2026, branch `fix/launch-blockers`, open as PR #2.
+**58 fixed · 10 closed by your decision · 20 open — and no P0s left.** As of 21 September 2026, branch `fix/launch-blockers`, open as PR #2.
 
 Sorted by *what unblocks it*, not by severity — because a third of what's "open" is either your decision already made, or waiting on you.
 
@@ -72,12 +72,11 @@ batch; the suite has since grown to 22 pages and 88 viewport combinations, still
 
 ---
 
-## E. Needs a design call from you — 3
+## E. Needs a design call from you — 2
 
 | ID | What |
 |---|---|
 | **D-1** | `/about` blocks the main thread for **2.2 s** in script evaluation — the favourites grid. Splitting or deferring it changes how that section loads. |
-| **D-5** | ~181 KB of font on the critical path; the brush face alone is 58 KB. Subsetting to the characters actually drawn would cut it by roughly an order of magnitude. |
 | **L-3** | 12 copyrighted book covers, film posters and album covers on About. Germany has no broad fair use. Verify with a lawyer, or replace with typographic cards in your ink style. |
 
 ---
@@ -133,6 +132,12 @@ Nothing is blocking launch any more. What is left is quality, not risk.
 3. **Section G** — polish, first week after launch.
 4. **A-16 follow-up, in the other repo** — repoint nileshai's résumé URL so both surfaces serve the same CV.
 
-**D-2 is done** — TBT down 30% with the look intact. One further step is available and deliberately not taken: dropping `tornPlate` from 3 noise octaves to 2 would save roughly another 145 ms of rasterisation, but it measurably changes the torn edge on every card. That is your aesthetic call, not mine; say the word and it is a one-character change.
+**D-2 and D-5 are done.** Together they took the mobile performance score from a median of 71 to 80, Speed Index from 3.8 s to 2.9 s, and rasterisation from 2,245 ms to 1,127 ms, with the drawing unchanged and CLS still 0. **D-2** cut TBT 30% by sizing filter regions to their displacement and skipping the linearRGB round-trip. **D-5** subset the brush face from 58 KB to 17 KB and collapsed the shipped font payload from 105 files / 1.70 MB to 13 / 0.25 MB.
+
+Two things the audit got wrong, corrected in those rows: the 58 KB font was **Newsreader**, not the brush face, and trimming weights would not have helped because both it and Nunito Sans are variable fonts. Newsreader and DM Mono **cannot** be subset — they render postcard messages and chatbot replies, which are arbitrary text. The brush face was the only safe candidate.
+
+**If you add copy with an unusual character, run `node scripts/subset-brush-font.mjs`.** A glyph missing from the subset does not raise an error; the heading quietly falls back to `cursive`.
+
+One further step is available and deliberately not taken: One further step is available and deliberately not taken: dropping `tornPlate` from 3 noise octaves to 2 would save roughly another 145 ms of rasterisation, but it measurably changes the torn edge on every card. That is your aesthetic call, not mine; say the word and it is a one-character change.
 
 **L-2** is worth one line of context now: `visited-work` is disclosed in the privacy policy, but disclosure is not consent, and under a strict reading of §25 TDDDG a comfort feature stored on someone's device wants consent. It never leaves the browser and identifies nobody, so the practical risk is very low — but it is a judgement call you have now made knowingly rather than by accident.

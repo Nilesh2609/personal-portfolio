@@ -56,6 +56,7 @@ export const cursor = {
   /** One per copyright part. "Ja, wirklich" is German on purpose, in both languages. */
   copyright: ["Still going", "Not really", "Mostly", "Ja, wirklich"],
   privacy: "What I collect",
+  credits: "Whose photo is whose",
   name: "That's me",
   stillHere: "Still here?",
   idle: "You found the paper",

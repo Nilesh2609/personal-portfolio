@@ -24,6 +24,8 @@ export const POSTCARDS_PATH = "/postcards";
 
 export const PRIVACY_PATH = "/privacy";
 
+export const CREDITS_PATH = "/credits";
+
 /** Shown on the privacy page. Bump it whenever that page's wording changes. */
 export const LEGAL_UPDATED = "2026-09-20";
 

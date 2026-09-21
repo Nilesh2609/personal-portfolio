@@ -281,6 +281,14 @@ export const dictionary = {
   },
 
   legal: {
+    credits: "Credits",
+    creditsPage: {
+      title: { text: "Credits", width: 92, viewBoxWidth: 150 },
+      intro:
+        "A few of the photographs on the About page are other people’s work, used under a Creative Commons licence. The licence asks for the photographer to be named, so here they are.",
+      heading: "Photographs",
+      note: "Everything else on this site — the writing, the drawings, the code — is mine.",
+    },
     privacy: "Privacy",
     updated: "Last updated · {date}",
   },

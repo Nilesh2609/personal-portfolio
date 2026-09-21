@@ -17,8 +17,7 @@ export const entry: CaseStudyEntry = {
     slug: "hotel-rennschuh",
     overviewLabel: "Überblick",
     hero: {
-      headline:
-        "Lokale Unternehmen durch bessere digitale Erlebnisse stärken",
+      headline: "Lokale Unternehmen durch bessere digitale Erlebnisse stärken",
       tags: [
         "9 Monate",
         "Modernisierung",
@@ -101,7 +100,8 @@ export const entry: CaseStudyEntry = {
     },
     context: {
       label: "Kontext",
-      heading: "Das Hotel Rennschuh hatte mehr zu bieten, als seine Website zeigte.",
+      heading:
+        "Das Hotel Rennschuh hatte mehr zu bieten, als seine Website zeigte.",
       emphasis: ["mehr zu bieten"],
       body: [
         "Das Hotel in Göttingen empfängt Geschäfts- wie Freizeitreisende. Neben über 100 Zimmern hat es auch Tagungsräume zu füllen.",
@@ -119,10 +119,11 @@ export const entry: CaseStudyEntry = {
       ],
       painPoints: [
         "Das visuelle Erlebnis passte nicht mehr zu einem 4-Sterne-Hotel.",
-        "Die Buchungsstrecke erzeugte unnötige kognitive Last.",
+        "Die Buchungsstrecke erzeugte unnötige kognitive Belastung.",
         "Der Weg zur Buchung spiegelte nicht die unterschiedlichen Prioritäten wider, die Gäste mitbringen.",
       ],
-      after: "Vor Ort bot das Hotel ein stärkeres Erlebnis, als es online vermittelte.",
+      after:
+        "Vor Ort bot das Hotel ein stärkeres Erlebnis, als es online vermittelte.",
       media: {
         kind: "image",
         ratio: "16/9",
@@ -131,7 +132,7 @@ export const entry: CaseStudyEntry = {
       },
     },
     goals: {
-      label: "Ziele + Nordstern",
+      label: "Ziele + Leitstern",
       heading: "Die Buchungsstrecke daran ausrichten, wie Gäste entscheiden.",
       emphasis: ["wie Gäste entscheiden"],
       body: [
@@ -164,8 +165,9 @@ export const entry: CaseStudyEntry = {
     },
     process: {
       label: "Prozess + zentrale Erkenntnisse",
-      heading: "Erst den Markt verstehen. Dann genauer auf die Menschen schauen.",
-      emphasis: ["den Markt","die Menschen"],
+      heading:
+        "Erst den Markt verstehen. Dann genauer auf die Menschen schauen.",
+      emphasis: ["den Markt", "die Menschen"],
       body: [
         "Ich habe mit lokaler Marktrecherche und einer Gap-Analyse begonnen und die eigenen Daten des Hotels genutzt, um zu verstehen, wo sein digitales Erlebnis zurückblieb.",
         "Danach habe ich Contextual-Inquiry-Sessions mit Hotelmanagern geführt, um die verschiedenen Gäste zu verstehen, die sie betreuen, und was jede Persona braucht, bevor sie bucht.",
@@ -183,8 +185,9 @@ export const entry: CaseStudyEntry = {
     },
     solution: {
       label: "Lösung",
-      heading: "Eine Website, die Gästen hilft, das Wichtige zu finden und mit Zuversicht zu buchen.",
-      emphasis: ["das Wichtige zu finden","mit Zuversicht zu buchen"],
+      heading:
+        "Eine Website, die Gästen hilft, das Wichtige zu finden und sicher zu buchen.",
+      emphasis: ["das Wichtige zu finden", "sicher zu buchen"],
       body: [
         "Ich habe Website und Buchungsstrecke auf Basis der eigenen Daten des Hotels, lokaler Marktrecherche und der Bedürfnisse der Gäste neu gestaltet.",
         "Das Ergebnis: ein klareres Navigationsmodell, eine stimmigere Bildsprache und ein Buchungserlebnis, das Gäste vom Erkunden des Hotels bis zur Wahl ihres Aufenthalts führt.",

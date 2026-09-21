@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { SiteShell } from "@/components/site-shell";
 import { BracketLink } from "@/components/ink/bracket-link";
 import { Signpost } from "@/components/case-study/signpost";
-import { POSTCARDS_PATH } from "@/lib/constants";
+import { POSTCARDS_PATH, SITE_NAME } from "@/lib/constants";
 import {
   caseStudySlugs,
   getCaseStudy,
@@ -24,7 +24,12 @@ import {
 } from "@/components/case-study/side-project";
 import { CaseStudyRail } from "@/components/case-study/rail";
 import { RecordVisit } from "@/components/case-study/record-visit";
-import { localePath } from "@/lib/i18n";
+import {
+  OG_LOCALE,
+  localeAlternates,
+  localePath,
+  localeUrl,
+} from "@/lib/i18n";
 import { getDictionary, getLocale } from "../../dictionaries";
 
 export function generateStaticParams() {
@@ -38,11 +43,33 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const [{ slug }, locale] = await Promise.all([params, getLocale()]);
-  const template = getCaseStudyTemplate(locale, slug);
-  if (template) return { title: template.hero?.headline };
   const caseStudy = getCaseStudy(locale, slug);
-  if (!caseStudy) return {};
-  return { title: caseStudy.title, description: caseStudy.oneLiner };
+  const template = getCaseStudyTemplate(locale, slug);
+  if (!caseStudy && !template) return {};
+
+  // The headline is the better title; the card's one-liner is the better summary.
+  const title = template?.hero?.headline ?? caseStudy!.title;
+  const description = caseStudy?.oneLiner ?? "";
+  const path = `/work/${slug}`;
+
+  return {
+    title,
+    description,
+    alternates: localeAlternates(locale, path),
+    openGraph: {
+      type: "article",
+      title: `${title} — ${SITE_NAME}`,
+      description,
+      url: localeUrl(locale, path),
+      locale: OG_LOCALE[locale],
+      siteName: SITE_NAME,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${title} — ${SITE_NAME}`,
+      description,
+    },
+  };
 }
 
 export default async function CaseStudyPage({

@@ -1,0 +1,33 @@
+--- XSS in message: <img src=x onerror=alert(1)> ---
+{"error":"rejected"}
+HTTP 400
+
+--- XSS in city: <script>alert(1)</script> ---
+{"error":"rejected"}
+HTTP 400
+
+--- XSS in name ---
+{"error":"rejected"}
+HTTP 400
+
+--- XSS in signature (breakout attempt) ---
+{"error":"bad-signature"}
+HTTP 400
+
+--- VALID minimal card (expect Convex-down failure) ---
+{"error":"rejected"}
+HTTP 400
+
+--- CHUNKED body-size bypass (no content-length) ---
+{"error":"rejected"}
+HTTP 400
+
+--- explicit 20KB body with content-length ---
+
+HTTP 408
+too-large"}
+HTTP 413
+--- CHUNKED >8000 bytes, no content-length ---
+{"error":"rejected"}
+HTTP 400
+

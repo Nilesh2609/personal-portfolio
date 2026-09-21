@@ -183,6 +183,8 @@ export function SideProjectBody({
       </div>
 
       <Reveal id={SECTION_IDS.overview}>
+        {/* The cluster's own heading: its plates carry the visible titles. */}
+        <h2 className="sr-only">{labels.overview}</h2>
         <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-2">
           {page.summary ? (
             <>

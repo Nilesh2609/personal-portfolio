@@ -25,9 +25,11 @@ export const entry: SideProjectEntry = {
     skills: ["Cursor", "Convex", "Clerk", "Perplexity", "Vercel"],
     details: [{ label: "status", value: "Live" }],
     idea: {
-      heading: "A birthday party is a multi-week project nobody scheduled.",
+      heading:
+        "A birthday party is a multi-week project and gets tough for parents to handle.",
+      emphasis: ["multi-week project"],
       body: [
-        "Pinterest boards, WhatsApp RSVPs, vendor calls, a shopping list living in three places. Parents make fifty decisions before the cake is even ordered and still forget something. PartyPop takes a budget and a theme and gives back a plan you can actually act on — real local options, researched, not a mood board.",
+        "Pinterest boards, WhatsApp RSVPs, vendor calls, a shopping list and many key decisions living scattered. Parents make fifty decisions before the cake is even ordered and still forget something. PartyPop takes a budget and a theme and gives back a plan you can actually act on: real local options, researched, not a mood board.",
       ],
     },
     why: {
@@ -35,7 +37,7 @@ export const entry: SideProjectEntry = {
         "I'd never taken anything past a prototype. This one just had to get live.",
       emphasis: ["get live"],
       body: [
-        "I kept stalling on what to build, so I stopped choosing. Ideabrowser handed me a validated problem in an afternoon and I spent the time on the building instead. No users, no launch plan, no roadmap — the whole goal was to finish something.",
+        "I kept stalling on what to build, so I stopped choosing. Ideabrowser handed me a validated problem in an afternoon and I spent the time on the building instead. No users, no launch plan, no roadmap. The goal was to finish something.",
       ],
     },
     steps: [

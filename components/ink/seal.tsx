@@ -14,7 +14,10 @@ export function Seal({
   return (
     <svg
       viewBox="0 0 44 44"
-      aria-hidden="true"
+      /* Unlabelled seals are pure decoration; a labelled one carries the only copy of that text. */
+      aria-hidden={label ? undefined : "true"}
+      role={label ? "img" : undefined}
+      aria-label={label}
       className={className}
       style={{
         display: "block",

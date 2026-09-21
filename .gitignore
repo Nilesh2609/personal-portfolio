@@ -51,3 +51,10 @@ next-env.d.ts
 # figma cover exports (converted to webp in public/)
 design/covers/*
 !design/covers/README.md
+
+# Audit artefacts. The written reports are worth keeping in git; the raw captures
+# are ~196 MB of screenshots, Lighthouse runs and axe dumps that git never forgets.
+docs/audit/screenshots/
+docs/audit/lighthouse/
+docs/audit/raw/axe/
+docs/audit/raw/*.json

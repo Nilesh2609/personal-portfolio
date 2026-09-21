@@ -1,16 +1,31 @@
 export const SITE_NAME = "Nilesh Suvarna";
 
+/**
+ * Every canonical, hreflang, sitemap entry and social preview URL is built from
+ * this. Set NEXT_PUBLIC_SITE_URL in Vercel when the custom domain is live —
+ * that one change repoints the whole site, so no URL is hard-coded anywhere.
+ */
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  "https://personal-portfolio-delta-eight-74.vercel.app"
+).replace(/\/$/, "");
+
 export const SOCIAL_LINKS = {
   email: "work.with.nileshsuvarna@gmail.com",
   linkedin: "https://www.linkedin.com/in/nilesh-suvarna/",
   resume:
-    "https://docs.google.com/document/d/1f7O_lPE4H_WWewNV0y0-saXPUUGzFUj5s2rgRUdEj4c/edit?usp=sharing",
+    "https://docs.google.com/document/d/1f7O_lPE4H_WWewNV0y0-saXPUUGzFUj5s2rgRUdEj4c/preview",
 } as const;
 
 /** Links to other sites always open in a new tab, so the portfolio stays open behind them. */
 export const EXTERNAL_HREF = /^https?:\/\//;
 
 export const POSTCARDS_PATH = "/postcards";
+
+export const PRIVACY_PATH = "/privacy";
+
+/** Shown on the privacy page. Bump it whenever that page's wording changes. */
+export const LEGAL_UPDATED = "2026-09-20";
 
 export const EXPLORE_PATHS = [
   "/#work",
@@ -123,7 +138,13 @@ export const CUSTOM_CURSOR = {
   lerp: 0.15,
   easing: "cubic-bezier(0.2, 0.9, 0.25, 1)",
   /** One quick motion: the strip shows at once and opens out of the ball as it swells away; the words land as it flattens. */
-  open: { stripMs: 640, fadeMs: 320, ballMs: 390, wordsMs: 280, wordsDelayMs: 320 },
+  open: {
+    stripMs: 640,
+    fadeMs: 320,
+    ballMs: 390,
+    wordsMs: 280,
+    wordsDelayMs: 320,
+  },
   /** Folds back quicker still, fading only at the end, as the ball returns. */
   close: { stripMs: 130, fadeMs: 60, ballMs: 80, ballDelayMs: 50, wordsMs: 40 },
   /** How far the strip is tipped while still crumpled into the ball. */
@@ -131,3 +152,9 @@ export const CUSTOM_CURSOR = {
   /** The ball loosens and swells a little as it opens. */
   ballOpenScale: 1.35,
 } as const;
+
+/** Replaced with the current year wherever it appears in footer copy. */
+export const YEAR_TOKEN = "{year}";
+
+/** Replaced with the date the chatbot's knowledge base last changed. */
+export const DATE_TOKEN = "{date}";

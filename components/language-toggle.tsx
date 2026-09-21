@@ -42,7 +42,11 @@ function Arm({
         transition: "transform 260ms cubic-bezier(.22,.68,.14,1)",
       }}
     >
-      <path filter="url(#brktRough)" fill="var(--color-seal)" d={ARM} />
+      <path
+        filter="url(#brktRough)"
+        fill="var(--ink-mark, var(--color-seal))"
+        d={ARM}
+      />
     </svg>
   );
 }
@@ -94,7 +98,7 @@ export function LanguageToggle({
                   "inline-block w-px flex-none",
                   compact ? "h-[11px]" : "h-[13px]",
                 )}
-                style={{ background: "rgba(156,142,126,.75)" }}
+                style={{ background: "var(--color-taupe)" }}
               />
             )}
             <Link
@@ -106,10 +110,17 @@ export function LanguageToggle({
               onMouseEnter={() => setHot(code)}
               onMouseLeave={() => setHot((v) => (v === code ? null : v))}
               className={cn(
-                "text-seal inline-flex items-center font-mono tracking-[.14em] uppercase transition-opacity",
+                "text-seal inline-flex items-center py-0.5 font-mono tracking-[.14em] uppercase",
                 compact ? "gap-1 text-[10px]" : "gap-1.5 text-[11px]",
               )}
-              style={{ opacity: selected ? 1 : 0.6 }}
+              /* Fading the unselected locale dropped it to 2.6:1, so it steps back in colour instead. */
+              style={
+                selected
+                  ? undefined
+                  : ({
+                      "--ink-mark": "var(--color-taupe-text)",
+                    } as React.CSSProperties)
+              }
             >
               <Arm shift={hot === code} flip={false} compact={compact} />
               <BrushHeading

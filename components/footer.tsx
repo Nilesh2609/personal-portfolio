@@ -1,4 +1,5 @@
 import { Fragment } from "react";
+import Link from "next/link";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { BracketLink } from "@/components/ink/bracket-link";
 import { LocalClock } from "@/components/local-clock";
@@ -8,6 +9,8 @@ import {
   CLOCKS,
   CUSTOM_CURSOR,
   EXPLORE_PATHS,
+  YEAR_TOKEN,
+  PRIVACY_PATH,
 } from "@/lib/constants";
 import { localePath } from "@/lib/i18n";
 import { getDictionary, getLocale } from "@/app/[lang]/dictionaries";
@@ -26,7 +29,10 @@ export async function Footer() {
       mark: dict.contactMarks.email,
       href: `mailto:${SOCIAL_LINKS.email}`,
       cursorLabel: dict.cursor.contact.email,
-      cursorEgg: { kind: CUSTOM_CURSOR.eggs.email, label: dict.cursor.eggs.email },
+      cursorEgg: {
+        kind: CUSTOM_CURSOR.eggs.email,
+        label: dict.cursor.eggs.email,
+      },
     },
     {
       label: dict.contact.linkedin,
@@ -39,7 +45,10 @@ export async function Footer() {
       mark: dict.contactMarks.resume,
       href: SOCIAL_LINKS.resume,
       cursorLabel: dict.cursor.contact.resume,
-      cursorEgg: { kind: CUSTOM_CURSOR.eggs.resume, label: dict.cursor.eggs.resume },
+      cursorEgg: {
+        kind: CUSTOM_CURSOR.eggs.resume,
+        label: dict.cursor.eggs.resume,
+      },
     },
   ];
 
@@ -154,9 +163,22 @@ export async function Footer() {
             {dict.footer.copyright.map((part, i) => (
               <Fragment key={part}>
                 {i > 0 && " · "}
-                <span data-cursor-label={dict.cursor.copyright[i]}>{part}</span>
+                <span data-cursor-label={dict.cursor.copyright[i]}>
+                  {/* The year comes from the clock, so it never goes stale in January. */}
+                  {part.replace(YEAR_TOKEN, String(new Date().getFullYear()))}
+                </span>
               </Fragment>
             ))}
+            {" · "}
+            {/* Set apart as a link, because this is the one part of the strip
+                somebody may actually be looking for. */}
+            <Link
+              href={localePath(locale, PRIVACY_PATH)}
+              data-cursor-label={dict.cursor.privacy}
+              className="hover:text-seal underline decoration-dotted underline-offset-4 transition-colors"
+            >
+              {dict.legal.privacy}
+            </Link>
           </span>
         </div>
       </div>

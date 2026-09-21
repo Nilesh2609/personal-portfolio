@@ -1,0 +1,68 @@
+--- GET /api/chat ---
+
+HTTP 405
+
+--- PUT /api/chat ---
+
+HTTP 405
+
+--- DELETE /api/chat ---
+
+HTTP 405
+
+--- PATCH /api/chat ---
+
+HTTP 405
+
+--- POST empty body ---
+{"error":"bad_request"}
+HTTP 400
+
+--- POST {} ---
+{"error":"bad_request"}
+HTTP 400
+
+--- POST [] ---
+{"error":"bad_request"}
+HTTP 400
+
+--- POST null ---
+{"error":"bad_request"}
+HTTP 400
+
+--- POST "string" ---
+{"error":"bad_request"}
+HTTP 400
+
+--- POST messages:[] ---
+{"error":"bad_request"}
+HTTP 400
+
+--- POST empty content ---
+{"error":"bad_request"}
+HTTP 400
+
+--- POST non-string content ---
+{"error":"bad_request"}
+HTTP 400
+
+--- POST bad role ---
+{"error":"rate_limited"}
+HTTP 429
+
+--- POST last msg assistant ---
+{"error":"rate_limited"}
+HTTP 429
+
+--- POST wrong content-type ---
+{"error":"rate_limited"}
+HTTP 429
+
+--- POST no content-type ---
+{"error":"rate_limited"}
+HTTP 429
+
+--- POST malformed json ---
+{"error":"rate_limited"}
+HTTP 429
+

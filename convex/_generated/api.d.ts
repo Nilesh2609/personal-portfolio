@@ -8,7 +8,10 @@
  * @module
  */
 
+import type * as chat from "../chat.js";
+import type * as crons from "../crons.js";
 import type * as postcards from "../postcards.js";
+import type * as retention from "../retention.js";
 
 import type {
   ApiFromModules,
@@ -17,7 +20,10 @@ import type {
 } from "convex/server";
 
 declare const fullApi: ApiFromModules<{
+  chat: typeof chat;
+  crons: typeof crons;
   postcards: typeof postcards;
+  retention: typeof retention;
 }>;
 
 /**

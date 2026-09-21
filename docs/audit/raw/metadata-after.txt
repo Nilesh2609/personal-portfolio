@@ -1,0 +1,22 @@
+/                            en   1   1   1     1    1    Nilesh Suvarna
+/about                       en   1   1   1     1    1    About me — Nilesh Suvarna — Nilesh Suv
+/experiments                 en   1   1   1     1    0    Experiments — Nilesh Suvarna — Nilesh 
+/postcards                   en   1   1   1     1    0    Postcards — Nilesh Suvarna — Nilesh Su
+/journal                     en   1   1   1     1    0    Journal — Nilesh Suvarna — Nilesh Suva
+/chat                        en   1   1   1     1    0    Chat with bot — Nilesh Suvarna — Niles
+/work/hotel-rennschuh        en   1   1   1     1    0    Strengthening local businesses through bet
+/work/leadflo                en   1   1   1     1    0    Accelerating BDR workflows through a unifi
+/work/tam-calculator         en   1   1   1     1    0    Accelerating data discovery with an intera
+/work/nileshai               en   1   1   1     1    0    nileshai — Nilesh Suvarna
+/work/partypop               en   1   1   1     1    0    partypop — Nilesh Suvarna
+/de                          de   1   1   1     1    1    Nilesh Suvarna
+/de/about                    de   1   1   1     1    1    Über mich — Nilesh Suvarna — Nilesh S
+/de/experiments              de   1   1   1     1    0    Experimente — Nilesh Suvarna — Nilesh 
+/de/postcards                de   1   1   1     1    0    Postkarten — Nilesh Suvarna — Nilesh S
+/de/journal                  de   1   1   1     1    0    Journal — Nilesh Suvarna — Nilesh Suva
+/de/chat                     de   1   1   1     1    0    Mit Bot chatten — Nilesh Suvarna — Nil
+/de/work/hotel-rennschuh     de   1   1   1     1    0    Lokale Unternehmen durch bessere digitale 
+/de/work/leadflo             de   1   1   1     1    0    BDR-Workflows durch einen vereinten Kampag
+/de/work/tam-calculator      de   1   1   1     1    0    Datenrecherche mit einer interaktiven Rech
+/de/work/nileshai            de   1   1   1     1    0    nileshai — Nilesh Suvarna
+/de/work/partypop            de   1   1   1     1    0    partypop — Nilesh Suvarna

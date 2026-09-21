@@ -33,6 +33,8 @@ export function BrushHeading({
             typeof width === "number"
               ? `calc(${width}px * var(--brush-scale, 1))`
               : width,
+          /** The viewBox scales the drawing down rather than let it push the page wide. */
+          maxWidth: "100%",
           height: "auto",
           overflow: "visible",
         }}

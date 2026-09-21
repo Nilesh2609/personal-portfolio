@@ -97,6 +97,9 @@
   --border: rgba(28, 25, 23, 0.12);
   --input: rgba(28, 25, 23, 0.18);
   --ring: var(--color-seal);
+  /* The design is ink on paper at any OS setting; say so, or the browser
+     dark-styles scrollbars and unstyled form controls on a dark system. */
+  color-scheme: light;
 }
 
 /* A locale without the strip gives its height back. */
@@ -114,9 +117,31 @@
   }
   a:focus-visible,
   button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible,
   [tabindex]:focus-visible {
     outline: 2px solid var(--color-seal);
     outline-offset: 2px;
+  }
+  /* Off-screen until tabbed to, then a paper chip above the banner. */
+  .skip-link {
+    position: fixed;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 100;
+    translate: 0 -200%;
+    background: var(--color-paper);
+    color: var(--color-seal);
+    padding: 0.6rem 1rem;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    box-shadow: var(--shadow-paper, 0 2px 8px rgba(28, 25, 23, 0.18));
+  }
+  .skip-link:focus-visible {
+    translate: 0 0;
   }
   /* Nanum's x-height is a third of its size, so brush text read two steps
      smaller than its px value. Size it by x-height instead and firm up the

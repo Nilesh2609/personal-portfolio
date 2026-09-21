@@ -1,0 +1,41 @@
+### LIVE homepage
+HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Access-Control-Allow-Origin: *
+Age: 1974
+Cache-Control: public, max-age=0, must-revalidate
+Content-Disposition: inline
+Content-Length: 114192
+Content-Type: text/html; charset=utf-8
+Date: Sat, 19 Sep 2026 08:55:33 GMT
+Etag: "0d2690c394143422fef2b0942eb4fb2f"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+X-Matched-Path: /en
+X-Nextjs-Prerender: 1
+X-Nextjs-Stale-Time: 300
+X-Vercel-Cache: HIT
+X-Vercel-Id: fra1::nxjgg-1789808133947-98bd539ae9bd
+
+
+### LIVE case study
+HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Access-Control-Allow-Origin: *
+Age: 854
+Cache-Control: public, max-age=0, must-revalidate
+Content-Disposition: inline
+Content-Length: 193346
+Content-Type: text/html; charset=utf-8
+Date: Sat, 19 Sep 2026 08:55:34 GMT
+Etag: "17221eae932960bd591a3e6fb8b6aef2"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+X-Matched-Path: /en/work/hotel-rennschuh
+X-Nextjs-Prerender: 1
+X-Nextjs-Stale-Time: 300
+X-Vercel-Cache: HIT
+X-Vercel-Id: fra1::nwc9l-1789808134384-02f6f9dc2ecb
+

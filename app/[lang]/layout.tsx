@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import {
   Newsreader,
   Nunito_Sans,
@@ -6,13 +6,18 @@ import {
   Nanum_Brush_Script,
 } from "next/font/google";
 import "../globals.css";
-import { SITE_NAME } from "@/lib/constants";
-import { LOCALES } from "@/lib/i18n";
+import { SITE_NAME, SITE_URL } from "@/lib/constants";
+import {
+  LOCALES,
+  OG_LOCALE,
+  localeAlternates,
+  localePath,
+} from "@/lib/i18n";
 import { InkFilters } from "@/components/ink/filters";
 import { Footer } from "@/components/footer";
 import { WipBanner } from "@/components/wip-banner";
 import { CustomCursor } from "@/components/custom-cursor";
-import { getDictionary } from "./dictionaries";
+import { getDictionary, getLocale } from "./dictionaries";
 
 const newsreader = Newsreader({
   variable: "--font-newsreader",
@@ -43,9 +48,34 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = await getDictionary();
-  return { title: SITE_NAME, description: dict.tagline };
+  const [dict, locale] = await Promise.all([getDictionary(), getLocale()]);
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: { default: SITE_NAME, template: `%s — ${SITE_NAME}` },
+    description: dict.tagline,
+    applicationName: SITE_NAME,
+    authors: [{ name: SITE_NAME, url: SITE_URL }],
+    creator: SITE_NAME,
+    alternates: localeAlternates(locale, "/"),
+    openGraph: {
+      type: "website",
+      siteName: SITE_NAME,
+      locale: OG_LOCALE[locale],
+      url: SITE_URL + localePath(locale, "/"),
+      title: SITE_NAME,
+      description: dict.tagline,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: SITE_NAME,
+      description: dict.tagline,
+    },
+    // icons come from app/icon.svg and app/apple-icon.tsx, which carry their own hashed URLs.
+    manifest: "/manifest.webmanifest",
+  };
 }
+
+export const viewport: Viewport = { themeColor: "#ede5d8" };
 
 export default async function RootLayout({
   children,
@@ -58,6 +88,9 @@ export default async function RootLayout({
       className={`${newsreader.variable} ${nunito.variable} ${dmMono.variable} ${brush.variable} h-full antialiased`}
     >
       <body className="bg-canvas flex min-h-full flex-col">
+        <a href="#content" className="skip-link">
+          {dict.nav.skipToContent}
+        </a>
         <InkFilters />
         <WipBanner />
         {children}

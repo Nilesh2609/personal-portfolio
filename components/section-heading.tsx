@@ -15,15 +15,15 @@ export function SectionHeading({
 }) {
   return (
     <div className="flex items-center gap-3.5">
-      <span
+      <h2
         className={
           brush
-            ? "text-seal font-brush text-[24px] leading-none [filter:url(#brktRoughSmall)]"
-            : "text-taupe-text font-mono text-[11px] tracking-[.16em] uppercase"
+            ? "text-seal font-brush m-0 text-[24px] leading-none font-normal [filter:url(#brktRoughSmall)]"
+            : "text-taupe-text m-0 font-mono text-[11px] font-normal tracking-[.16em] uppercase"
         }
       >
         {label}
-      </span>
+      </h2>
       <span className="text-ink flex-1 leading-none">
         <BrushRule weight={weight} />
       </span>

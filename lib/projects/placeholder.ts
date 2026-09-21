@@ -2,7 +2,11 @@ import type { CaseStudyTemplate } from "@/lib/case-study-template";
 
 const P = "Placeholder:";
 
-/** Every section a case study can carry, filled with notes on what goes where. */
+/**
+ * Every section a case study can carry, filled with notes on what goes where.
+ * Copy from here when starting a case study. Deliberately not exported into
+ * `caseStudyTemplates` — routing it would publish `/work/placeholder`.
+ */
 export const placeholderTemplate: CaseStudyTemplate = {
   slug: "placeholder",
   hero: {

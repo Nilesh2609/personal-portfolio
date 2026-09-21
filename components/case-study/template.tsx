@@ -21,7 +21,7 @@ import {
   TitledBlocks,
 } from "@/components/case-study/primitives";
 import { BracketLink } from "@/components/ink/bracket-link";
-import { SECTION_IDS } from "@/lib/case-study-template";
+import { SECTION_IDS, getContents } from "@/lib/case-study-template";
 import type { CaseStudyTemplate } from "@/lib/case-study-template";
 
 const SIDE_MEDIA_SIZES = "(max-width: 640px) 100vw, 35vw";
@@ -45,6 +45,7 @@ export function CaseStudyTemplateBody({
   page: CaseStudyTemplate;
   linkCursorLabel?: string;
 }) {
+  const overviewLabel = getContents(page)[0]?.label;
   return (
     <>
       {page.hero && (
@@ -77,6 +78,8 @@ export function CaseStudyTemplateBody({
 
       {(page.product || page.details || page.summary) && (
         <Reveal id={SECTION_IDS.overview}>
+          {/* The cluster's own heading: its plates carry the visible titles. */}
+          <h2 className="sr-only">{overviewLabel}</h2>
           <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-2">
             {(page.product || page.details) && (
               <div className="flex flex-col gap-5">
@@ -115,7 +118,9 @@ export function CaseStudyTemplateBody({
       {page.metrics && (
         <Reveal id={SECTION_IDS.impact}>
           <Plate className="gap-7">
-            {page.metrics.label && <BlockTitle label={page.metrics.label} />}
+            {page.metrics.label && (
+              <BlockTitle label={page.metrics.label} as="h2" />
+            )}
             <div className="flex flex-col gap-9 sm:flex-row sm:gap-0">
               {page.metrics.items.map((metric, i) => (
                 <Fragment key={i}>

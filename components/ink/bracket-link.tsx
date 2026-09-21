@@ -97,7 +97,7 @@ export function BracketMark({
           viewBoxY={12}
           viewBoxHeight={40}
           strokeWidth={0}
-          className="inline-block overflow-visible leading-none"
+          className="inline-block min-w-0 overflow-visible leading-none"
         />
       ) : (
         <span className={labelClassName}>{label}</span>
@@ -169,6 +169,8 @@ export function BracketLink({
     />
   );
   const external = href !== undefined && EXTERNAL_HREF.test(href);
+  // A disabled link has no disabled attribute to lean on, so it stops being a link.
+  if (href && disabled) return <span {...shared}>{inner}</span>;
   return href ? (
     <Link
       href={href}

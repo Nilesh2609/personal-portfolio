@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, useState } from "react";
+import { Fragment, useRef, useState } from "react";
 import Image from "next/image";
 import { CARD_TILTS, PAPER_SHADOW } from "@/lib/constants";
 import { BrushHeading } from "@/components/ink/brush-heading";
@@ -27,6 +27,30 @@ export function Favourites({
   itemCursorLabels: string[];
 }) {
   const [selected, setSelected] = useState(0);
+  const tabs = useRef<(HTMLButtonElement | null)[]>([]);
+
+  /** Arrow keys move between tabs and select as they go, the usual tab behaviour. */
+  function onTabKey(event: React.KeyboardEvent, index: number) {
+    const last = categories.length - 1;
+    const next =
+      event.key === "ArrowRight"
+        ? index === last
+          ? 0
+          : index + 1
+        : event.key === "ArrowLeft"
+          ? index === 0
+            ? last
+            : index - 1
+          : event.key === "Home"
+            ? 0
+            : event.key === "End"
+              ? last
+              : -1;
+    if (next < 0) return;
+    event.preventDefault();
+    setSelected(next);
+    tabs.current[next]?.focus();
+  }
   const [hot, setHot] = useState(-1);
   const [plate, setPlate] = useState(-1);
 
@@ -54,7 +78,14 @@ export function Favourites({
                 <button
                   type="button"
                   role="tab"
+                  id={`favourites-tab-${i}`}
                   aria-selected={sel}
+                  aria-controls="favourites-panel"
+                  tabIndex={sel ? 0 : -1}
+                  ref={(node) => {
+                    tabs.current[i] = node;
+                  }}
+                  onKeyDown={(event) => onTabKey(event, i)}
                   data-cursor-label={tabCursorLabels[i]}
                   onClick={() => setSelected(i)}
                   onMouseEnter={() => setHot(i)}
@@ -81,7 +112,13 @@ export function Favourites({
         </div>
       </div>
 
-      <div className="grid grid-cols-2 gap-[26px] md:grid-cols-4">
+      <div
+        role="tabpanel"
+        id="favourites-panel"
+        aria-labelledby={`favourites-tab-${selected}`}
+        tabIndex={0}
+        className="grid grid-cols-2 gap-[26px] md:grid-cols-4"
+      >
         {groups[selected].map((fav, i) => (
           <div
             key={fav.title}

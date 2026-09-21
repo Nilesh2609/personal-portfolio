@@ -1,0 +1,182 @@
+===== http://localhost:3100/ =====
+<title>Nilesh Suvarna</title>
+<html lang="en"
+<meta name="description" content="Product designer who ships the whole thing."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=0
+BYTES=113485
+
+===== http://localhost:3100/about =====
+<title>About me — Nilesh Suvarna</title>
+<html lang="en"
+<meta name="description" content="I&#x27;ve built user-centred products across hospitality, B2B SaaS and e-commerce — 0→1 platforms, design systems, and the unglamorous internal tools people actually live in all day."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=1
+BYTES=118484
+
+===== http://localhost:3100/experiments =====
+<title>Experiments — Nilesh Suvarna</title>
+<html lang="en"
+<meta name="description" content="Things built with AI in an evening or two — smaller than a case study, shipped anyway."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=1
+BYTES=105632
+
+===== http://localhost:3100/postcards =====
+<title>Postcards — Nilesh Suvarna</title>
+<html lang="en"
+<meta name="description" content="Postcards from everyone who has passed through. Let the world know you were here — pick your city, sign it, and pin it to the wall."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=1
+BYTES=101661
+
+===== http://localhost:3100/journal =====
+<title>Journal — Nilesh Suvarna</title>
+<html lang="en"
+<meta name="description" content="Notes on process, half-formed opinions, and things worth writing down."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=1
+BYTES=99084
+
+===== http://localhost:3100/chat =====
+<title>Chat with bot — Nilesh Suvarna</title>
+<html lang="en"
+<meta name="description" content="Ask about the work, the process, or what I&#x27;m looking for next."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=2
+BYTES=107924
+
+===== http://localhost:3100/work/hotel-rennschuh =====
+<title>Strengthening local businesses through better digital experiences</title>
+<html lang="en"
+<meta name="description" content="Product designer who ships the whole thing."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=1
+BYTES=192648
+
+===== http://localhost:3100/work/leadflo =====
+<title>Accelerating BDR workflows through a unified campaign workspace</title>
+<html lang="en"
+<meta name="description" content="Product designer who ships the whole thing."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=1
+BYTES=192543
+
+===== http://localhost:3100/work/tam-calculator =====
+<title>Accelerating data discovery with an interactive calculator app</title>
+<html lang="en"
+<meta name="description" content="Product designer who ships the whole thing."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=1
+BYTES=217175
+
+===== http://localhost:3100/work/nileshai =====
+<title>nileshai</title>
+<html lang="en"
+<meta name="description" content="I built a terminal that answers questions about my work, tuning each answer to whoever is asking."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=1
+BYTES=123507
+
+===== http://localhost:3100/work/partypop =====
+<title>partypop</title>
+<html lang="en"
+<meta name="description" content="I built a party planner that turns 10 quick questions into a complete plan in under a minute."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=1
+BYTES=122609
+
+===== http://localhost:3100/de =====
+<title>Nilesh Suvarna</title>
+<html lang="de"
+<meta name="description" content="Produktdesigner, der die Sache auch zu Ende baut."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=0
+BYTES=115089
+
+===== http://localhost:3100/de/about =====
+<title>Über mich — Nilesh Suvarna</title>
+<html lang="de"
+<meta name="description" content="Ich habe nutzerzentrierte Produkte in Hotellerie, B2B-SaaS und E-Commerce gebaut — 0→1-Plattformen, Designsysteme und die unscheinbaren internen Werkzeuge, in denen Menschen den ganzen Tag arbeiten."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=1
+BYTES=120060
+
+===== http://localhost:3100/de/experiments =====
+<title>Experimente — Nilesh Suvarna</title>
+<html lang="de"
+<meta name="description" content="Dinge, die an ein, zwei Abenden mit KI entstanden sind — kleiner als eine Fallstudie, trotzdem veröffentlicht."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=1
+BYTES=107193
+
+===== http://localhost:3100/de/postcards =====
+<title>Postkarten — Nilesh Suvarna</title>
+<html lang="de"
+<meta name="description" content="Postkarten von allen, die hier vorbeigeschaut haben. Zeig der Welt, dass du hier warst — Stadt wählen, unterschreiben, an die Wand hängen."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+LDJSON_BLOCKS=0
+H1COUNT=1
+BYTES=103125
+
+===== http://localhost:3100/de/journal =====
+<title>Journal — Nilesh Suvarna</title>
+<html lang="de"
+<meta name="description" content="Notizen zum Prozess, halbfertige Meinungen und Dinge, die es wert sind, aufgeschrieben zu werden."
+<link rel="icon" href="/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/>
+===== http://localhost:3100/de/chat =====
+<title>Mit Bot chatten — Nilesh Suvarna</title>
+<html lang="de"
+<meta name="description" content="Frag mich zur Arbeit, zum Prozess oder danach, was als Nächstes kommt."
+OG=0  TW=0  CANON=0  ALT=0  LD=0
+H1COUNT=2  BYTES=109418
+
+===== http://localhost:3100/de/work/hotel-rennschuh =====
+<title>Lokale Unternehmen durch bessere digitale Erlebnisse stärken</title>
+<html lang="de"
+<meta name="description" content="Produktdesigner, der die Sache auch zu Ende baut."
+OG=0  TW=0  CANON=0  ALT=0  LD=0
+H1COUNT=1  BYTES=195283
+
+===== http://localhost:3100/de/work/leadflo =====
+<title>BDR-Workflows durch einen vereinten Kampagnen-Arbeitsbereich beschleunigen</title>
+<html lang="de"
+<meta name="description" content="Produktdesigner, der die Sache auch zu Ende baut."
+OG=0  TW=0  CANON=0  ALT=0  LD=0
+H1COUNT=1  BYTES=196354
+
+===== http://localhost:3100/de/work/tam-calculator =====
+<title>Datenrecherche mit einer interaktiven Rechner-App beschleunigen</title>
+<html lang="de"
+<meta name="description" content="Produktdesigner, der die Sache auch zu Ende baut."
+OG=0  TW=0  CANON=0  ALT=0  LD=0
+H1COUNT=1  BYTES=220016
+
+===== http://localhost:3100/de/work/nileshai =====
+<title>nileshai</title>
+<html lang="de"
+<meta name="description" content="Ich habe ein Terminal gebaut, das Fragen zu meiner Arbeit beantwortet und jede Antwort auf die fragende Person ausrichtet."
+OG=0  TW=0  CANON=0  ALT=0  LD=0
+H1COUNT=1  BYTES=125594
+
+===== http://localhost:3100/de/work/partypop =====
+<title>partypop</title>
+<html lang="de"
+<meta name="description" content="Ich habe einen Party-Planer gebaut, der aus 10 kurzen Fragen in unter einer Minute einen kompletten Plan macht."
+OG=0  TW=0  CANON=0  ALT=0  LD=0
+H1COUNT=1  BYTES=124086
+

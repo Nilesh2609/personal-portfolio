@@ -28,8 +28,10 @@ export function perfPath(w = CARD_W, h = CARD_H, r = PERF_R, step = PERF_STEP) {
   const ny = Math.round(h / step);
   const px = w / nx;
   const py = h / ny;
-  const fx = (px - r * 2) / 2;
-  const fy = (py - r * 2) / 2;
+  /** Two decimals is finer than a device pixel here, and keeps the path short. */
+  const n = (value: number) => +value.toFixed(2);
+  const fx = n((px - r * 2) / 2);
+  const fy = n((py - r * 2) / 2);
   const bite = (dx: number, dy: number) => ` a ${r} ${r} 0 0 0 ${dx} ${dy}`;
   let d = "M 0 0";
   for (let i = 0; i < nx; i++)
@@ -44,6 +46,24 @@ export function perfPath(w = CARD_W, h = CARD_H, r = PERF_R, step = PERF_STEP) {
 }
 
 export const PERF = perfPath();
+
+/** Every card is punched the same, so the page carries one copy and each card points at it. */
+const PERF_ID = "pc-perf";
+
+export function CardGeometryDefs() {
+  return (
+    <svg
+      width="0"
+      height="0"
+      aria-hidden="true"
+      className="pointer-events-none absolute"
+    >
+      <defs>
+        <path id={PERF_ID} d={PERF} />
+      </defs>
+    </svg>
+  );
+}
 
 /** Ring between the punched edge and the frame rule, as one even-odd path. */
 const BAND_RING =
@@ -66,7 +86,7 @@ export function CardDefs({
   return (
     <defs>
       <clipPath id={clip}>
-        <path d={PERF} />
+        <use href={`#${PERF_ID}`} />
       </clipPath>
 
       <filter id={`${id}-grain`} x="0" y="0" width="100%" height="100%">

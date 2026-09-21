@@ -23,22 +23,6 @@ export function InkFilters() {
             yChannelSelector="G"
           />
         </filter>
-        <filter id="frayDry" x="-30%" y="-12%" width="160%" height="124%">
-          <feTurbulence
-            type="fractalNoise"
-            baseFrequency="0.09 1.1"
-            numOctaves="4"
-            seed="21"
-            result="n"
-          />
-          <feDisplacementMap
-            in="SourceGraphic"
-            in2="n"
-            scale="8"
-            xChannelSelector="R"
-            yChannelSelector="G"
-          />
-        </filter>
         <filter id="frayFine" x="-40%" y="-40%" width="180%" height="180%">
           <feTurbulence
             type="fractalNoise"

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import { SiteShell } from "@/components/site-shell";
 import { PageTitle } from "@/components/page-title";
 import { ExperimentCard } from "@/components/experiment-card";
@@ -7,11 +8,13 @@ import { localePath } from "@/lib/i18n";
 import { getDictionary, getLocale } from "../dictionaries";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = await getDictionary();
-  return {
-    title: `${dict.experiments.title.text} — Nilesh Suvarna`,
+  const [dict, locale] = await Promise.all([getDictionary(), getLocale()]);
+  return pageMetadata({
+    locale,
+    path: "/experiments",
+    title: dict.experiments.title.text,
     description: dict.experiments.intro,
-  };
+  });
 }
 
 export default async function Experiments() {

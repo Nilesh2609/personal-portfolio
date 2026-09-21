@@ -13,15 +13,10 @@ import {
   isSignaturePath,
 } from "@/lib/postcards";
 import type { PaperId } from "@/lib/postcards";
+import { clientIp } from "@/lib/client-ip";
 
 /** Refuse anything oversized before it is even parsed. */
 const MAX_BODY_BYTES = 8000;
-
-function clientIp(req: Request) {
-  const forwarded = req.headers.get("x-forwarded-for");
-  const ip = forwarded?.split(",")[0].trim() || req.headers.get("x-real-ip");
-  return ip || "unknown";
-}
 
 function str(value: unknown) {
   return typeof value === "string" ? value.trim() : null;

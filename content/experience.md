@@ -13,9 +13,8 @@ conference facilities.
 - Turned market research, gap analysis, booking data, and hotel business goals into
   a new navigation model — consistently achieving NPS scores above 50
 - Coordinated with business owners, developers, and hotel staff to define
-  clear requirements, accelerating project delivery by 20%
-- Educated hotel owners and staff on UX and conversion tactics, driving a
-  36% increase in online bookings
+  clear requirements
+- Educated hotel owners and staff on UX and conversion tactics
 - Extended this work into a master's thesis: "A Meta Analysis of Website
   Tracking Tools — Evaluating Functionality, User Experience and GDPR
   Compliance"
@@ -30,16 +29,15 @@ B2B demand-generation and data provider platform for global enterprise
 and SaaS clients.
 
 ### Key Contributions
-- Led 0→1 design of a B2B SaaS platform used by 400+ enterprise users,
-  cutting task completion time by 50% and speeding data discovery by 35%
-- Defined end-to-end flows, requirements, and success metrics across 5+
-  internal SaaS tools aligned to shared product and sales KPIs
+- Led 0→1 design of a B2B SaaS workspace used by 400+ enterprise users,
+  consolidating five disconnected tools into one
+- Defined end-to-end flows, requirements, and success metrics across the
+  five internal SaaS tools, aligned to shared product and sales KPIs
 - Built and maintained a 100+ component design system inspired by Shopify
-  Polaris, IBM Carbon, and Untitled UI — reducing design-to-dev handoff
-  time by 30%
-- Ran cross-functional design sprints using Miro, resulting in a 30%
-  reduction in developer rework through early-stage alignment
-- Participated in 25+ designer interviews as a technical expert
+  Polaris, IBM Carbon, and Untitled UI
+- Ran cross-functional design sprints using Miro to align on requirements
+  before build
+- Participated in designer interviews as a technical expert
 - Mentored junior designers and led design reviews and critiques
 
 ---
@@ -52,8 +50,7 @@ Digital marketing and web design agency serving advertising and
 e-commerce brands.
 
 ### Key Contributions
-- Supported senior designers on multi-client campaigns, achieving a 30%
-  faster design approval rate
+- Supported senior designers on multi-client campaigns
 - Contributed to user flows and interaction concepts during early product
   ideation phases
 

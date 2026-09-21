@@ -1,6 +1,8 @@
 import { SplashScreen } from "@/components/splash-screen";
 import { SiteShell } from "@/components/site-shell";
 import { CaseCard } from "@/components/case-card";
+import { ProfilePanel } from "@/components/profile-panel";
+import { PersonSchema } from "@/components/person-schema";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { LanguageSwitch } from "@/components/language-switch";
 import { LocalClock } from "@/components/local-clock";
@@ -18,7 +20,8 @@ export default async function Home() {
   return (
     <>
       <SplashScreen tagline={dict.profile.role} />
-      <SiteShell currentIndex={0}>
+      <PersonSchema jobTitle={dict.profile.role} description={dict.tagline} />
+      <SiteShell currentIndex={0} profileAsHeading>
         <div className="hidden items-center gap-4 px-0.5 pt-1.5 md:flex">
           <LocalClock
             label={CLOCKS[0].label}
@@ -30,6 +33,11 @@ export default async function Home() {
             <BrushRule weight="heavy" />
           </span>
           <LanguageSwitch />
+        </div>
+
+        {/* The desktop sidebar carries this; on a phone it is hidden, so the page states who this is first. */}
+        <div className="md:hidden">
+          <ProfilePanel compact asHeading />
         </div>
 
         <div

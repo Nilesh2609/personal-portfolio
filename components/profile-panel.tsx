@@ -8,7 +8,19 @@ import { WEEKEND_LABEL_FN } from "@/lib/cursor-labels";
 import { localePath } from "@/lib/i18n";
 import { getDictionary, getLocale } from "@/app/[lang]/dictionaries";
 
-export async function ProfilePanel() {
+export async function ProfilePanel({
+  /** The phone version above the work grid: the intro drops, so the work stays close. */
+  compact = false,
+  /**
+   * Set on the one instance that is visible at this width — the home page has no
+   * page title, so the name is its h1. Hidden instances are out of the a11y tree,
+   * which is why the phone block and the desktop sidebar can each claim it.
+   */
+  asHeading = false,
+}: {
+  compact?: boolean;
+  asHeading?: boolean;
+} = {}) {
   const [dict, locale] = await Promise.all([getDictionary(), getLocale()]);
   const contacts = [
     {
@@ -36,23 +48,35 @@ export async function ProfilePanel() {
   return (
     <div className="flex flex-col gap-4 px-1 pt-0.5">
       <div className="flex flex-col gap-[5px]">
-        <Link
-          href={localePath(locale, "/")}
-          className="flex items-center gap-2.5"
-          aria-label={`${SITE_NAME} — ${dict.nav.homeLabel}`}
-          data-cursor-label={dict.cursor.name}
-        >
-          <SignatureMark id="side" height={26} />
-          <NameMark width={188} />
-        </Link>
+        {asHeading ? (
+          <h1
+            className="m-0 flex items-center gap-2.5"
+            data-cursor-label={dict.cursor.name}
+          >
+            <SignatureMark id={compact ? "compact" : "side"} height={compact ? 24 : 26} />
+            <NameMark width={compact ? 168 : 188} />
+          </h1>
+        ) : (
+          <Link
+            href={localePath(locale, "/")}
+            className="flex items-center gap-2.5"
+            aria-label={`${SITE_NAME} — ${dict.nav.homeLabel}`}
+            data-cursor-label={dict.cursor.name}
+          >
+            <SignatureMark id="side" height={26} />
+            <NameMark width={188} />
+          </Link>
+        )}
         <span className="text-taupe-text font-mono text-[11px] tracking-[.16em] uppercase">
           {dict.profile.role}
         </span>
       </div>
-      <p className="text-ink-soft m-0 text-[15px] leading-[1.58] text-pretty">
-        {dict.profile.intro}
-      </p>
-      <span className="text-[14px] italic" style={{ color: "#6f6459" }}>
+      {!compact && (
+        <p className="text-ink-soft m-0 text-[15px] leading-[1.58] text-pretty">
+          {dict.profile.intro}
+        </p>
+      )}
+      <span className="text-taupe-text text-[14px] italic">
         <span data-cursor-label={dict.cursor.previously}>
           {dict.profile.previously.lead}
         </span>

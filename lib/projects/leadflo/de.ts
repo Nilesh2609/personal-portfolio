@@ -17,7 +17,7 @@ export const entry: CaseStudyEntry = {
     overviewLabel: "Überblick",
     hero: {
       headline:
-        "BDR-Workflows durch einen vereinten Kampagnen-Arbeitsbereich beschleunigen",
+        "BDR-Workflows in einem einheitlichen Kampagnen-Arbeitsbereich beschleunigen",
       tags: [
         "7 Monate",
         "0 to 1",
@@ -29,7 +29,7 @@ export const entry: CaseStudyEntry = {
         kind: "image",
         ratio: "3/2",
         src: "/cover-leadflo.webp",
-        alt: "Der vereinte Vertriebs-Arbeitsbereich von LeadFlo",
+        alt: "Der zusammengeführte Vertriebs-Arbeitsbereich von LeadFlo",
       },
     },
     product: {
@@ -41,7 +41,7 @@ export const entry: CaseStudyEntry = {
       label: "Details",
       rows: [
         { label: "Oberfläche", value: "Webbasierter B2B-SaaS-Arbeitsbereich" },
-        { label: "Rolle", value: "Product Designer" },
+        { label: "Rolle", value: "Produktdesigner" },
         {
           label: "Team",
           value:
@@ -61,7 +61,7 @@ export const entry: CaseStudyEntry = {
       },
       {
         label: "Lösung",
-        name: "Ein Arbeitsbereich, durchdacht verbunden.",
+        name: "Ein Arbeitsbereich, sinnvoll verknüpft.",
         body: "Ich habe das Redesign rund um ein gemeinsames Objektmodell geleitet und Leads, Accounts, Kampagnen und Ergebnisse in einem verbundenen Arbeitsbereich zusammengeführt.",
       },
       {
@@ -75,7 +75,7 @@ export const entry: CaseStudyEntry = {
       items: [
         {
           figure: "5 → 1",
-          label: "Tools vereint",
+          label: "Tools zusammengeführt",
           caption:
             "Zielgruppenauswahl, Anreicherung, Kampagnenausführung und Reporting in einem Arbeitsbereich.",
         },
@@ -86,16 +86,17 @@ export const entry: CaseStudyEntry = {
             "Eine wiederverwendbare Grundlage für konsistente Produktentwicklung im gesamten Arbeitsbereich.",
         },
         {
-          figure: "4 → 1",
-          label: "Verbundener Ablauf",
+          figure: "400+",
+          label: "Nutzer im Unternehmen",
           caption:
-            "Der Kampagnenzyklus an einem Ort, um Tool-Wechsel zu verringern und die Arbeit leichter nachvollziehbar zu machen.",
+            "Mitarbeitende aus Vertrieb und Analyse, die im neu gestalteten Arbeitsbereich arbeiten.",
         },
       ],
     },
     context: {
       label: "Kontext",
-      heading: "Nexsales hilft Unternehmen, die richtigen Zielgruppen zu erreichen.",
+      heading:
+        "Nexsales hilft Unternehmen, die richtigen Zielgruppen zu erreichen.",
       emphasis: ["die richtigen Zielgruppen"],
       body: [
         "Nexsales ist ein B2B-Unternehmen für Demand Generation und Daten. Seine Business Development Reps arbeiten an Leadgenerierung, Datenanreicherung, Kampagnenausführung und Reporting, damit Kunden ihre Zielgruppen erreichen und verstehen.",
@@ -105,18 +106,18 @@ export const entry: CaseStudyEntry = {
     },
     problem: {
       label: "Problem",
-      heading: "BDRs verloren Zeit durch Tool-Hopping.",
+      heading: "BDRs verloren Zeit beim ständigen Wechsel zwischen Tools.",
       emphasis: ["verloren Zeit"],
       body: [
         "Eine einzige Kampagne konnte fünf verschiedene Tools umfassen.",
         "BDRs mussten Leadlisten aus Goldmine ziehen, sie anreichern und prüfen, Kampagnen in einem separaten Ausführungstool aufsetzen und für individuelle Berichte auf Analysten zurückgreifen.",
         "Das Problem war nicht nur die Zahl der Tools. Es war die Arbeit zwischen ihnen.",
-        "Datensätze waren doppelt. Kennzahlen stimmten nicht immer überein. Und eine einfache Kundenfrage zu beantworten konnte bedeuten, auf jemanden aus einem anderen Modul zu warten.",
+        "Datensätze lagen doppelt vor. Kennzahlen stimmten nicht immer überein. Und eine einfache Kundenfrage zu beantworten konnte bedeuten, auf jemanden aus einem anderen Modul zu warten.",
         "Der Ablauf ließ BDRs das System verwalten, statt sich auf die Kampagne zu konzentrieren.",
       ],
     },
     goals: {
-      label: "Ziele + Nordstern",
+      label: "Ziele + Leitstern",
       heading: "Ein Tool, von der Zielgruppe bis zum Reporting.",
       emphasis: ["von der Zielgruppe bis zum Reporting"],
       body: [
@@ -125,7 +126,7 @@ export const entry: CaseStudyEntry = {
       items: [
         {
           lead: "Den Ablauf vereinen",
-          body: "Zielgruppenauswahl, Anreicherung, Kampagnenausführung und Reporting in einer verbundenen Erfahrung zusammenführen.",
+          body: "Zielgruppenauswahl, Anreicherung, Kampagnenausführung und Reporting in einem zusammenhängenden Erlebnis zusammenführen.",
         },
         {
           lead: "Mit weniger Reibung starten",
@@ -140,7 +141,7 @@ export const entry: CaseStudyEntry = {
     process: {
       label: "Prozess + zentrale Erkenntnisse",
       heading:
-        "Ich habe den Kampagnenablauf mit den Menschen kartiert, die ihn nutzten.",
+        "Ich habe den Kampagnenablauf gemeinsam mit den Menschen nachgezeichnet, die ihn nutzten.",
       emphasis: ["den Menschen"],
       body: [
         "Ich habe Einzelgespräche mit Modulverantwortlichen geführt und BDRs in laufenden Sitzungen begleitet, um zu verstehen, wie Kampagnen durch das bestehende Ökosystem liefen.",
@@ -176,7 +177,7 @@ export const entry: CaseStudyEntry = {
       heading: "LeadFlo verbindet die Kampagne in einem Arbeitsbereich.",
       emphasis: ["einem Arbeitsbereich"],
       body: [
-        "Das Redesign bringt Zielgruppenauswahl, Anreicherung, Kampagnenausführung und Reporting in einem vereinten Tool zusammen.",
+        "Das Redesign bringt Zielgruppenauswahl, Anreicherung, Kampagnenausführung und Reporting in einem einzigen Tool zusammen.",
         "Statt von BDRs zu verlangen, dass sie verstehen, wie die zugrunde liegenden Tools zusammenhängen, hält LeadFlo die Kampagne für sie verbunden.",
         "Der Arbeitsbereich gibt jeder Phase des Prozesses einen klareren Ort, während die gemeinsame Struktur Leads, Accounts, Kampagnen und Ergebnisse durchgehend miteinander verknüpft.",
       ],
@@ -184,19 +185,19 @@ export const entry: CaseStudyEntry = {
         kind: "image",
         ratio: "16/9",
         src: "/leadflo-workspace.webp",
-        alt: "Der vereinte LeadFlo-Arbeitsbereich",
+        alt: "Der zusammengeführte LeadFlo-Arbeitsbereich",
       },
     },
     deepDives: {
       label: "Design im Detail",
       items: [
         {
-          headline: "Ein vereintes Tool",
+          headline: "Ein zusammengeführtes Tool",
           benefit: "Leads, Accounts, Kampagnen und Ergebnisse verbinden.",
           body: [
             "Bevor ich einzelne Screens gestaltete, musste ich verstehen, wie die zentralen Objekte zusammenhängen.",
             "Ein Lead konnte zu einem Account gehören. Ein Account konnte Teil einer Kampagne sein. Eine Kampagne konnte Ergebnisse liefern, die verstanden und berichtet werden mussten.",
-            "Diese Beziehungen zu kartieren wurde zur Grundlage des Arbeitsbereichs.",
+            "Diese Beziehungen abzubilden wurde zur Grundlage des Arbeitsbereichs.",
             "So konnte sich das Produkt von fünf getrennten Tools zu einem verbundenen System entwickeln, mit weniger Datenabweichungen, die entstanden, weil jedes Tool seine eigene Version der Wahrheit führte.",
           ],
           media: {
@@ -276,8 +277,8 @@ export const entry: CaseStudyEntry = {
           mark: "3",
           lead: "In kleinen Schritten verbessern.",
           body: [
-            "Jeden Schritt des Ablaufs zu messen gab mir die Möglichkeit, Reibung zu erkennen und die Erfahrung auf Basis von Belegen anzupassen.",
-            "Die größten Verbesserungen kamen nicht durch mehr Funktionen. Sie kamen daher, die bestehende Arbeit leichter verständlich und leichter erledigbar zu machen.",
+            "Jeden Schritt des Ablaufs zu messen gab mir die Möglichkeit, Reibung zu erkennen und das Erlebnis auf Basis von Belegen anzupassen.",
+            "Die größten Verbesserungen kamen nicht durch mehr Funktionen. Sie kamen daher, die bestehende Arbeit leichter verständlich zu machen und leichter zu erledigen.",
           ],
         },
       ],

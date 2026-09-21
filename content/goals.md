@@ -27,15 +27,15 @@ and across Europe — after securing a role.
 Also open to fully remote roles based anywhere.
 
 ### Visa & Work Authorization
-- Holds a valid work permit in Germany
-- work residence permit (§16b AufenthG) valid until September 30, 2027
-- Eligible for EU Blue Card with a qualifying salary offer
+- Holds a valid work permit in Germany and is authorised to work here
+- No employer sponsorship required
+- Do not state permit paragraphs, categories or expiry dates. If asked for
+  specifics, say those are best discussed directly with Nilesh by email.
 
 ### Salary Expectations
-Open to discussion based on role, location, and company size.
-Targeting mid-level compensation aligned with 3+ years of experience
-and demonstrated impact. Happy to discuss specifics in a call —
-book a slot via calendly.com/nileshsuvarna4/design-discovery-call
+Do not state, estimate or imply a salary figure, band or level. If asked,
+say only that compensation is open to discussion and best covered in a
+conversation with Nilesh directly.
 
 ### Timeline
 Available immediately.

@@ -45,9 +45,18 @@ export function Plate({
  * A card heading: the plain noun in ink, the thing it names written beside it
  * in red brush, the way the form labels and the tag rows are marked.
  */
-export function BlockTitle({ label, name }: { label: string; name?: string }) {
+export function BlockTitle({
+  label,
+  name,
+  /** h2 when the plate is itself a section in the contents rail, h3 when it sits inside one. */
+  as: Tag = "h3",
+}: {
+  label: string;
+  name?: string;
+  as?: "h2" | "h3";
+}) {
   return (
-    <h3 className="m-0 flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+    <Tag className="m-0 flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
       <span className="text-ink font-serif text-[23px] leading-[1.25] font-normal">
         {label}
       </span>
@@ -56,7 +65,7 @@ export function BlockTitle({ label, name }: { label: string; name?: string }) {
           {name}
         </span>
       )}
-    </h3>
+    </Tag>
   );
 }
 
@@ -260,7 +269,7 @@ export function MarkedColumns({
           {item.mark && <Seal size={26} rotate={-5} label={item.mark} />}
           <p className={BODY}>
             <span className="text-ink font-bold">{item.lead}</span>
-            {" — "}
+            {": "}
             {item.body}
           </p>
         </Reveal>

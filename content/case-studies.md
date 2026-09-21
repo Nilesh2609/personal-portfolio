@@ -27,7 +27,7 @@ end-to-end booking journey.
 NPS scores consistently above 50. Project handed off to developers.
 Extended into master's thesis on GDPR compliance and tracking tools.
 
-**Note:** Full case study available as a private walkthrough on request.
+**Link:** /work/hotel-rennschuh on this portfolio site
 
 ---
 
@@ -54,10 +54,11 @@ were a bottleneck for every report request.
   work
 
 **Outcome:**
-- 35% faster end-to-end campaign setup
-- 30% reduction in analyst-dependent report requests
-- Increased self-serve reporting adoption
-- Design system now supports faster feature shipping across all tools
+- Five disconnected tools consolidated into one workspace
+- 400+ internal users across sales and analysis working in the new workspace
+- A 100+ component design system for consistent future work
+- A clearer foundation for campaign work, with template-first reporting
+  to reduce analyst dependency
 
 **Key Learnings:**
 - Getting the object model right (how leads, accounts, campaigns, and
@@ -66,7 +67,7 @@ were a bottleneck for every report request.
 - Run a pilot first — measure setup time and tool-switching before changing
   flows
 
-**Link:** nileshdesign.framer.website/projects/leadflo
+**Link:** /work/leadflo on this portfolio site
 
 ---
 
@@ -105,7 +106,7 @@ explain in stakeholder reviews. Free and paid tiers also felt disconnected.
 - Analytics (MS Clarity) + stakeholder feedback beats guessing on
   what to iterate
 
-**Link:** nileshdesign.framer.website/projects/tam-calculator
+**Link:** /work/tam-calculator on this portfolio site
 
 ---
 
@@ -148,7 +149,7 @@ shared kitchens, small storage, price sensitivity, and low mental load.
 - Real impact on waste and budget requires a diary + receipt study,
   not just interviews
 
-**Link:** nileshdesign.framer.website/projects/gusto
+**Link:** No public page — Gusto is not published on this portfolio site.
 
 ---
 

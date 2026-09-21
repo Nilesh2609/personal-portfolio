@@ -1,0 +1,29 @@
+# Security headers — observed Sat Sep 19 09:06:04 UTC 2026
+
+## LOCAL http://localhost:3100/
+HTTP/1.1 200 OK
+x-middleware-rewrite: /en
+Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+x-nextjs-cache: HIT
+x-nextjs-prerender: 1
+x-nextjs-prerender: 1
+x-nextjs-stale-time: 300
+X-Powered-By: Next.js
+Cache-Control: s-maxage=31536000
+ETag: "tmvcau8ur32fi1"
+Content-Type: text/html; charset=utf-8
+Content-Length: 113485
+Date: Sat, 19 Sep 2026 09:06:04 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+
+## LOCAL /api/chat POST (400)
+HTTP/1.1 400 Bad Request
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+content-type: application/json
+Date: Sat, 19 Sep 2026 09:06:04 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+

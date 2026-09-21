@@ -14,7 +14,7 @@ const MAX_MESSAGE = 90;
 const MAX_SIGNATURE = 4000;
 
 /** Three cards an hour from one address is plenty for a guestbook. */
-const WINDOW_MS = 60 * 60 * 1000;
+export const WINDOW_MS = 60 * 60 * 1000;
 const PER_WINDOW = 3;
 
 export const RATE_LIMITED = "rate-limited";
@@ -30,13 +30,25 @@ function moderationOn() {
 }
 
 /**
- * approve, remove and listPending are reachable by anyone who knows the
- * deployment URL, and that URL ships to the browser — so they carry a secret.
+ * Every function here is public in Convex's sense: reachable by anyone who
+ * knows the deployment URL, and that URL ships to the browser. So each write
+ * carries the secret that only the site's own server holds.
+ *
+ * submit needs it as much as the admin calls do. Without it a caller could
+ * post straight to the wall, skipping the route's signature and size checks,
+ * and hand itself a fresh ipHash on every call — which would leave the rate
+ * limit below doing nothing at all.
  */
-function requireAdmin(secret: string) {
+function requireServer(secret: string) {
   const expected = process.env.POSTCARD_ADMIN_SECRET;
   if (!expected || secret !== expected) throw new Error("unauthorised");
 }
+
+/**
+ * The wall is server-rendered into the page, so an unbounded read would grow
+ * the HTML without limit. Newest first, capped.
+ */
+const WALL_LIMIT = 60;
 
 export const listApproved = query({
   args: {},
@@ -45,7 +57,7 @@ export const listApproved = query({
       .query("postcards")
       .withIndex("by_status", (q) => q.eq("status", "approved"))
       .order("desc")
-      .collect();
+      .take(WALL_LIMIT);
     // ipHash never leaves the server.
     return rows.map((r) => ({
       id: r._id,
@@ -62,7 +74,7 @@ export const listApproved = query({
 export const listPending = query({
   args: { secret: v.string() },
   handler: async (ctx, { secret }) => {
-    requireAdmin(secret);
+    requireServer(secret);
     const rows = await ctx.db
       .query("postcards")
       .withIndex("by_status", (q) => q.eq("status", "pending"))
@@ -88,8 +100,11 @@ export const submit = mutation({
     signature: v.string(),
     paper: paperValidator,
     ipHash: v.string(),
+    secret: v.string(),
   },
   handler: async (ctx, args) => {
+    requireServer(args.secret);
+
     const city = args.city.trim();
     const name = args.name.trim();
     const message = args.message.trim();
@@ -104,6 +119,8 @@ export const submit = mutation({
       throw new Error(TOO_LONG);
     }
 
+    // Trustworthy only because of the gate above: ipHash is derived from the
+    // real address in lib/postcard-store, never chosen by the submitter.
     // Bounded read: only the newest few rows for this address are examined.
     const recent = await ctx.db
       .query("postcards")
@@ -123,8 +140,8 @@ export const submit = mutation({
       message,
       signature: args.signature,
       paper: args.paper,
-      // Decided here rather than passed in: submit is a public function, so a
-      // caller must never be able to publish itself.
+      // Decided here rather than passed in: publishing is never the
+      // submitter's call, whatever the request body says.
       status: moderationOn() ? "pending" : "approved",
       ipHash: args.ipHash,
     });
@@ -134,7 +151,7 @@ export const submit = mutation({
 export const approve = mutation({
   args: { id: v.id("postcards"), secret: v.string() },
   handler: async (ctx, { id, secret }) => {
-    requireAdmin(secret);
+    requireServer(secret);
     await ctx.db.patch(id, { status: "approved" });
   },
 });
@@ -142,7 +159,7 @@ export const approve = mutation({
 export const remove = mutation({
   args: { id: v.id("postcards"), secret: v.string() },
   handler: async (ctx, { id, secret }) => {
-    requireAdmin(secret);
+    requireServer(secret);
     await ctx.db.delete(id);
   },
 });

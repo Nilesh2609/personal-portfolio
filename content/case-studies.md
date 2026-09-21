@@ -55,7 +55,7 @@ were a bottleneck for every report request.
 
 **Outcome:**
 - Five disconnected tools consolidated into one workspace
-- 400+ internal users across sales and analysis working in the new workspace
+- 400+ internal users across sales and business teams working in these tools
 - A 100+ component design system for consistent future work
 - A clearer foundation for campaign work, with template-first reporting
   to reduce analyst dependency

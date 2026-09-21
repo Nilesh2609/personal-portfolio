@@ -89,7 +89,7 @@ export const entry: CaseStudyEntry = {
           figure: "400+",
           label: "Nutzer im Unternehmen",
           caption:
-            "Mitarbeitende aus Vertrieb und Analyse, die im neu gestalteten Arbeitsbereich arbeiten.",
+            "Mitarbeitende aus Vertrieb und Fachbereichen, die im Tagesgeschäft mit diesen Tools arbeiten.",
         },
       ],
     },

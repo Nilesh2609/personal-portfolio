@@ -13,50 +13,51 @@ export const entry: SideProjectEntry = {
     cover: "/cover-partypop.webp",
     viewed: false,
   },
-  // TODO(de): translate this page. It carries the English copy until then.
   page: {
-    headline: "My First Build",
+    headline: "Mein erster eigener Build",
     link: {
-      label: "Try it",
+      label: "Ausprobieren",
       href: "https://party-pop-nine.vercel.app/",
-      mark: { text: "Try it", width: 57, viewBoxWidth: 81 },
+      mark: { text: "Ausprobieren", width: 113, viewBoxWidth: 161 },
     },
-    lead: "An AI that turns a budget and a theme into a kids' party plan. My first time designing something and then building it myself.",
-    role: ["Just me, designing and vibe coding"],
+    lead: "Eine KI, die aus einem Budget und einem Motto einen Plan für einen Kindergeburtstag macht. Das erste Mal, dass ich etwas entworfen und dann auch selbst gebaut habe.",
+    role: ["Nur ich, entwerfen und bauen"],
     skills: ["Cursor", "Convex", "Clerk", "Perplexity", "Vercel"],
-    details: [{ label: "status", value: "Live" }],
+    details: [{ label: "Status", value: "Live" }],
     idea: {
-      heading: "A birthday party is a multi-week project nobody scheduled.",
+      heading:
+        "Ein Kindergeburtstag ist ein wochenlanges Projekt, das Eltern schwer zu fassen bekommen.",
+      emphasis: ["wochenlanges Projekt"],
       body: [
-        "Pinterest boards, WhatsApp RSVPs, vendor calls, a shopping list living in three places. Parents make fifty decisions before the cake is even ordered and still forget something. PartyPop takes a budget and a theme and gives back a plan you can actually act on — real local options, researched, not a mood board.",
+        "Pinterest-Boards, Zusagen per WhatsApp, Anrufe bei Anbietern, eine Einkaufsliste und viele Entscheidungen, die überall verstreut liegen. Eltern treffen fünfzig Entscheidungen, bevor auch nur die Torte bestellt ist, und vergessen trotzdem etwas. PartyPop nimmt ein Budget und ein Motto und gibt einen Plan zurück, mit dem man wirklich arbeiten kann: echte Anbieter aus der Umgebung, recherchiert, kein Moodboard.",
       ],
     },
     why: {
       heading:
-        "I'd never taken anything past a prototype. This one just had to get live.",
-      emphasis: ["get live"],
+        "Ich hatte nie etwas über den Prototyp hinaus gebracht. Das hier musste einfach live gehen.",
+      emphasis: ["live gehen"],
       body: [
-        "I kept stalling on what to build, so I stopped choosing. Ideabrowser handed me a validated problem in an afternoon and I spent the time on the building instead. No users, no launch plan, no roadmap — the whole goal was to finish something.",
+        "Ich habe ewig überlegt, was ich bauen soll, also habe ich aufgehört zu wählen. Ideabrowser hat mir an einem Nachmittag ein belegtes Problem geliefert, und die Zeit ist ins Bauen geflossen. Keine Nutzer, kein Launch-Plan, keine Roadmap — es ging nur darum, etwas fertig zu bekommen.",
       ],
     },
     steps: [
       {
-        label: "Budget and theme in",
-        body: "You tell it what you're spending and what the kid is into. Everything downstream is scoped to that.",
+        label: "Budget und Motto rein",
+        body: "Du sagst, was du ausgeben willst und worauf das Kind gerade steht. Alles Weitere richtet sich danach.",
       },
       {
-        label: "Perplexity does the research",
-        body: "It pulls real options rather than inventing plausible-sounding vendors. A plan is only useful if you can actually buy the things in it.",
+        label: "Perplexity übernimmt die Recherche",
+        body: "Es holt echte Anbieter, statt plausibel klingende zu erfinden. Ein Plan nützt nur, wenn man die Dinge darin auch kaufen kann.",
       },
       {
-        label: "Convex holds it together",
-        body: "Picked it to move fast. The data updating live is what made the thing feel alive, which I hadn't designed for.",
+        label: "Convex hält alles zusammen",
+        body: "Genommen, um schnell voranzukommen. Dass sich die Daten live aktualisieren, hat das Ganze lebendig gemacht — darauf hatte ich es gar nicht angelegt.",
       },
     ],
     takeaway: {
-      heading: "I stopped designing for a handoff.",
+      heading: "Ich habe aufgehört, für die Übergabe zu entwerfen.",
       body: [
-        "Knowing I'd be the one building it changed what I designed. Scope got smaller. Decisions got more honest. The plan it spits out is still rough — I wasn't optimising for that yet.",
+        "Zu wissen, dass ich es selbst bauen würde, hat verändert, was ich entworfen habe. Der Umfang wurde kleiner. Die Entscheidungen ehrlicher. Der Plan, der am Ende herauskommt, ist noch grob — darauf hatte ich es noch nicht optimiert.",
       ],
     },
   },

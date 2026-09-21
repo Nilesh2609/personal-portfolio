@@ -1,7 +1,6 @@
 import type { BrushText, Locale } from "@/lib/i18n";
 import { DEFAULT_LOCALE } from "@/lib/i18n";
 import { caseStudyEntries } from "@/lib/projects";
-import { placeholderTemplate } from "@/lib/projects/placeholder";
 
 export type MediaRatio = "3/2" | "16/9" | "4/3" | "1/1";
 
@@ -122,10 +121,9 @@ export interface CaseStudyTemplate {
   closing?: { line: string; signOff: string };
 }
 
-/** The placeholder shows every section a case study can carry; the real ones follow. */
 export const caseStudyTemplates: Record<Locale, CaseStudyTemplate[]> = {
-  en: [placeholderTemplate, ...caseStudyEntries.en.map((entry) => entry.page)],
-  de: [placeholderTemplate, ...caseStudyEntries.de.map((entry) => entry.page)],
+  en: caseStudyEntries.en.map((entry) => entry.page),
+  de: caseStudyEntries.de.map((entry) => entry.page),
 };
 
 export function getCaseStudyTemplate(

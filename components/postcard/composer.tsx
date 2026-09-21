@@ -7,7 +7,11 @@ import { BracketLink } from "@/components/ink/bracket-link";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { SectionHeading } from "@/components/section-heading";
 import { SIGN_AREA } from "@/components/postcard/back";
-import { CARD_H, CARD_W } from "@/components/postcard/frame";
+import {
+  CARD_H,
+  CARD_W,
+  CardGeometryDefs,
+} from "@/components/postcard/frame";
 import { Wall } from "@/components/postcard/wall";
 import { Postcard } from "@/components/postcard/postcard";
 import { PaperSwatch } from "@/components/postcard/paper-swatch";
@@ -40,6 +44,9 @@ export type ComposerCopy = {
   clear: string;
   card: PostcardCopy;
   required: string;
+  /** Announced only near the limit; carries {n} for the count. */
+  charactersLeft: string;
+  signatureOptional: string;
   cityRequired: string;
   signReminder: string;
   start: string;
@@ -70,17 +77,21 @@ const PAD_BOX = {
 
 /** Placeholders stay lighter than a typed value, but still clear 4.5:1. */
 const FIELD =
-  "text-ink placeholder:text-taupe-text w-full bg-transparent py-1.5 text-[15px] leading-[1.4] outline-none";
+  "text-ink placeholder:text-taupe-text w-full bg-transparent py-1.5 text-[15px] leading-[1.4]";
 
 function Label({
   children,
   required,
+  htmlFor,
 }: {
   children: React.ReactNode;
   required?: string;
+  /** Set when the field cannot be wrapped — a sibling control, or a counter beside it. */
+  htmlFor?: string;
 }) {
+  const Tag = htmlFor ? "label" : "span";
   return (
-    <span className="flex items-baseline gap-1">
+    <Tag htmlFor={htmlFor} className="flex items-baseline gap-1">
       <span className="text-seal font-brush text-[19px] leading-none [filter:url(#brktRoughSmall)]">
         {children}
       </span>
@@ -90,7 +101,7 @@ function Label({
           <span className="sr-only">{required}</span>
         </span>
       )}
-    </span>
+    </Tag>
   );
 }
 
@@ -244,6 +255,7 @@ export function PostcardComposer({
 
   const head = (
     <div className="flex flex-col gap-3">
+      <CardGeometryDefs />
       {intro}
       {step === "start" && (
         <div className="-ml-1 self-start pt-3">
@@ -322,8 +334,6 @@ export function PostcardComposer({
                   drawing.current = false;
                 }}
                 style={PAD_BOX}
-                tabIndex={0}
-                aria-label={copy.signaturePrompt}
                 className="hover:bg-seal/[.03] absolute cursor-crosshair touch-none transition-colors duration-150"
               >
                 {!signature && (
@@ -340,6 +350,8 @@ export function PostcardComposer({
             <div className="flex items-center justify-between gap-4">
               <span className="text-taupe-deep font-mono text-[10px] leading-[1.6] tracking-[.06em]">
                 {signature ? copy.signatureHint : copy.signReminder}
+                {/* The pad is drawn on, so it is pointer-only — say so rather than focus onto it. */}
+                <span className="sr-only"> {copy.signatureOptional}</span>
               </span>
               {signature && (
                 <button
@@ -403,9 +415,10 @@ export function PostcardComposer({
             </label>
 
             <div className="flex flex-col gap-1">
-              <Label>{copy.name}</Label>
+              <Label htmlFor="postcard-name">{copy.name}</Label>
               <div className="flex items-center gap-3">
                 <input
+                  id="postcard-name"
                   value={name}
                   maxLength={MAX_NAME}
                   onChange={(e) => setName(e.target.value)}
@@ -425,10 +438,11 @@ export function PostcardComposer({
               <Divider />
             </div>
 
-            <label className="flex flex-col gap-1">
+            <div className="flex flex-col gap-1">
               <span className="flex items-baseline justify-between gap-3">
-                <Label>{copy.message}</Label>
+                <Label htmlFor="postcard-message">{copy.message}</Label>
                 <span
+                  aria-hidden="true"
                   className={cn(
                     "font-mono text-[10px] tracking-[.08em] tabular-nums",
                     MAX_MESSAGE - message.length <= 15
@@ -440,22 +454,33 @@ export function PostcardComposer({
                 </span>
               </span>
               <textarea
+                id="postcard-message"
                 value={message}
                 maxLength={MAX_MESSAGE}
                 rows={2}
                 onChange={(e) => setMessage(e.target.value)}
                 className={cn(FIELD, "resize-none")}
               />
+              {/* Silent until the limit is close, so it does not speak on every keystroke. */}
+              <span aria-live="polite" className="sr-only">
+                {MAX_MESSAGE - message.length <= 15
+                  ? copy.charactersLeft.replace(
+                      "{n}",
+                      String(MAX_MESSAGE - message.length),
+                    )
+                  : ""}
+              </span>
               <Divider />
-            </label>
+            </div>
 
             <div className="flex flex-col gap-2.5">
               <Label>{copy.paper}</Label>
-              <div className="flex gap-4">
+              <div role="group" aria-label={copy.paper} className="flex gap-4">
                 {PAPER_IDS.map((option) => (
                   <button
                     key={option}
                     type="button"
+                    aria-pressed={paper === option}
                     onClick={() => setPaper(option)}
                     data-cursor-label={copy.cursor.paper}
                     className="flex flex-col items-center gap-1.5"

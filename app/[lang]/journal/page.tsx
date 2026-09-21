@@ -1,15 +1,18 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import { SiteShell } from "@/components/site-shell";
 import { PageTitle } from "@/components/page-title";
 import { ComingSoon } from "@/components/coming-soon";
-import { getDictionary } from "../dictionaries";
+import { getDictionary, getLocale } from "../dictionaries";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = await getDictionary();
-  return {
-    title: `${dict.journal.title.text} — Nilesh Suvarna`,
+  const [dict, locale] = await Promise.all([getDictionary(), getLocale()]);
+  return pageMetadata({
+    locale,
+    path: "/journal",
+    title: dict.journal.title.text,
     description: dict.journal.intro,
-  };
+  });
 }
 
 export default async function Page() {

@@ -42,7 +42,7 @@ export const entry: CaseStudyEntry = {
       label: "Details",
       rows: [
         { label: "Oberfläche", value: "Web" },
-        { label: "Rolle", value: "Product Designer ∙ allein" },
+        { label: "Rolle", value: "Produktdesigner ∙ allein" },
         {
           label: "Team",
           value:
@@ -58,8 +58,8 @@ export const entry: CaseStudyEntry = {
     summary: [
       {
         label: "Problem",
-        name: "Marktdimensionierung war langsam und schwer zu vertrauen.",
-        body: "Teams berechneten TAM in großen Excel-Dateien, die aufwendig zu pflegen und leicht kaputtzumachen waren. Selbst wenn die Zahlen stimmten, war schwer zu erklären, wie sie zustande kamen, sodass Reviews oft über die Tabelle statt über den Markt selbst gingen.",
+        name: "Marktdimensionierung war langsam, und den Zahlen war schwer zu trauen.",
+        body: "Teams berechneten TAM in großen Excel-Dateien, die aufwendig zu pflegen und fehleranfällig waren. Selbst wenn die Zahlen stimmten, war schwer zu erklären, wie sie zustande kamen, sodass Reviews oft über die Tabelle statt über den Markt selbst gingen.",
       },
       {
         label: "Lösung",
@@ -85,7 +85,7 @@ export const entry: CaseStudyEntry = {
           figure: "1",
           label: "Arbeitsbereich, von Eingaben bis zu Markteinblicken",
           caption:
-            "Eine verbundene Erfahrung, um TAM-Berichte zu erstellen, zu verstehen und zu teilen.",
+            "Ein zusammenhängendes Erlebnis, um TAM-Berichte zu erstellen, zu verstehen und zu teilen.",
         },
         {
           figure: "Board-reif",
@@ -102,8 +102,8 @@ export const entry: CaseStudyEntry = {
       body: [
         "Der TAM Calculator wurde für PMs, RevOps und Finance gestaltet, die die Größe eines Marktes verstehen und dieses Verständnis anderen vermitteln müssen.",
         "Der bisherige Prozess stützte sich stark auf Tabellen. Sie waren flexibel, machten es aber schwer, Berechnungen zu pflegen, Annahmen zu erklären und Marktszenarien zu vergleichen.",
-        "Die Chance lag darin, einen vertrauten Berechnungsprozess in eine strukturiertere Produkterfahrung zu verwandeln — eine, die mit TAM beginnt und zu SAM und Customer Fit wächst.",
-        "Elf Monate lang habe ich als alleiniger Product Designer die Erfahrung von der Recherche über das Design bis zur Iteration geprägt.",
+        "Die Chance lag darin, einen vertrauten Berechnungsprozess in ein strukturierteres Produkterlebnis zu verwandeln — eine, die mit TAM beginnt und zu SAM und Customer Fit wächst.",
+        "Elf Monate lang habe ich als alleiniger Product Designer das Erlebnis von der Recherche über das Design bis zur Iteration geprägt.",
       ],
     },
     problem: {
@@ -125,16 +125,16 @@ export const entry: CaseStudyEntry = {
           body: "Nutzer konnten kaum erklären, wie die Endzahlen berechnet wurden, was Reviews erschwerte.",
         },
         {
-          lead: "Getrennte Produkterfahrungen",
+          lead: "Getrennte Produkterlebnisse",
           body: "Das kostenlose TAM und die bezahlten Funktionen SAM und Customer Fit sollten sich wie Teile desselben Produkts anfühlen, nicht wie getrennte Werkzeuge.",
         },
       ],
     },
     goals: {
-      label: "Ziele + Nordstern",
+      label: "Ziele + Leitstern",
       heading:
-        "Marktdimensionierung leichter recherchierbar, verständlich und teilbar machen.",
-      emphasis: ["recherchierbar, verständlich und teilbar"],
+        "Marktdimensionierung leichter zu recherchieren, zu verstehen und weiterzugeben.",
+      emphasis: ["zu recherchieren, zu verstehen und weiterzugeben"],
       body: [
         "Ziel war ein Rechner, der die Arbeit vereinfacht, ohne die Logik hinter den Zahlen zu verbergen.",
       ],
@@ -159,13 +159,12 @@ export const entry: CaseStudyEntry = {
     },
     process: {
       label: "Prozess + zentrale Erkenntnisse",
-      heading:
-        "Ich habe damit begonnen zu verstehen, wie Teams Märkte heute berechnen.",
+      heading: "Zuerst wollte ich verstehen, wie Teams Märkte heute berechnen.",
       emphasis: ["wie Teams Märkte heute berechnen"],
       body: [
         "Ich habe Stakeholder-Interviews mit PM-, RevOps- und Finance-Teams geführt, um zu verstehen, wie sie Märkte dimensionieren, was sie vom Rechner brauchen und wo der bestehende Prozess Reibung erzeugt.",
         "Außerdem habe ich vergleichbare Werkzeuge am Markt analysiert, um gängige Muster, Lücken und Chancen zu erkennen.",
-        "Die Recherche zeigte mir, wo die Erfahrung einfacher werden musste — und wo sie mehr Details offenlegen sollte.",
+        "Die Recherche zeigte mir, wo das Erlebnis einfacher werden musste — und wo es mehr Details offenlegen sollte.",
       ],
       insights: [
         {
@@ -181,14 +180,14 @@ export const entry: CaseStudyEntry = {
           body: [
             "Die Arbeit begann nicht erst, wenn Nutzer Zahlen in einen Rechner eingaben.",
             "Viel Zeit floss in das Finden, Aufbereiten und Ordnen der Daten, die für einen Markt nötig waren.",
-            "Die Chance lag darin, die Recherche näher an die Berechnung zu bringen und die Lücke zwischen Daten finden und Daten nutzen zu verkleinern.",
+            "Die Chance lag darin, die Recherche näher an die Berechnung zu bringen und die Lücke zwischen dem Finden und dem Nutzen von Daten zu verkleinern.",
           ],
         },
         {
           lead: "Erkenntnis 3: Ein einfacher Einstieg braucht Raum zum Wachsen.",
           body: [
             "TAM war der Einstieg, aber das Produkt musste mit der Zeit tiefere Marktanalysen tragen.",
-            "Kostenlose und bezahlte Erfahrung mussten sich deshalb von Anfang an verbunden anfühlen, damit Nutzer zu SAM und Customer Fit wechseln konnten, ohne ein ganz neues Produkt lernen zu müssen.",
+            "Die kostenlose und die kostenpflichtige Variante mussten sich deshalb von Anfang an zusammenhängend anfühlen, damit Nutzer zu SAM und Customer Fit wechseln konnten, ohne ein ganz neues Produkt lernen zu müssen.",
           ],
         },
       ],
@@ -199,7 +198,7 @@ export const entry: CaseStudyEntry = {
       emphasis: ["die Arbeit sichtbar macht"],
       body: [
         "Ich habe den TAM Calculator um drei Prinzipien herum gestaltet: Klarheit, Struktur und Kontinuität.",
-        "Die Erfahrung führt Nutzer durch die Marktdimensionierung, ohne die zugrunde liegende Logik zu verbergen. Eingaben, Annahmen, Berechnungen und Ergebnisse sind in einem verständlicheren Ablauf geordnet.",
+        "Das Erlebnis führt Nutzer durch die Marktdimensionierung, ohne die zugrunde liegende Logik zu verbergen. Eingaben, Annahmen, Berechnungen und Ergebnisse sind in einem verständlicheren Ablauf geordnet.",
         "Statt den Rechner als einzelnes Formular zu behandeln, habe ich ihn als Arbeitsbereich gestaltet, in dem Nutzer Marktszenarien erkunden, die Zahlen verstehen und Ergebnisse für andere aufbereiten.",
         "Die Grundlage trägt auch die weitere Richtung des Produkts — von TAM zu SAM und Customer Fit.",
       ],
@@ -207,7 +206,7 @@ export const entry: CaseStudyEntry = {
         kind: "image",
         ratio: "4/3",
         src: "/tam-calculator-inputs.webp",
-        alt: "Die Oberfläche des TAM Calculator",
+        alt: "Die Oberfläche des TAM Calculators",
       },
     },
     deepDives: {
@@ -218,7 +217,7 @@ export const entry: CaseStudyEntry = {
           benefit: "Zeigen, wie jede Zahl entsteht.",
           body: [
             "Marktdimensionierung wird schwer erklärbar, wenn die Berechnung in einer Tabelle verborgen ist.",
-            "Ich habe die Erfahrung so gestaltet, dass Annahmen und Formeln sichtbar sind, damit Nutzer verstehen, wie die Endzahl entsteht.",
+            "Ich habe das Erlebnis so gestaltet, dass Annahmen und Formeln sichtbar sind, damit Nutzer verstehen, wie die Endzahl entsteht.",
             "So wurde der Rechner von einem Werkzeug, das nur ein Ergebnis liefert, zu einem, das Diskussion und Review unterstützt.",
             "Ziel war nicht, die Komplexität aus der Berechnung zu entfernen, sondern sie leichter nachvollziehbar zu machen.",
           ],
@@ -236,7 +235,7 @@ export const entry: CaseStudyEntry = {
             "Der Rechner musste verschiedene Arten von Informationen tragen: Markteingaben, Segmente, Filter, Berechnungen und Ergebnisse.",
             "Ich habe an der Informationsarchitektur gearbeitet, um eine logischere Beziehung zwischen diesen Elementen herzustellen.",
             "Die Struktur half Nutzern, klarer zu erkennen, wo sie sich befanden, woran sie arbeiteten und wie sich jede Entscheidung auf das Ergebnis auswirkte.",
-            "Sie schuf außerdem eine Grundlage für weitere Funktionen, ohne dass sich die Erfahrung zersplittert anfühlt.",
+            "Sie schuf außerdem eine Grundlage für weitere Funktionen, ohne dass das Produkt in Einzelteile zerfällt.",
           ],
           media: {
             kind: "image",
@@ -250,7 +249,7 @@ export const entry: CaseStudyEntry = {
           benefit: "Über die erste Berechnung hinaus gestalten.",
           body: [
             "TAM war der Ausgangspunkt, aber das Produkt musste zu SAM und Customer Fit wachsen.",
-            "Ich habe die Erfahrung so gestaltet, dass sich diese Funktionen wie verbundene Teile eines Systems anfühlen.",
+            "Ich habe das Erlebnis so gestaltet, dass sich diese Funktionen wie verbundene Teile eines Systems anfühlen.",
             "Das hieß, über einzelne Screens hinauszudenken: wie Nutzer zwischen verschiedenen Arten der Marktanalyse wechseln, wie ihre Arbeit erhalten bleibt und wie das Produkt mit der Zeit anspruchsvollere Bedürfnisse tragen kann.",
           ],
           media: {
@@ -267,7 +266,7 @@ export const entry: CaseStudyEntry = {
             "Der Rechner vereinte dichte Informationen, komplexe Eingaben und verschiedene Arten von Ergebnissen.",
             "Ich habe ein wiederverwendbares Designsystem geschaffen, um einheitliche Muster im gesamten Produkt zu etablieren.",
             "Das System half, Komponenten zu vereinheitlichen, die visuelle Konsistenz zu verbessern und neue Funktionen leichter zu gestalten und zu entwickeln.",
-            "Es gab dem Team außerdem eine gemeinsame Grundlage, um die Erfahrung in ein wartbares Produkt zu übersetzen.",
+            "Es gab dem Team außerdem eine gemeinsame Grundlage, um das Erlebnis in ein wartbares Produkt zu übersetzen.",
           ],
         },
       ],
@@ -307,7 +306,7 @@ export const entry: CaseStudyEntry = {
       emphasis: ["klarere Entscheidungen"],
       body: [
         "Der neu gestaltete Rechner verkürzte die Datenrecherche von 4 Wochen auf unter 1 Woche.",
-        "Über die gesparte Zeit hinaus machte die neue Erfahrung Marktdimensionierung leichter erklärbar und teilbar.",
+        "Über die gesparte Zeit hinaus ließ sich Marktdimensionierung mit dem neuen Erlebnis leichter erklären und weitergeben.",
         "Führungskräfte sagten, die Annahmen und Zahlen seien in Reviews „deutlich vertrauenswürdiger“. Teams schätzten außerdem, TAM-Szenarien zu vergleichen und board-taugliche Diagramme mit einheitlichen Fußnoten zu exportieren.",
         "Für die Entwicklung machten das strukturierte Design und der Handoff es leichter, die Abläufe in eine wartbare Codebasis zu übersetzen.",
       ],
@@ -328,7 +327,7 @@ export const entry: CaseStudyEntry = {
           lead: "Design und Entwicklung brauchen gemeinsame Begriffe.",
           body: [
             "Ein Rechner hängt von präzisen Beziehungen zwischen Segmenten, Filtern, Eingaben und Ergebnissen ab.",
-            "Diese Begriffe früh abzustimmen machte die Erfahrung leichter zu gestalten, zu bauen und zu pflegen.",
+            "Diese Begriffe früh abzustimmen machte das Erlebnis leichter zu gestalten, zu bauen und zu pflegen.",
           ],
         },
         {
@@ -336,7 +335,7 @@ export const entry: CaseStudyEntry = {
           lead: "Für die nächste Stufe gestalten, nicht nur für das erste Release.",
           body: [
             "TAM war der Einstieg, aber das Produkt musste tiefere Marktanalysen tragen.",
-            "TAM, SAM und Customer Fit als ein System zu denken half, isolierte Erfahrungen zu vermeiden, die später schwer zu verbinden gewesen wären.",
+            "TAM, SAM und Customer Fit als ein System zu denken half, isolierte Erlebnisse zu vermeiden, die später schwer zu verbinden gewesen wären.",
           ],
         },
         {

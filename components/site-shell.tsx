@@ -16,12 +16,15 @@ export async function SiteShell({
   currentIndex,
   contentClassName,
   sidebar,
+  profileAsHeading = false,
   children,
 }: {
   currentIndex: number;
   contentClassName?: string;
   /** Replaces the desktop panels. The mobile menu keeps the site nav either way. */
   sidebar?: ReactNode;
+  /** For a page with no page title: the sidebar name becomes its h1 at desktop widths. */
+  profileAsHeading?: boolean;
   children: ReactNode;
 }) {
   const [dict, locale] = await Promise.all([getDictionary(), getLocale()]);
@@ -31,9 +34,10 @@ export async function SiteShell({
     cursorLabel: dict.cursor.nav[i],
   }));
 
-  const panels = (
+  /** The menu copy never claims the heading: the visible panel at this width does. */
+  const makePanels = (asHeading: boolean) => (
     <>
-      <ProfilePanel />
+      <ProfilePanel asHeading={asHeading} />
       <ExploreNav
         heading={dict.nav.explore}
         items={items}
@@ -70,13 +74,13 @@ export async function SiteShell({
           />
         }
       >
-        {panels}
+        {makePanels(false)}
       </MobileHeader>
 
-      <main className="mx-auto w-full max-w-(--page-max) px-4 md:px-8">
+      <main id="content" className="mx-auto w-full max-w-(--page-max) px-4 md:px-8">
         <div className="grid grid-cols-1 items-start gap-11 pt-6 pb-26 md:pt-8 lg:grid-cols-[280px_15px_1fr]">
           <div className="hidden flex-col gap-[46px] md:flex lg:sticky lg:top-[calc(var(--wip-h)+2rem)]">
-            {sidebar ?? panels}
+            {sidebar ?? makePanels(profileAsHeading)}
           </div>
 
           <VerticalRule className="hidden lg:block" />

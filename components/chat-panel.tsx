@@ -263,7 +263,7 @@ export function ChatPanel({
               onBlur={() => setFocused(false)}
               placeholder={copy.placeholder}
               aria-label={copy.placeholder}
-              className="text-on-ink placeholder:text-on-ink-muted w-full bg-transparent py-1 text-[15px] leading-[1.4] outline-none"
+              className="text-on-ink placeholder:text-on-ink-muted focus-visible:outline-paper w-full bg-transparent py-1 text-[15px] leading-[1.4]"
             />
             <span
               className="leading-none transition-colors"

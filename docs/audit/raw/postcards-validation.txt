@@ -1,0 +1,68 @@
+--- GET ---
+
+HTTP 405
+
+--- PUT ---
+
+HTTP 405
+
+--- DELETE ---
+
+HTTP 405
+
+--- POST empty body ---
+{"error":"bad-json"}
+HTTP 400
+
+--- POST {} ---
+{"error":"city-required"}
+HTTP 400
+
+--- POST null ---
+{"error":"bad-body"}
+HTTP 400
+
+--- POST no city ---
+{"error":"city-required"}
+HTTP 400
+
+--- POST blank city ---
+{"error":"city-required"}
+HTTP 400
+
+--- POST city 41 chars ---
+{"error":"too-long"}
+HTTP 400
+
+--- POST name 29 chars ---
+{"error":"too-long"}
+HTTP 400
+
+--- POST message 91 chars ---
+{"error":"too-long"}
+HTTP 400
+
+--- POST bad paper ---
+{"error":"bad-paper"}
+HTTP 400
+
+--- POST missing paper ---
+{"error":"bad-paper"}
+HTTP 400
+
+--- POST bad signature ---
+{"error":"bad-signature"}
+HTTP 400
+
+--- POST numeric city (non-string) ---
+{"error":"city-required"}
+HTTP 400
+
+--- POST bad json ---
+{"error":"bad-json"}
+HTTP 400
+
+--- POST oversized (>8000 bytes) ---
+{"error":"too-long"}
+HTTP 400
+

@@ -1,0 +1,51 @@
+▲ Next.js 16.3.1 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 125ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.2s
+  Running TypeScript ...
+  Finished TypeScript in 4.1s ...
+  Collecting page data using 15 workers ...
+  Generating static pages using 15 workers (0/31) ...
+  Generating static pages using 15 workers (7/31) 
+  Generating static pages using 15 workers (15/31) 
+  Generating static pages using 15 workers (23/31) 
+✓ Generating static pages using 15 workers (31/31) in 1152ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /_not-found
+├   /[lang]
+│ ├ ● /en
+│ └ ● /de
+├   /[lang]/about
+│ ├ ● /en/about
+│ └ ● /de/about
+├ ƒ /[lang]/admin
+├ ƒ /[lang]/admin/session
+├   /[lang]/chat
+│ ├ ● /en/chat
+│ └ ● /de/chat
+├   /[lang]/experiments
+│ ├ ● /en/experiments
+│ └ ● /de/experiments
+├   /[lang]/journal
+│ ├ ● /en/journal
+│ └ ● /de/journal
+├ ƒ /[lang]/postcards
+├   /[lang]/work/[slug]
+│ ├ ● /en/work/hotel-rennschuh
+│ ├ ● /en/work/leadflo
+│ ├ ● /en/work/tam-calculator
+│ └ ● [+9 more paths]
+├ ƒ /api/chat
+└ ƒ /api/postcards
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

@@ -13,7 +13,7 @@ export const entry: SideProjectEntry = {
     viewed: false,
   },
   page: {
-    headline: "Ein Portfolio, das zurückredet",
+    headline: "Ein Portfolio, das zurückfragt",
     link: {
       label: "Probier's aus",
       href: "https://nileshai.vercel.app",

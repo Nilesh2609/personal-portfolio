@@ -86,10 +86,10 @@ export const entry: CaseStudyEntry = {
             "A reusable foundation for consistent product development across the workspace.",
         },
         {
-          figure: "4 → 1",
-          label: "Connected workflow",
+          figure: "400+",
+          label: "Enterprise users",
           caption:
-            "The campaign lifecycle brought together to reduce tool-switching and make the work easier to follow.",
+            "Internal staff across sales and analysis working in the redesigned workspace.",
         },
       ],
     },

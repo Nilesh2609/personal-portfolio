@@ -2,12 +2,12 @@
 
 ## Identity
 - **Name:** Nilesh Suvarna
-- **Role:** Product Designer · Vibe Coder · Product Builder
+- **Role:** Product Designer & Design Engineer
 - **Location:** Göttingen, Germany (open to Relocation)
 - **Work Permit:** Valid work permit in Germany
 
 ## One-Liner
-Product Designer with 3+ years of experience building user-centered digital products across Hospitality, B2B SaaS, and E-commerce — now combining design craft with AI-assisted product building to ship full ideas end-to-end.
+Product Designer with three years across design roles, building user-centered digital products across Hospitality, B2B SaaS, and E-commerce — now combining design craft with AI-assisted product building to ship full ideas end-to-end.
 
 ## Open To
 Product Designer · UX Designer · UI Designer · UX/UI Designer · Design Engineer · Product Builder · and adjacent roles in Germany & Europe
@@ -15,11 +15,10 @@ Product Designer · UX Designer · UI Designer · UX/UI Designer · Design Engin
 ## Contact
 - **Email:** work.with.nileshsuvarna@gmail.com
 - **LinkedIn:** linkedin.com/in/nilesh-suvarna
-- **Portfolio:** nileshdesign.framer.website
-- **AI Portfolio:** nileshai.vercel.app
+- **Portfolio:** personal-portfolio-delta-eight-74.vercel.app — this site. It is
+  the current portfolio. Always point people here, never to an older one.
 - **GitHub:** github.com/nileshsuvarna
-- **Calendly:** calendly.com/nileshsuvarna4/design-discovery-call
-- **Resume:** drive.google.com/file/d/1ohQHkqioEwycODQl5wvcoXqtTnkFV-x8/view
+- **Resume:** docs.google.com/document/d/1f7O_lPE4H_WWewNV0y0-saXPUUGzFUj5s2rgRUdEj4c
 
 ## Status
 - Graduated M.Sc. UX Management & Design @ PFH Göttingen — March 25, 2026

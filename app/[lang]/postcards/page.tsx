@@ -1,21 +1,24 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import { SiteShell } from "@/components/site-shell";
 import { PageTitle } from "@/components/page-title";
 import { PostcardComposer } from "@/components/postcard/composer";
 import type { PostcardData } from "@/components/postcard/postcard";
 import { listApproved } from "@/lib/postcard-store";
 import { stampDate } from "@/lib/postcards";
-import { getDictionary } from "../dictionaries";
+import { getDictionary, getLocale } from "../dictionaries";
 
 /** The wall reflects moderation decisions, so it is never served stale. */
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = await getDictionary();
-  return {
-    title: `${dict.postcards.title.text} — Nilesh Suvarna`,
+  const [dict, locale] = await Promise.all([getDictionary(), getLocale()]);
+  return pageMetadata({
+    locale,
+    path: "/postcards",
+    title: dict.postcards.title.text,
     description: dict.postcards.intro,
-  };
+  });
 }
 
 export default async function Page() {

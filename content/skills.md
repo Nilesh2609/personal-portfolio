@@ -48,5 +48,5 @@
 - HTML5 & CSS3 by codeacademy
 
 ## Currently Learning
-- Vibe coding as a designer — shipping full products end-to-end using
-  AI-assisted development tools without a traditional dev background
+- Shipping full products end-to-end as a designer, using AI-assisted
+  development tools to take his own designs all the way to production

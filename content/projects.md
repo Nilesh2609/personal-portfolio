@@ -21,7 +21,8 @@ journey.
 **Outcomes:**
 - NPS scores consistently above 50
 
-**Status:** Handoff complete. Full case study available on request.
+**Status:** Handoff complete.
+**Link:** /work/hotel-rennschuh on this portfolio site
 
 ---
 
@@ -42,13 +43,13 @@ flows, unified IA, modern design system, design sprints, iterative
 validation.
 
 **Outcomes:**
-- 35% faster end-to-end campaign setup
-- 30% reduction in analyst-dependent report requests
-- Increased self-serve reporting adoption
-- 100+ component design system supporting faster feature shipping
+- Five disconnected tools consolidated into one workspace
+- 400+ internal users across sales and analysis working in the new workspace
+- 100+ component design system supporting consistent future work
+- Template-first reporting to reduce analyst dependency
 
 **Status:** Shipped.
-**Link:** nileshdesign.framer.website/projects/leadflo
+**Link:** /work/leadflo on this portfolio site
 
 ---
 
@@ -74,7 +75,7 @@ iterative prototyping, MS Clarity analytics for validation.
 - Designed free (TAM) and paid (SAM + Customer Fit) as one connected system
 
 **Status:** Shipped.
-**Link:** nileshdesign.framer.website/projects/tam-calculator
+**Link:** /work/tam-calculator on this portfolio site
 
 ---
 
@@ -102,7 +103,7 @@ mobile-first design, cook mode with step-by-step instructions.
 - Prepared pilot and success criteria for future testing
 
 **Status:** Design complete. Not yet developed.
-**Link:** nileshdesign.framer.website/projects/gusto
+**Link:** No public page — Gusto is not published on this portfolio site.
 
 ---
 

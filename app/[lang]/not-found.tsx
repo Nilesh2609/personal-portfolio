@@ -8,7 +8,7 @@ export default async function NotFound() {
   const nf = dict.notFound;
 
   return (
-    <main className="mx-auto flex w-full max-w-(--page-max) flex-col items-center gap-5 px-8 py-40 text-center">
+    <main id="content" className="mx-auto flex w-full max-w-(--page-max) flex-col items-center gap-5 px-8 py-40 text-center">
       <BrushHeading
         text={nf.heading.text}
         width={nf.heading.width}

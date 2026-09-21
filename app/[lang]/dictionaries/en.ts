@@ -48,6 +48,7 @@ export const dictionary = {
     homeLabel: "home",
     menu: "Menu",
     close: "Close",
+    skipToContent: "Skip to content",
   },
 
   footer: {
@@ -73,7 +74,7 @@ export const dictionary = {
     time: "Time",
     /** Kept in parts so each can carry its own hover label; shown joined with " · ". */
     copyright: [
-      "© Nilesh Suvarna 2026",
+      "© Nilesh Suvarna {year}",
       "all rights reserved",
       "human generated work",
       "created in Germany",
@@ -86,7 +87,7 @@ export const dictionary = {
 
   about: {
     hello: { text: "Hello there", width: 108, viewBoxWidth: 176 } as BrushText,
-    headline: "Three years designing products, now building them too.",
+    headline: "Three years across design roles, now building them too.",
     lead: "I've built user-centred products across hospitality, B2B SaaS and e-commerce — 0→1 platforms, design systems, and the unglamorous internal tools people actually live in all day.",
     close:
       "Based in Göttingen with a valid German work permit and an M.Sc. in UX Management & Design from PFH. Open to product, UX and design-engineering roles across Germany and Europe, and happy to relocate.",
@@ -126,7 +127,7 @@ export const dictionary = {
   chat: {
     title: { text: "Chatbot", width: 92, viewBoxWidth: 150 } as BrushText,
     label: "Chat with bot",
-    updated: "Last Knowledge updated · 15 May",
+    updated: "Knowledge last updated · {date}",
     headlineBefore: "Hey — I'm Nilesh's personal ",
     headlineBrush: {
       text: "chatbot",
@@ -220,6 +221,9 @@ export const dictionary = {
       from: "From",
     },
     required: "required",
+    charactersLeft: "{n} characters left",
+    signatureOptional:
+      "The signature is optional and is drawn with a mouse or finger.",
     cityRequired: "Add where you're writing from before you post.",
     signReminder: "Don't forget to sign before you post.",
     start: "Create your postcard",
@@ -276,12 +280,17 @@ export const dictionary = {
     back: "← back home",
   },
 
+  legal: {
+    privacy: "Privacy",
+    updated: "Last updated · {date}",
+  },
+
   language: {
     label: "Language",
-    en: "ENG",
+    en: "EN",
     de: "DE",
     marks: {
-      en: { text: "ENG", width: 35, viewBoxWidth: 62 } as BrushText,
+      en: { text: "EN", width: 21, viewBoxWidth: 38 } as BrushText,
       de: { text: "DE", width: 21, viewBoxWidth: 38 } as BrushText,
     },
   },

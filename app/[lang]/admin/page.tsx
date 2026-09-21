@@ -100,7 +100,7 @@ export default async function AdminPage({
   const { e } = await searchParams;
 
   const shell = (children: React.ReactNode) => (
-    <main className="mx-auto flex max-w-[820px] flex-col gap-8 px-6 py-14">
+    <main id="content" className="mx-auto flex max-w-[820px] flex-col gap-8 px-6 py-14">
       <h1 className="m-0 font-mono text-[13px] tracking-[.18em] uppercase">
         Postcard moderation
       </h1>

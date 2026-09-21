@@ -28,7 +28,7 @@ export const cursor = {
   previously: "Good people",
   /** Cities shown by name; the rest say what time of day it is there. */
   clocks: {
-    "Europe/Berlin": "Where I am",
+    "Europe/Berlin": "My time zone",
     "Asia/Kolkata": "Where I'm from",
   } as Record<string, string>,
   timeThere: [
@@ -55,6 +55,7 @@ export const cursor = {
   notFound: "Nothing here",
   /** One per copyright part. "Ja, wirklich" is German on purpose, in both languages. */
   copyright: ["Still going", "Not really", "Mostly", "Ja, wirklich"],
+  privacy: "What I collect",
   name: "That's me",
   stillHere: "Still here?",
   idle: "You found the paper",

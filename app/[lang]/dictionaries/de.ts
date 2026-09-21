@@ -3,7 +3,7 @@ import { cursor } from "./cursor/de";
 import type { Dictionary } from "./en";
 
 export const dictionary: Dictionary = {
-  tagline: "Produktdesigner, der die Sache auch zu Ende baut.",
+  tagline: "Produktdesigner, der es nicht beim Entwurf lässt.",
   wipBanner: "Aus dem Englischen übersetzt – nicht jedes Wort sitzt",
 
   profile: {
@@ -12,7 +12,7 @@ export const dictionary: Dictionary = {
       "Angetrieben von der Leidenschaft, eine bessere Zukunft zu gestalten — ich glaube, Design schafft Kultur, Kultur prägt Werte, und Werte bestimmen unsere Zukunft.",
     previously: {
       lead: "Zuletzt @Hotel Rennschuh GmbH",
-      cta: "auf der Suche nach dem Nächsten",
+      cta: "auf der Suche nach dem nächsten Kapitel",
     },
   },
 
@@ -51,6 +51,7 @@ export const dictionary: Dictionary = {
     homeLabel: "Startseite",
     menu: "Menü",
     close: "Schließen",
+    skipToContent: "Zum Inhalt springen",
   },
 
   footer: {
@@ -75,7 +76,7 @@ export const dictionary: Dictionary = {
     elsewhere: "Anderswo",
     time: "Zeit",
     copyright: [
-      "© Nilesh Suvarna 2026",
+      "© Nilesh Suvarna {year}",
       "alle Rechte vorbehalten",
       "von Hand gemacht",
       "erstellt in Deutschland",
@@ -88,10 +89,10 @@ export const dictionary: Dictionary = {
 
   about: {
     hello: { text: "Hallo", width: 66, viewBoxWidth: 107 } as BrushText,
-    headline: "Drei Jahre Produkte gestaltet — und inzwischen auch gebaut.",
-    lead: "Ich habe nutzerzentrierte Produkte in Hotellerie, B2B-SaaS und E-Commerce gebaut — 0→1-Plattformen, Designsysteme und die unscheinbaren internen Werkzeuge, in denen Menschen den ganzen Tag arbeiten.",
+    headline: "Drei Jahre im Design, inzwischen baue ich auch selbst.",
+    lead: "Ich habe nutzerzentrierte Produkte in der Hotellerie, im B2B-SaaS-Bereich und im E-Commerce gebaut — 0→1-Plattformen, Designsysteme und die unscheinbaren internen Werkzeuge, in denen Menschen den ganzen Tag arbeiten.",
     close:
-      "Wohnhaft in Göttingen, mit gültiger deutscher Arbeitserlaubnis und einem M.Sc. in UX Management & Design der PFH. Offen für Rollen in Produkt, UX und Design Engineering in Deutschland und Europa — ein Umzug ist jederzeit möglich.",
+      "Zu Hause in Göttingen, mit gültiger deutscher Arbeitserlaubnis und einem M.Sc. in UX Management & Design von der PFH. Offen für Positionen im Produkt-, UX- und Design-Engineering-Bereich in Deutschland und Europa. Ein Umzug ist jederzeit möglich.",
     portraitLabel: "Nilesh in den bayerischen Alpen",
     portraitCaption: "Sonne tanken in Bayern ✦ Aug. 2026",
     favourites: {
@@ -128,7 +129,7 @@ export const dictionary: Dictionary = {
   chat: {
     title: { text: "Chatbot", width: 92, viewBoxWidth: 150 } as BrushText,
     label: "Mit Bot chatten",
-    updated: "Wissen zuletzt aktualisiert · 15. Mai",
+    updated: "Wissen zuletzt aktualisiert · {date}",
     headlineBefore: "Hey — ich bin Nileshs persönlicher ",
     headlineBrush: {
       text: "Chatbot",
@@ -137,7 +138,7 @@ export const dictionary: Dictionary = {
     } as BrushText,
     headlineAfter: ".",
     intro:
-      "Frag mich zur Arbeit, zum Prozess oder danach, was als Nächstes kommt.",
+      "Frag nach der Arbeit, dem Prozess oder danach, was als Nächstes kommt.",
     promptsLabel: "Frag zum Beispiel",
     prompts: [
       "Erzähl mir von dir",
@@ -163,11 +164,11 @@ export const dictionary: Dictionary = {
   },
 
   work: {
-    back: "zurück zur Arbeit",
+    back: "zurück zu den Arbeiten",
     backMark: {
-      text: "zurück zur Arbeit",
-      width: 160,
-      viewBoxWidth: 228,
+      text: "zurück zu den Arbeiten",
+      width: 204,
+      viewBoxWidth: 290,
     } as BrushText,
     contents: "Auf dieser Seite",
     details: "Details",
@@ -188,27 +189,26 @@ export const dictionary: Dictionary = {
     impact: "Wirkung",
     overview: "Überblick",
     process: "Vorgehen",
-    // TODO(de): translate the idea, steps and takeaway labels.
-    idea: "The idea",
+    idea: "Die Idee",
     why: "Warum ich es gebaut habe",
-    steps: "How it works",
+    steps: "So funktioniert es",
     decisions: "Zentrale Entscheidungen",
-    takeaway: "What I took from it",
+    takeaway: "Was ich mitgenommen habe",
     next: "Nächste Fallstudie",
-    nextLead: "Sieh dir an: ",
+    nextLead: "Als Nächstes: ",
     exploreLabel: "Bevor du gehst",
     exploreTitle: "Postkarten",
     exploreBody:
-      "Lass die Welt wissen, dass du hier warst — wähl deine Stadt, unterschreib sie und häng sie an die Wand.",
+      "Zeig, dass du hier warst — wähl deine Stadt, unterschreib die Karte und häng sie an die Wand.",
   },
 
   postcardComposer: {
-    city: "Von wo du schreibst",
+    city: "Woher du schreibst",
     cityPlaceholder: "Hamburg",
     name: "Unterschrieben",
     namePlaceholder: "Dein Name",
     reroll: "Nochmal",
-    message: "Teile einen Gedanken",
+    message: "Schreib einen Gedanken",
     paper: "Papier",
     papers: { aged: "Vergilbt", airmail: "Luftpost", paravion: "Par avion" },
     signatureHint: "Auf der Karte unterschrieben",
@@ -218,14 +218,19 @@ export const dictionary: Dictionary = {
       cityPlaceholder: "Hamburg",
       namePlaceholder: "Dein Name",
       cardLabel: "Postkarte",
-      messageHeader: "Dieser Raum für Mitteilungen",
+      messageHeader: "Raum für Mitteilungen",
       addressLabel: "Anschrift",
       postmarkLegend: "Par avion",
       from: "Von",
     },
     required: "Pflichtfeld",
-    cityRequired: "Trag ein, von wo du schreibst, bevor du sie abschickst.",
-    signReminder: "Vergiss nicht zu unterschreiben, bevor du sie abschickst.",
+    charactersLeft: "noch {n} Zeichen",
+    signatureOptional:
+      "Die Unterschrift ist optional und wird mit Maus oder Finger gezeichnet.",
+    cityRequired:
+      "Trag ein, woher du schreibst, bevor du die Karte abschickst.",
+    signReminder:
+      "Vergiss nicht zu unterschreiben, bevor du die Karte abschickst.",
     start: "Postkarte schreiben",
     startMark: {
       text: "Postkarte schreiben",
@@ -254,7 +259,7 @@ export const dictionary: Dictionary = {
     postLimited:
       "Das sind schon ein paar Postkarten — in einer Stunde geht die nächste.",
     wallEmpty: "Noch keine Postkarten an der Wand.",
-    reviewNote: "Sie kommt sofort an die Wand.",
+    reviewNote: "Die Karte kommt sofort an die Wand.",
     wallLabel: "An der Wand",
     flipLabel: "Postkarte umdrehen",
     cursor: {
@@ -276,16 +281,21 @@ export const dictionary: Dictionary = {
       width: "min(100%, 420px)",
       viewBoxWidth: 590,
     } as BrushText,
-    body: "Hier ist noch nichts gebaut",
+    body: "Hier ist noch nichts entstanden",
     back: "← zurück zur Startseite",
+  },
+
+  legal: {
+    privacy: "Datenschutz",
+    updated: "Zuletzt geändert · {date}",
   },
 
   language: {
     label: "Sprache",
-    en: "ENG",
+    en: "EN",
     de: "DE",
     marks: {
-      en: { text: "ENG", width: 35, viewBoxWidth: 62 } as BrushText,
+      en: { text: "EN", width: 21, viewBoxWidth: 38 } as BrushText,
       de: { text: "DE", width: 21, viewBoxWidth: 38 } as BrushText,
     },
   },

@@ -3,6 +3,9 @@
 @import "shadcn/tailwind.css";
 
 @theme inline {
+  /* The side rail needs its full width to read; below this the header takes over. */
+  --breakpoint-rail: 1200px;
+
   --font-sans: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-newsreader), Georgia, serif;
   --font-mono: var(--font-dm-mono), ui-monospace, monospace;

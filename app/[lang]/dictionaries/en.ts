@@ -33,7 +33,7 @@ export const dictionary = {
       "Experiments",
       "Postcards",
       "Journal",
-      "Chat with bot",
+      "Chat with my bot",
     ],
     latestLogs: {
       text: "Latest logs",
@@ -60,7 +60,7 @@ export const dictionary = {
       { text: "Experiments", width: 108, viewBoxWidth: 155 },
       { text: "Postcards", width: 84, viewBoxWidth: 121 },
       { text: "Journal", width: 63, viewBoxWidth: 91 },
-      { text: "Chat with bot", width: 122, viewBoxWidth: 175 },
+      { text: "Chat with my bot", width: 150, viewBoxWidth: 215 },
     ] as BrushText[],
     copyLink: "Copy link to this portfolio",
     copyLinkMark: {
@@ -126,7 +126,7 @@ export const dictionary = {
 
   chat: {
     title: { text: "Chatbot", width: 92, viewBoxWidth: 150 } as BrushText,
-    label: "Chat with bot",
+    label: "Chat with my bot",
     updated: "Knowledge last updated · {date}",
     headlineBefore: "Hey — I'm Nilesh's personal ",
     headlineBrush: {

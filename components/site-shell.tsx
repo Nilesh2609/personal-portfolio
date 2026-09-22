@@ -78,12 +78,12 @@ export async function SiteShell({
       </MobileHeader>
 
       <main id="content" className="mx-auto w-full max-w-(--page-max) px-4 md:px-8">
-        <div className="grid grid-cols-1 items-start gap-11 pt-6 pb-26 md:pt-8 lg:grid-cols-[280px_15px_1fr]">
-          <div className="hidden flex-col gap-[46px] md:flex lg:sticky lg:top-[calc(var(--wip-h)+2rem)]">
+        <div className="grid grid-cols-1 items-start gap-11 pt-6 pb-26 md:pt-8 rail:grid-cols-[280px_15px_1fr]">
+          <div className="hidden flex-col gap-[46px] rail:flex rail:sticky rail:top-[calc(var(--wip-h)+2rem)]">
             {sidebar ?? makePanels(profileAsHeading)}
           </div>
 
-          <VerticalRule className="hidden lg:block" />
+          <VerticalRule className="hidden rail:block" />
 
           <div className={cn("flex min-w-0 flex-col gap-15", contentClassName)}>
             {children}

@@ -22,7 +22,7 @@ export default async function Home() {
       <SplashScreen tagline={dict.profile.role} />
       <PersonSchema jobTitle={dict.profile.role} description={dict.tagline} />
       <SiteShell currentIndex={0} profileAsHeading>
-        <div className="hidden items-center gap-4 px-0.5 pt-1.5 md:flex">
+        <div className="hidden items-center gap-4 px-0.5 pt-1.5 rail:flex">
           <LocalClock
             label={CLOCKS[0].label}
             timeZone={CLOCKS[0].timeZone}
@@ -36,7 +36,7 @@ export default async function Home() {
         </div>
 
         {/* The desktop sidebar carries this; on a phone it is hidden, so the page states who this is first. */}
-        <div className="md:hidden">
+        <div className="rail:hidden">
           <ProfilePanel compact asHeading />
         </div>
 

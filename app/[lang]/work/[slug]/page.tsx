@@ -23,6 +23,7 @@ import {
   getSideProjectContents,
 } from "@/components/case-study/side-project";
 import { CaseStudyRail } from "@/components/case-study/rail";
+import { ContentsFab } from "@/components/case-study/contents-fab";
 import { RecordVisit } from "@/components/case-study/record-visit";
 import {
   OG_LOCALE,
@@ -107,8 +108,9 @@ export default async function CaseStudyPage({
       }
     >
       <RecordVisit slug={slug} />
+      <ContentsFab heading={w.contents} items={contents} />
       {/* The rail carries the way back where it is shown; this is its stand-in. */}
-      <span className="-ml-1 self-start md:hidden">
+      <span className="-ml-1 self-start rail:hidden">
         <BracketLink
           href={backHref}
           label={w.back}

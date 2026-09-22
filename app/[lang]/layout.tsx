@@ -5,6 +5,7 @@ import "../globals.css";
 import { SITE_NAME, SITE_URL } from "@/lib/constants";
 import { LOCALES, OG_LOCALE, localeAlternates, localePath } from "@/lib/i18n";
 import { InkFilters } from "@/components/ink/filters";
+import { InkBoil } from "@/components/ink/ink-boil";
 import { Footer } from "@/components/footer";
 import { WipBanner } from "@/components/wip-banner";
 import { CustomCursor } from "@/components/custom-cursor";
@@ -92,6 +93,7 @@ export default async function RootLayout({
           {dict.nav.skipToContent}
         </a>
         <InkFilters />
+        <InkBoil />
         <WipBanner />
         {children}
         <Footer />

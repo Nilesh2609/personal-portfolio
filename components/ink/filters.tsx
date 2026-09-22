@@ -16,6 +16,8 @@
  * margin it needs. **If you raise a `scale`, widen that filter's region to
  * match**, or the edge will be clipped flat.
  */
+import { INK_BOIL } from "@/lib/constants";
+
 export function InkFilters() {
   return (
     <svg
@@ -318,17 +320,20 @@ export function InkFilters() {
           width="140%"
           height="150%"
         >
+          {/* InkBoil swaps this seed to redraw the strokes; see INK_BOIL. */}
           <feTurbulence
+            id={INK_BOIL.noiseId}
             type="fractalNoise"
-            baseFrequency="0.02 0.15"
+            baseFrequency={INK_BOIL.frames[0].freq}
             numOctaves="3"
-            seed="7"
+            seed={INK_BOIL.frames[0].seed}
             result="noise"
           />
           <feDisplacementMap
+            id={INK_BOIL.displaceId}
             in="SourceGraphic"
             in2="noise"
-            scale="5"
+            scale={INK_BOIL.frames[0].scale}
             xChannelSelector="R"
             yChannelSelector="G"
             result="displaced"

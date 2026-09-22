@@ -94,6 +94,35 @@ export const INK_EDGE_OPACITY = { rest: 0.42, hot: 0.75 } as const;
 /** localStorage key holding the case study slugs this browser has opened. */
 export const VISITED_WORK_KEY = "visited-work";
 
+/**
+ * The signature is redrawn on a loop, the way a hand-drawn line boils between
+ * frames: each frame reseeds the ink noise and changes its grain, how far it
+ * pushes the strokes, how heavy the nib is and how the whole word sits.
+ */
+export const INK_BOIL = {
+  noiseId: "sgInkNoise",
+  displaceId: "sgInkDisplace",
+  /** Set on the root; NameMark reads them so every mark boils in step. */
+  tiltVar: "--sg-tilt",
+  strokeVar: "--sg-stroke",
+  /** Twelve frames at two a second — slow enough to read each drawing. */
+  ms: 500,
+  frames: [
+    { seed: 7, scale: 5, freq: "0.02 0.15", tilt: -1.4, stroke: 2.2 },
+    { seed: 21, scale: 8.5, freq: "0.03 0.19", tilt: 0.9, stroke: 3 },
+    { seed: 13, scale: 3.5, freq: "0.015 0.11", tilt: 1.6, stroke: 1.7 },
+    { seed: 4, scale: 7, freq: "0.025 0.17", tilt: -0.6, stroke: 2.7 },
+    { seed: 31, scale: 9.5, freq: "0.035 0.22", tilt: 1.2, stroke: 2 },
+    { seed: 17, scale: 4.2, freq: "0.018 0.13", tilt: -1.7, stroke: 3.2 },
+    { seed: 42, scale: 6.5, freq: "0.022 0.16", tilt: 0.3, stroke: 2.4 },
+    { seed: 9, scale: 9, freq: "0.032 0.2", tilt: -1.1, stroke: 1.8 },
+    { seed: 26, scale: 3.8, freq: "0.016 0.12", tilt: 1.5, stroke: 2.9 },
+    { seed: 11, scale: 7.5, freq: "0.028 0.18", tilt: -0.4, stroke: 2.1 },
+    { seed: 38, scale: 5.5, freq: "0.02 0.14", tilt: 1, stroke: 3.1 },
+    { seed: 2, scale: 8, freq: "0.03 0.21", tilt: -1.5, stroke: 1.9 },
+  ],
+} as const;
+
 /** The paper-ball cursor that unfolds into a torn strip. Drawn by CustomCursor; globals.css hides the native pointer. */
 export const CUSTOM_CURSOR = {
   hoverQuery: "(hover: hover)",

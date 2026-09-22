@@ -1,4 +1,4 @@
-import { SITE_NAME } from "@/lib/constants";
+import { INK_BOIL, SITE_NAME } from "@/lib/constants";
 
 export function NameMark({
   width = 188,
@@ -13,7 +13,13 @@ export function NameMark({
       <svg
         viewBox="0 0 182 82"
         aria-hidden="true"
-        style={{ display: "block", width, height: "auto", overflow: "visible" }}
+        style={{
+          display: "block",
+          width,
+          height: "auto",
+          overflow: "visible",
+          rotate: `var(${INK_BOIL.tiltVar}, 0deg)`,
+        }}
       >
         <g clipPath={reveal ? "url(#sgReveal)" : undefined}>
           <text
@@ -21,11 +27,14 @@ export function NameMark({
             y="60"
             fill="var(--color-seal)"
             stroke="var(--color-seal)"
-            strokeWidth="2.2"
             strokeLinejoin="round"
             paintOrder="stroke"
             filter="url(#sgInkRough)"
-            style={{ fontFamily: "var(--font-brush), cursive", fontSize: 62 }}
+            style={{
+              fontFamily: "var(--font-brush), cursive",
+              fontSize: 62,
+              strokeWidth: `var(${INK_BOIL.strokeVar}, ${INK_BOIL.frames[0].stroke}px)`,
+            }}
           >
             Nilesh S
           </text>

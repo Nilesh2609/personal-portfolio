@@ -1,7 +1,6 @@
 import { SplashScreen } from "@/components/splash-screen";
 import { SiteShell } from "@/components/site-shell";
 import { CaseCard } from "@/components/case-card";
-import { ProfilePanel } from "@/components/profile-panel";
 import { PersonSchema } from "@/components/person-schema";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { LanguageSwitch } from "@/components/language-switch";
@@ -11,7 +10,7 @@ import {
   caseStudySlugs,
   featuredSlugs,
 } from "@/lib/case-studies";
-import { CLOCKS } from "@/lib/constants";
+import { CLOCKS, SITE_NAME } from "@/lib/constants";
 import { getDictionary, getLocale } from "./dictionaries";
 
 export default async function Home() {
@@ -35,10 +34,8 @@ export default async function Home() {
           <LanguageSwitch />
         </div>
 
-        {/* The desktop sidebar carries this; on a phone it is hidden, so the page states who this is first. */}
-        <div className="rail:hidden">
-          <ProfilePanel compact asHeading />
-        </div>
+        {/* The rail carries the visible name; below it the header does, so the page keeps only the heading itself. */}
+        <h1 className="sr-only rail:hidden">{SITE_NAME}</h1>
 
         <div
           id="work"

@@ -91,6 +91,9 @@ export const REVEAL_STAGGER_MS = 70;
 /** Torn-edge outlines on black paper: readable at rest, brighter under the cursor. */
 export const INK_EDGE_OPACITY = { rest: 0.42, hot: 0.75 } as const;
 
+/** The bot reads before it writes, and the log is one request long, so one state carries the whole wait. */
+export const CHAT_ORB = { state: "searching", size: 20 } as const;
+
 /** localStorage key holding the case study slugs this browser has opened. */
 export const VISITED_WORK_KEY = "visited-work";
 

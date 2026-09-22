@@ -1,12 +1,13 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { ThinkingOrb } from "thinking-orbs";
 import { cn } from "@/lib/utils";
 import { BrushRule } from "@/components/ink/brush-rule";
 import { Seal } from "@/components/ink/seal";
 import { TornEdge } from "@/components/ink/torn-edge";
 import { BracketLink } from "@/components/ink/bracket-link";
-import { INK_EDGE_OPACITY, PAPER_SHADOW } from "@/lib/constants";
+import { CHAT_ORB, INK_EDGE_OPACITY, PAPER_SHADOW } from "@/lib/constants";
 import type { BrushText, Locale } from "@/lib/i18n";
 
 type Message = { role: "bot" | "you"; text: string };
@@ -192,20 +193,15 @@ export function ChatPanel({
                   <Seal size={9} rotate={-7} color="var(--color-on-ink-mark)" />
                   {copy.bot}
                 </span>
-                <span
-                  role="status"
-                  aria-label={copy.thinking}
-                  className="flex items-center gap-1.5 py-1.5"
-                >
-                  {[0, 1, 2].map((i) => (
-                    <span
-                      key={i}
-                      className="bg-on-ink-muted size-[5px] rounded-full"
-                      style={{
-                        animation: `chat-dot 1.1s ease-in-out ${i * 0.16}s infinite`,
-                      }}
-                    />
-                  ))}
+                <span className="flex items-center py-1.5">
+                  <ThinkingOrb
+                    state={CHAT_ORB.state}
+                    size={CHAT_ORB.size}
+                    /* The log is printed on black paper, so the dots are the light ink. */
+                    theme="dark"
+                    aria-label={copy.thinking}
+                    className="opacity-80"
+                  />
                 </span>
               </div>
             )}

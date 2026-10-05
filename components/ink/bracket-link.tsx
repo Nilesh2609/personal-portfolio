@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
-import { EXTERNAL_HREF } from "@/lib/constants";
+import { NEW_TAB_HREF } from "@/lib/constants";
 import { BrushHeading } from "@/components/ink/brush-heading";
 import type { BrushText } from "@/lib/i18n";
 
@@ -168,7 +168,7 @@ export function BracketLink({
       shift={shift}
     />
   );
-  const external = href !== undefined && EXTERNAL_HREF.test(href);
+  const newTab = href !== undefined && NEW_TAB_HREF.test(href);
   // A disabled link has no disabled attribute to lean on, so it stops being a link.
   if (href && disabled) return <span {...shared}>{inner}</span>;
   return href ? (
@@ -177,8 +177,8 @@ export function BracketLink({
       data-cursor-label={cursorLabel}
       data-cursor-egg={cursorEgg?.kind}
       data-cursor-label-egg={cursorEgg?.label}
-      target={external ? "_blank" : undefined}
-      rel={external ? "noopener noreferrer" : undefined}
+      target={newTab ? "_blank" : undefined}
+      rel={newTab ? "noopener noreferrer" : undefined}
       {...shared}
     >
       {inner}

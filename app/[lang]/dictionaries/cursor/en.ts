@@ -17,7 +17,7 @@ export const cursor = {
   ],
   contact: {
     email: "Say hello",
-    resume: "Opens a Google Doc",
+    resume: "Opens a PDF",
     linkedin: "Connect, I guess",
   },
   eggs: { email: "Just email me", resume: "Take your time" },

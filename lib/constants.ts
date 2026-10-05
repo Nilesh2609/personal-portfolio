@@ -13,12 +13,15 @@ export const SITE_URL = (
 export const SOCIAL_LINKS = {
   email: "work.with.nileshsuvarna@gmail.com",
   linkedin: "https://www.linkedin.com/in/nilesh-suvarna/",
-  resume:
-    "https://docs.google.com/document/d/1f7O_lPE4H_WWewNV0y0-saXPUUGzFUj5s2rgRUdEj4c/preview",
+  /** Served from public/; the date in the name is the version, so an update is never a stale cache. */
+  resume: "/nilesh-suvarna-resume-2026-10.pdf",
 } as const;
 
-/** Links to other sites always open in a new tab, so the portfolio stays open behind them. */
-export const EXTERNAL_HREF = /^https?:\/\//;
+/**
+ * Opened in a new tab, so the portfolio stays open behind them: other sites,
+ * and the résumé, which otherwise hands the page over to a PDF viewer.
+ */
+export const NEW_TAB_HREF = /^https?:\/\/|\.pdf$/;
 
 export const POSTCARDS_PATH = "/postcards";
 

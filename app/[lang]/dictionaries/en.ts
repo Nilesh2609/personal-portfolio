@@ -10,10 +10,10 @@ export const dictionary = {
     role: "Product designer & design engineer",
     intro:
       "Driven by the passion for designing a better future — I believe design creates culture, culture shapes values, and values determine our future.",
-    /** The lead-in and the call to action carry their own hover labels; the call to action links to email. */
-    previously: {
-      lead: "Previously @Hotel Rennschuh GmbH",
-      cta: "looking for my next job",
+    /** Both halves carry their own hover label; the employer links out to them. */
+    current: {
+      title: "Senior AI trainer - User Experience",
+      employer: "@Micro1",
     },
   },
 

@@ -25,9 +25,9 @@ export const cursor: CursorLabels = {
   eggs: { email: "Schreib mir einfach", resume: "Lass dir Zeit" },
   copyLink: "Für den Gruppenchat",
   viewAll: "Kommt bald",
-  nextJob: "Lass uns reden",
+  currentRole: "Der Hauptjob",
+  employer: "Gute Leute",
   weekend: "Arbeitet offenbar",
-  previously: "Gute Leute",
   clocks: {
     "Europe/Berlin": "Meine Zeitzone",
     "Asia/Kolkata": "Da komme ich her",

@@ -77,17 +77,18 @@ export async function ProfilePanel({
         </p>
       )}
       <span className="text-taupe-text text-[14px] italic">
-        <span data-cursor-label={dict.cursor.previously}>
-          {dict.profile.previously.lead}
-        </span>
-        {" — "}
+        <span data-cursor-label={dict.cursor.currentRole}>
+          {dict.profile.current.title}
+        </span>{" "}
         <a
-          href={`mailto:${SOCIAL_LINKS.email}`}
-          data-cursor-label={dict.cursor.nextJob}
+          href={SOCIAL_LINKS.employer}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-cursor-label={dict.cursor.employer}
           data-cursor-label-fn={WEEKEND_LABEL_FN}
           data-cursor-label-weekend={dict.cursor.weekend}
         >
-          {dict.profile.previously.cta}
+          {dict.profile.current.employer}
         </a>
       </span>
       <div className="text-ink -my-1 leading-none">

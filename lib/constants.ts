@@ -15,6 +15,7 @@ export const SOCIAL_LINKS = {
   linkedin: "https://www.linkedin.com/in/nilesh-suvarna/",
   /** Served from public/; the date in the name is the version, so an update is never a stale cache. */
   resume: "/nilesh-suvarna-resume-2026-10.pdf",
+  employer: "https://www.micro1.ai",
 } as const;
 
 /**

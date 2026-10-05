@@ -10,9 +10,9 @@ export const dictionary: Dictionary = {
     role: "Produktdesigner & Design Engineer",
     intro:
       "Angetrieben von der Leidenschaft, eine bessere Zukunft zu gestalten — ich glaube, Design schafft Kultur, Kultur prägt Werte, und Werte bestimmen unsere Zukunft.",
-    previously: {
-      lead: "Zuletzt @Hotel Rennschuh GmbH",
-      cta: "auf der Suche nach dem nächsten Kapitel",
+    current: {
+      title: "Senior AI Trainer - User Experience",
+      employer: "@Micro1",
     },
   },
 

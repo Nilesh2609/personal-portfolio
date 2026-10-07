@@ -103,6 +103,9 @@
   /* The design is ink on paper at any OS setting; say so, or the browser
      dark-styles scrollbars and unstyled form controls on a dark system. */
   color-scheme: light;
+  /* Thumb then track: a seal-red marker down the margin, on bare paper.
+     Inherited, so every scroll container takes it unless it says otherwise. */
+  scrollbar-color: var(--color-seal) var(--color-paper);
 }
 
 /* A locale without the strip gives its height back. */

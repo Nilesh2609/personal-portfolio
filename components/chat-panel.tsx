@@ -143,7 +143,8 @@ export function ChatPanel({
         <div
           ref={logRef}
           aria-live="polite"
-          className="relative flex min-h-0 flex-1 flex-col overflow-y-auto px-6 pt-7 pb-2 md:px-9 md:pt-9"
+          /* Black paper: seal red only reaches 2.6:1 here, so the thumb is terracotta. */
+          className="relative flex min-h-0 flex-1 flex-col overflow-y-auto px-6 pt-7 pb-2 [scrollbar-color:var(--color-on-ink-mark)_var(--color-ink)] md:px-9 md:pt-9"
         >
           <div className="mt-auto flex flex-col gap-5">
             {messages.map((message, i) => {

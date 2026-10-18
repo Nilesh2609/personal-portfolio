@@ -295,6 +295,7 @@ export const dictionary: Dictionary = {
       note: "Alles andere auf dieser Seite — die Texte, die Zeichnungen, der Code — ist von mir.",
     },
     privacy: "Datenschutz",
+    impressum: "Impressum",
     updated: "Zuletzt geändert · {date}",
   },
 

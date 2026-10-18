@@ -54,6 +54,7 @@ export const cursor: CursorLabels = {
   notFound: "Hier ist nichts",
   copyright: ["Läuft noch", "Nicht wirklich", "Meistens", "Ja, wirklich"],
   privacy: "Was ich erhebe",
+  impressum: "Das Pflichtprogramm",
   credits: "Wessen Foto von wem",
   name: "Das bin ich",
   stillHere: "Noch da?",

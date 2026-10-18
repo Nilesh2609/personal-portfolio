@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { caseStudySlugs } from "@/lib/case-studies";
-import { CREDITS_PATH, PRIVACY_PATH } from "@/lib/constants";
+import { CREDITS_PATH, IMPRESSUM_PATH, PRIVACY_PATH } from "@/lib/constants";
 import { LOCALES, localeUrl, type Locale } from "@/lib/i18n";
 
 /** Every page worth indexing, with the weight it deserves against the others. */
@@ -23,6 +23,7 @@ const PATHS: {
   // Indexed deliberately: a legal page a search engine cannot find is one a
   // visitor looking for it may not find either.
   { path: PRIVACY_PATH, priority: 0.2, changeFrequency: "monthly" },
+  { path: IMPRESSUM_PATH, priority: 0.2, changeFrequency: "monthly" },
   { path: CREDITS_PATH, priority: 0.2, changeFrequency: "monthly" },
 ];
 

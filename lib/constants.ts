@@ -30,6 +30,18 @@ export const PRIVACY_PATH = "/privacy";
 
 export const CREDITS_PATH = "/credits";
 
+export const IMPRESSUM_PATH = "/impressum";
+
+/**
+ * The ladungsfähige Anschrift § 5 DDG requires on the Impressum: somewhere post
+ * can actually be served, so a PO box will not do. Printed line by line.
+ */
+export const POSTAL_ADDRESS = [
+  "Kasseler Landstraße 95",
+  "37081 Göttingen",
+  "Deutschland",
+] as const;
+
 /** Shown on the privacy page. Bump it whenever that page's wording changes. */
 export const LEGAL_UPDATED = "2026-09-20";
 

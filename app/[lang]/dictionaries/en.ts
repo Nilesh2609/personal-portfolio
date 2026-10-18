@@ -290,6 +290,8 @@ export const dictionary = {
       note: "Everything else on this site — the writing, the drawings, the code — is mine.",
     },
     privacy: "Privacy",
+    /** The German legal term, kept in both languages: it is what people look for. */
+    impressum: "Impressum",
     updated: "Last updated · {date}",
   },
 

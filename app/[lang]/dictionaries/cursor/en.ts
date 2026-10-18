@@ -23,10 +23,9 @@ export const cursor = {
   eggs: { email: "Just email me", resume: "Take your time" },
   copyLink: "For the group chat",
   viewAll: "Coming soon",
-  currentRole: "The day job",
-  employer: "Good people",
-  /** Replaces the employer label on a Saturday or Sunday. */
+  nextJob: "Let's talk",
   weekend: "Working, apparently",
+  previously: "Good people",
   /** Cities shown by name; the rest say what time of day it is there. */
   clocks: {
     "Europe/Berlin": "My time zone",

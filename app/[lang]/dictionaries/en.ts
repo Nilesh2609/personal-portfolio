@@ -12,7 +12,7 @@ export const dictionary = {
       "Driven by the passion for designing a better future — I believe design creates culture, culture shapes values, and values determine our future.",
     /** The lead-in and the call to action carry their own hover labels; the call to action links to email. */
     previously: {
-      lead: "Previously @Micro1",
+      lead: "Previously @Hotel Rennschuh GmbH",
       cta: "looking for my next job",
     },
   },

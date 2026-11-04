@@ -1,0 +1,2 @@
+# PDFs are binary; without this git diffs them as text and may rewrite line endings.
+*.pdf binary

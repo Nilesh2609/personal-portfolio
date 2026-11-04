@@ -14,7 +14,7 @@ export const SOCIAL_LINKS = {
   email: "work.with.nileshsuvarna@gmail.com",
   linkedin: "https://www.linkedin.com/in/nilesh-suvarna/",
   /** Served from public/; the date in the name is the version, so an update is never a stale cache. */
-  resume: "/nilesh-suvarna-resume-2026-10-28.pdf",
+  resume: "/nilesh-suvarna-resume-2026-11-04.pdf",
 } as const;
 
 /**

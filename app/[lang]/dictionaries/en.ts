@@ -42,7 +42,20 @@ export const dictionary = {
     } as BrushText,
     logsEmpty:
       "Nothing logged yet — the first journal entries are being written.",
-    logs: [] as { kind: string; label: string }[],
+    logs: [
+      {
+        kind: "Case study",
+        label: "Three hotel AI prototypes are up in Experiments",
+      },
+      {
+        kind: "Prototype",
+        label: "A tap at the door, instead of a paper sheet for fifty people",
+      },
+      {
+        kind: "Writing",
+        label: "Rewrote the nileshai case study to sound less like a robot",
+      },
+    ] as { kind: string; label: string }[],
     viewAll: "View all",
     viewAllMark: { text: "View all", width: 67, viewBoxWidth: 96 } as BrushText,
     homeLabel: "home",
@@ -122,7 +135,7 @@ export const dictionary = {
     title: { text: "Journal", width: 92, viewBoxWidth: 150 } as BrushText,
     intro:
       "Notes on process, half-formed opinions, and things worth writing down.",
-    status: "First entries are being written",
+    status: "Short entries are in the log. Longer ones are coming.",
   },
 
   chat: {

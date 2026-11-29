@@ -41,7 +41,20 @@ export const dictionary: Dictionary = {
     } as BrushText,
     logsEmpty:
       "Noch nichts protokolliert — die ersten Journal-Einträge entstehen gerade.",
-    logs: [],
+    logs: [
+      {
+        kind: "Case Study",
+        label: "Drei KI-Prototypen fürs Hotel stehen jetzt in den Experimenten",
+      },
+      {
+        kind: "Prototyp",
+        label: "Ein Tippen an der Tür statt eines Zettels für fünfzig Leute",
+      },
+      {
+        kind: "Text",
+        label: "Die nileshai-Case-Study neu geschrieben, weniger nach Roboter",
+      },
+    ],
     viewAll: "Alle ansehen",
     viewAllMark: {
       text: "Alle ansehen",
@@ -123,7 +136,7 @@ export const dictionary: Dictionary = {
     title: { text: "Journal", width: 92, viewBoxWidth: 150 } as BrushText,
     intro:
       "Notizen zum Prozess, halbfertige Meinungen und Dinge, die es wert sind, aufgeschrieben zu werden.",
-    status: "Die ersten Einträge entstehen gerade",
+    status: "Kurze Einträge stehen im Log. Längere kommen noch.",
   },
 
   chat: {

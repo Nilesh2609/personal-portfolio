@@ -135,7 +135,8 @@ export const dictionary = {
     title: { text: "Journal", width: 92, viewBoxWidth: 150 } as BrushText,
     intro:
       "Notes on process, half-formed opinions, and things worth writing down.",
-    status: "Short entries are in the log. Longer ones are coming.",
+    status: "First entries are being written",
+    more: "Longer entries are coming",
   },
 
   chat: {

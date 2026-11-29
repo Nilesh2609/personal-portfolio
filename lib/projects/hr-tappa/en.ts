@@ -8,7 +8,7 @@ export const entry: SideProjectEntry = {
     title: "HR-Tappa",
     oneLiner:
       "I replaced a fifty-person paper time sheet with a sticker by the door.",
-    tags: ["Prototype", "Convex", "Working time law"],
+    tags: ["Prototype", "Convex"],
     cover: "/plate-tappa-cover-en.webp",
     viewed: false,
   },

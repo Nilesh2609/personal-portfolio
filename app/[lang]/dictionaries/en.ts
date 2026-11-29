@@ -7,7 +7,7 @@ export const dictionary = {
   wipBanner: null as string | null,
 
   profile: {
-    role: "Product designer & design engineer",
+    role: "AI Product Designer",
     intro:
       "Driven by the passion for designing a better future — I believe design creates culture, culture shapes values, and values determine our future.",
     /** The lead-in and the call to action carry their own hover labels; the call to action links to email. */
@@ -105,6 +105,7 @@ export const dictionary = {
 
   experiments: {
     title: { text: "Experiments", width: 142, viewBoxWidth: 232 } as BrushText,
+    /** Search results only: the page itself goes straight from the title to the cards. */
     intro:
       "Things built with AI in an evening or two — smaller than a case study, shipped anyway.",
     imageLabel: "project image",
@@ -162,6 +163,14 @@ export const dictionary = {
 
   work: {
     back: "back to work",
+    backToExperiments: "back to experiments",
+    backToExperimentsMark: {
+      text: "back to experiments",
+      width: 177,
+      viewBoxWidth: 252,
+    } as BrushText,
+    pending:
+      "Hotel Muster is a stand-in name. The real hotel stays unnamed until the owner says yes.",
     backMark: {
       text: "back to work",
       width: 111,
@@ -186,6 +195,10 @@ export const dictionary = {
     impact: "Impact",
     overview: "Overview",
     process: "Process",
+    context: "Context",
+    design: "Design: visual identity",
+    build: "Build: tech and how it was used",
+    predicted: "Predicted outcome",
     idea: "The idea",
     why: "Why I built it",
     steps: "How it works",

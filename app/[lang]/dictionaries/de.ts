@@ -7,7 +7,7 @@ export const dictionary: Dictionary = {
   wipBanner: "Aus dem Englischen übersetzt – nicht jedes Wort sitzt",
 
   profile: {
-    role: "Produktdesigner & Design Engineer",
+    role: "KI-Produktdesigner",
     intro:
       "Angetrieben von der Leidenschaft, eine bessere Zukunft zu gestalten — ich glaube, Design schafft Kultur, Kultur prägt Werte, und Werte bestimmen unsere Zukunft.",
     previously: {
@@ -165,6 +165,14 @@ export const dictionary: Dictionary = {
 
   work: {
     back: "zurück zu den Arbeiten",
+    backToExperiments: "zurück zu den Experimenten",
+    backToExperimentsMark: {
+      text: "zurück zu den Experimenten",
+      width: 247,
+      viewBoxWidth: 351,
+    } as BrushText,
+    pending:
+      "Hotel Muster ist ein Platzhaltername. Das echte Hotel bleibt ungenannt, bis der Eigentümer zustimmt.",
     backMark: {
       text: "zurück zu den Arbeiten",
       width: 204,
@@ -189,6 +197,10 @@ export const dictionary: Dictionary = {
     impact: "Wirkung",
     overview: "Überblick",
     process: "Vorgehen",
+    context: "Kontext",
+    design: "Design: visuelle Identität",
+    build: "Build: Technik und ihr Einsatz",
+    predicted: "Erwartetes Ergebnis",
     idea: "Die Idee",
     why: "Warum ich es gebaut habe",
     steps: "So funktioniert es",

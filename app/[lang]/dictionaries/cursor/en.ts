@@ -44,6 +44,7 @@ export const cursor = {
     "hotel-rennschuh": "Go book a room",
   } as Record<string, string>,
   back: "Back to the work",
+  backExperiments: "Back to the experiments",
   nextCaseStudy: "Keep going",
   /** The before-you-go sheet, whatever it points to; pass another label to that sheet to override. */
   beforeYouGo: "Go on, leave one",

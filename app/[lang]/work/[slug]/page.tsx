@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { SiteShell } from "@/components/site-shell";
 import { BracketLink } from "@/components/ink/bracket-link";
 import { Signpost } from "@/components/case-study/signpost";
-import { POSTCARDS_PATH, SITE_NAME } from "@/lib/constants";
+import { EXPERIMENTS_PATH, POSTCARDS_PATH, SITE_NAME } from "@/lib/constants";
 import {
   caseStudySlugs,
   getCaseStudy,
@@ -25,12 +25,7 @@ import {
 import { CaseStudyRail } from "@/components/case-study/rail";
 import { ContentsFab } from "@/components/case-study/contents-fab";
 import { RecordVisit } from "@/components/case-study/record-visit";
-import {
-  OG_LOCALE,
-  localeAlternates,
-  localePath,
-  localeUrl,
-} from "@/lib/i18n";
+import { OG_LOCALE, localeAlternates, localePath, localeUrl } from "@/lib/i18n";
 import { getDictionary, getLocale } from "../../dictionaries";
 
 export function generateStaticParams() {
@@ -84,8 +79,24 @@ export default async function CaseStudyPage({
     getDictionary(),
   ]);
   const w = dict.work;
-  const backHref = localePath(locale, "/#work");
   const next = getNextCaseStudy(locale, slug);
+
+  // A side project is only reached from Experiments, so that is where back leads.
+  const template = getCaseStudyTemplate(locale, slug);
+  const side = template ? undefined : getSideProject(locale, slug);
+  const back = side
+    ? {
+        href: localePath(locale, EXPERIMENTS_PATH),
+        label: w.backToExperiments,
+        mark: w.backToExperimentsMark,
+        cursorLabel: dict.cursor.backExperiments,
+      }
+    : {
+        href: localePath(locale, "/#work"),
+        label: w.back,
+        mark: w.backMark,
+        cursorLabel: dict.cursor.back,
+      };
 
   const withRail = (contents: ContentsEntry[], body: ReactNode) => (
     <SiteShell
@@ -94,10 +105,10 @@ export default async function CaseStudyPage({
       sidebar={
         <CaseStudyRail
           locale={locale}
-          backHref={backHref}
-          backLabel={w.back}
-          backMark={w.backMark}
-          backCursorLabel={dict.cursor.back}
+          backHref={back.href}
+          backLabel={back.label}
+          backMark={back.mark}
+          backCursorLabel={back.cursorLabel}
           heading={w.contents}
           items={contents}
           ask={w.readAsk}
@@ -112,10 +123,10 @@ export default async function CaseStudyPage({
       {/* The rail carries the way back where it is shown; this is its stand-in. */}
       <span className="-ml-1 self-start rail:hidden">
         <BracketLink
-          href={backHref}
-          label={w.back}
-          labelMark={w.backMark}
-          cursorLabel={dict.cursor.back}
+          href={back.href}
+          label={back.label}
+          labelMark={back.mark}
+          cursorLabel={back.cursorLabel}
         />
       </span>
       {body}
@@ -136,7 +147,6 @@ export default async function CaseStudyPage({
     </SiteShell>
   );
 
-  const template = getCaseStudyTemplate(locale, slug);
   if (template) {
     return withRail(
       getContents(template),
@@ -147,7 +157,6 @@ export default async function CaseStudyPage({
     );
   }
 
-  const side = getSideProject(locale, slug);
   if (!side) notFound();
   return withRail(
     getSideProjectContents(side.page, w),

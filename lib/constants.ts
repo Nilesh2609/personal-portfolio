@@ -44,10 +44,12 @@ export const POSTAL_ADDRESS = [
 /** Shown on the privacy page. Bump it whenever that page's wording changes. */
 export const LEGAL_UPDATED = "2026-09-20";
 
+export const EXPERIMENTS_PATH = "/experiments";
+
 export const EXPLORE_PATHS = [
   "/#work",
   "/about",
-  "/experiments",
+  EXPERIMENTS_PATH,
   POSTCARDS_PATH,
   "/journal",
   "/chat",

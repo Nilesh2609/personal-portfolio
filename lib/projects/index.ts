@@ -10,6 +10,12 @@ import { entry as nileshaiEn } from "@/lib/projects/nileshai/en";
 import { entry as nileshaiDe } from "@/lib/projects/nileshai/de";
 import { entry as partypopEn } from "@/lib/projects/partypop/en";
 import { entry as partypopDe } from "@/lib/projects/partypop/de";
+import { entry as hrTappaEn } from "@/lib/projects/hr-tappa/en";
+import { entry as hrTappaDe } from "@/lib/projects/hr-tappa/de";
+import { entry as musterVoiceEn } from "@/lib/projects/muster-voice/en";
+import { entry as musterVoiceDe } from "@/lib/projects/muster-voice/de";
+import { entry as musterChatEn } from "@/lib/projects/muster-chat/en";
+import { entry as musterChatDe } from "@/lib/projects/muster-chat/de";
 
 /**
  * Each project is a folder with one file per language. Adding a project means
@@ -21,6 +27,6 @@ export const caseStudyEntries: Record<Locale, CaseStudyEntry[]> = {
 };
 
 export const sideProjectEntries: Record<Locale, SideProjectEntry[]> = {
-  en: [nileshaiEn, partypopEn],
-  de: [nileshaiDe, partypopDe],
+  en: [hrTappaEn, musterVoiceEn, musterChatEn, nileshaiEn, partypopEn],
+  de: [hrTappaDe, musterVoiceDe, musterChatDe, nileshaiDe, partypopDe],
 };

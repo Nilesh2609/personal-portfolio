@@ -45,6 +45,7 @@ export const cursor: CursorLabels = {
     "hotel-rennschuh": "Buch ein Zimmer",
   },
   back: "Zurück zur Übersicht",
+  backExperiments: "Zurück zu den Experimenten",
   nextCaseStudy: "Weiter geht's",
   beforeYouGo: "Na los, hinterlass eine",
   switchLanguage: {

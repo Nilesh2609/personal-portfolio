@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { SITE_NAME } from "@/lib/constants";
 
-export const alt = `${SITE_NAME} — Product designer & design engineer`;
+export const alt = `${SITE_NAME} — AI Product Designer`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -37,7 +37,7 @@ export default function OpengraphImage() {
           }}
         >
           <div style={{ width: 46, height: 46, borderRadius: 6, background: "#9e3b2e" }} />
-          Product designer &amp; design engineer
+          AI Product Designer
         </div>
 
         <div style={{ color: "#1c1917", fontSize: 108, marginTop: 34, lineHeight: 1.05 }}>

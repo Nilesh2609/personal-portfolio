@@ -3,7 +3,7 @@ import { SITE_NAME } from "@/lib/constants";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: `${SITE_NAME} — Product designer & design engineer`,
+    name: `${SITE_NAME} — AI Product Designer`,
     short_name: SITE_NAME,
     description: "Product designer who ships the whole thing.",
     start_url: "/",

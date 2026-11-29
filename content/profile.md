@@ -2,7 +2,7 @@
 
 ## Identity
 - **Name:** Nilesh Suvarna
-- **Role:** Product Designer & Design Engineer
+- **Role:** AI Product Designer
 - **Location:** Göttingen, Germany (open to Relocation)
 - **Work Permit:** Valid work permit in Germany
 

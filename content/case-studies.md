@@ -4,7 +4,7 @@
 
 ---
 
-### 1. Hotel Rennschuh — Booking Journey Redesign
+### 1. Hotel Muster — Booking Journey Redesign
 
 **The Challenge:**
 The hotel's website looked visually outdated and was failing to convert
@@ -27,7 +27,7 @@ end-to-end booking journey.
 NPS scores consistently above 50. Project handed off to developers.
 Extended into master's thesis on GDPR compliance and tracking tools.
 
-**Link:** /work/hotel-rennschuh on this portfolio site
+**Link:** /work/hotel-muster on this portfolio site
 
 ---
 

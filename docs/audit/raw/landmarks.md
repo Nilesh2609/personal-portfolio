@@ -10,7 +10,7 @@ Measured in the live DOM at 1280x800 (desktop). `displayed` is the element's own
 | en `/postcards` | `header` **display:none** | `nav` aria-label="Explore" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — home" -> / | **NO** |
 | en `/journal` | `header` **display:none** | `nav` aria-label="Explore" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — home" -> / | **NO** |
 | en `/chat` | `header` **display:none** | `nav` aria-label="Explore" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — home" -> / | **NO** |
-| en `/work/hotel-rennschuh` | `header` **display:none** | `nav` aria-label="On this page" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — home" -> / | **NO** |
+| en `/work/hotel-muster` | `header` **display:none** | `nav` aria-label="On this page" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — home" -> / | **NO** |
 | en `/work/leadflo` | `header` **display:none** | `nav` aria-label="On this page" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — home" -> / | **NO** |
 | en `/work/tam-calculator` | `header` **display:none** | `nav` aria-label="On this page" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — home" -> / | **NO** |
 | en `/work/nileshai` | `header` **display:none** | `nav` aria-label="On this page" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — home" -> / | **NO** |
@@ -20,7 +20,7 @@ Measured in the live DOM at 1280x800 (desktop). `displayed` is the element's own
 | de `/experiments` | `header` **display:none** | `nav` aria-label="Entdecken" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — Startseite" -> /de | **NO** |
 | de `/journal` | `header` **display:none** | `nav` aria-label="Entdecken" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — Startseite" -> /de | **NO** |
 | de `/chat` | `header` **display:none** | `nav` aria-label="Entdecken" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — Startseite" -> /de | **NO** |
-| de `/work/hotel-rennschuh` | `header` **display:none** | `nav` aria-label="Auf dieser Seite" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — Startseite" -> /de | **NO** |
+| de `/work/hotel-muster` | `header` **display:none** | `nav` aria-label="Auf dieser Seite" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — Startseite" -> /de | **NO** |
 | de `/work/leadflo` | `header` **display:none** | `nav` aria-label="Auf dieser Seite" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — Startseite" -> /de | **NO** |
 | de `/work/tam-calculator` | `header` **display:none** | `nav` aria-label="Auf dieser Seite" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — Startseite" -> /de | **NO** |
 | de `/work/nileshai` | `header` **display:none** | `nav` aria-label="Auf dieser Seite" | `main` yes | `footer` yes | `a` "Nilesh Suvarna — Startseite" -> /de | **NO** |

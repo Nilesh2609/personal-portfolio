@@ -14,7 +14,7 @@ Each page was given 2500 ms after `networkidle` so the splash screen finished be
 | en /postcards | 1280x800 | 200 | _none_ | — | 0 | — | — |
 | en /journal | 1280x800 | 200 | _none_ | — | 0 | — | — |
 | en /chat | 1280x800 | 200 | _none_ | — | 0 | — | — |
-| en /work/hotel-rennschuh | 1280x800 | 200 | _none_ | — | 0 | — | — |
+| en /work/hotel-muster | 1280x800 | 200 | _none_ | — | 0 | — | — |
 | en /work/leadflo | 1280x800 | 200 | _none_ | — | 0 | — | — |
 | en /work/tam-calculator | 1280x800 | 200 | _none_ | — | 0 | — | — |
 | en /work/nileshai | 1280x800 | 200 | _none_ | — | 0 | — | — |
@@ -24,7 +24,7 @@ Each page was given 2500 ms after `networkidle` so the splash screen finished be
 | de /experiments | 1280x800 | 200 | _none_ | — | 0 | — | — |
 | de /journal | 1280x800 | 200 | _none_ | — | 0 | — | — |
 | de /chat | 1280x800 | 200 | _none_ | — | 0 | — | — |
-| de /work/hotel-rennschuh | 1280x800 | 200 | _none_ | — | 0 | — | — |
+| de /work/hotel-muster | 1280x800 | 200 | _none_ | — | 0 | — | — |
 | de /work/leadflo | 1280x800 | 200 | _none_ | — | 0 | — | — |
 | de /work/tam-calculator | 1280x800 | 200 | _none_ | — | 0 | — | — |
 | de /work/nileshai | 1280x800 | 200 | _none_ | — | 0 | — | — |
@@ -35,7 +35,7 @@ Each page was given 2500 ms after `networkidle` so the splash screen finished be
 | en /postcards | 390x844 | 200 | _none_ | — | 0 | — | — |
 | en /journal | 390x844 | 200 | _none_ | — | 0 | — | — |
 | en /chat | 390x844 | 200 | _none_ | — | 0 | — | — |
-| en /work/hotel-rennschuh | 390x844 | 200 | _none_ | — | 0 | — | — |
+| en /work/hotel-muster | 390x844 | 200 | _none_ | — | 0 | — | — |
 | en /work/leadflo | 390x844 | 200 | _none_ | — | 0 | — | — |
 | en /work/tam-calculator | 390x844 | 200 | _none_ | — | 0 | — | — |
 | en /work/nileshai | 390x844 | 200 | _none_ | — | 0 | — | — |
@@ -46,7 +46,7 @@ Each page was given 2500 ms after `networkidle` so the splash screen finished be
 | de /postcards | 390x844 | 200 | _none_ | — | 0 | — | — |
 | de /journal | 390x844 | 200 | _none_ | — | 0 | — | — |
 | de /chat | 390x844 | 200 | _none_ | — | 0 | — | — |
-| de /work/hotel-rennschuh | 390x844 | 200 | _none_ | — | 0 | — | — |
+| de /work/hotel-muster | 390x844 | 200 | _none_ | — | 0 | — | — |
 | de /work/leadflo | 390x844 | 200 | _none_ | — | 0 | — | — |
 | de /work/tam-calculator | 390x844 | 200 | _none_ | — | 0 | — | — |
 | de /work/nileshai | 390x844 | 200 | _none_ | — | 0 | — | — |
@@ -93,7 +93,7 @@ html:     <p class="text-on-ink-soft m-0 text-sm leading-[1.45] text-pretty">Not
 reason:   Element's background color could not be determined because element contains an image node
 data:     {"contrastRatio":0,"fontSize":"10.5pt (14px)","fontWeight":"normal","messageKey":"imgNode","expectedContrastRatio":"4.5:1"}
 
-selector: a[data-cursor-slug="hotel-rennschuh"] > .gap-\[13px\].px-7.pt-7 > .-mt-0\.5.text-\[18px\].flex-wrap > .items-baseline.gap-1\.5.inline-flex:nth-child(2) > .top-\
+selector: a[data-cursor-slug="hotel-muster"] > .gap-\[13px\].px-7.pt-7 > .-mt-0\.5.text-\[18px\].flex-wrap > .items-baseline.gap-1\.5.inline-flex:nth-child(2) > .top-\
 html:     <span aria-hidden="true" class="relative top-[.16em]">✦</span>
 reason:   Element content contains only non-text characters
 data:     {"messageKey":"nonBmp"}

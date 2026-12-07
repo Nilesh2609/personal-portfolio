@@ -35,7 +35,7 @@ Route (app)
 │ └ ● /de/journal
 ├ ƒ /[lang]/postcards
 ├   /[lang]/work/[slug]
-│ ├ ● /en/work/hotel-rennschuh
+│ ├ ● /en/work/hotel-muster
 │ ├ ● /en/work/leadflo
 │ ├ ● /en/work/tam-calculator
 │ └ ● [+9 more paths]

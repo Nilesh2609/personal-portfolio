@@ -11,7 +11,7 @@ export const dictionary: Dictionary = {
     intro:
       "Angetrieben von der Leidenschaft, eine bessere Zukunft zu gestalten — ich glaube, Design schafft Kultur, Kultur prägt Werte, und Werte bestimmen unsere Zukunft.",
     previously: {
-      lead: "Zuletzt @Hotel Rennschuh GmbH",
+      lead: "Zuletzt @ einem 4-Sterne-Hotel",
       cta: "auf der Suche nach dem nächsten Kapitel",
     },
   },

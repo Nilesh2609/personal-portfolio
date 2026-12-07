@@ -2,19 +2,19 @@ import type { CaseStudyEntry } from "@/lib/case-studies";
 
 export const entry: CaseStudyEntry = {
   card: {
-    slug: "hotel-rennschuh",
+    slug: "hotel-muster",
     kind: "case",
     meta: "Working student",
-    title: "Hotel Rennschuh",
+    title: "Hotel Muster",
     oneLiner:
       "I redesigned a local hotel's website and booking journey that consistently delivered NPS >50.",
     highlight: "NPS >50",
     tags: ["Modernization", "Digital Representation", "Live"],
-    cover: "/cover-hotel-rennschuh.webp",
+    cover: "/cover-hotel-muster.webp",
     viewed: true,
   },
   page: {
-    slug: "hotel-rennschuh",
+    slug: "hotel-muster",
     overviewLabel: "Overview",
     hero: {
       headline:
@@ -29,19 +29,14 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "3/2",
-        src: "/cover-hotel-rennschuh.webp",
-        alt: "Hotel Rennschuh's redesigned website",
-      },
-      link: {
-        label: "See it live",
-        href: "https://www.rennschuh.de/",
-        mark: { text: "See it live", width: 89, viewBoxWidth: 127 },
+        src: "/cover-hotel-muster.webp",
+        alt: "The hotel's redesigned website",
       },
     },
     product: {
       label: "Product",
       name: "Hotel Website",
-      body: "A 4-star business and leisure hotel in Göttingen, with 100+ rooms and conference facilities. I redesigned its website and booking journey around how guests make decisions, helping turn more visitors into direct bookings.",
+      body: "A family-run 4-star business and leisure hotel in Germany, with 100+ rooms and conference facilities. I redesigned its website and booking journey around how guests make decisions, helping turn more visitors into direct bookings.",
     },
     details: {
       label: "Details",
@@ -101,10 +96,10 @@ export const entry: CaseStudyEntry = {
     },
     context: {
       label: "Context",
-      heading: "Hotel Rennschuh had more to offer than its website showed.",
+      heading: "Hotel Muster had more to offer than its website showed.",
       emphasis: ["more to offer"],
       body: [
-        "Located in Göttingen, the hotel serves both business and leisure travellers. Alongside its 100+ rooms, it also has conference facilities to fill.",
+        "Located in a German university town, the hotel serves both business and leisure travellers. Alongside its 100+ rooms, it also has conference facilities to fill.",
         "But the website was making it harder for the hotel to communicate what it offered and turn interest into direct bookings.",
         "I joined as the hotel's first designer and spent nine months working with the owner, with guidance from my university professor, before handing the design over to developers.",
       ],
@@ -126,7 +121,7 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "16/9",
-        src: "/hotel-rennschuh-old-site.webp",
+        src: "/hotel-muster-old-site.webp",
         alt: "The hotel's website before the redesign",
       },
     },
@@ -158,7 +153,7 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "16/9",
-        src: "/hotel-rennschuh-guest-segments.webp",
+        src: "/hotel-muster-guest-segments.webp",
         alt: "Guest segments from an early design review",
       },
     },
@@ -192,7 +187,7 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "16/9",
-        src: "/hotel-rennschuh-new-site.webp",
+        src: "/hotel-muster-new-site.webp",
         alt: "The redesigned website and booking journey",
       },
     },
@@ -210,7 +205,7 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
-            src: "/hotel-rennschuh-navigation.webp",
+            src: "/hotel-muster-navigation.webp",
             alt: "The new navigation model",
           },
         },
@@ -225,7 +220,7 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
-            src: "/hotel-rennschuh-visual-language.webp",
+            src: "/hotel-muster-visual-language.webp",
             alt: "The new visual language",
           },
         },
@@ -240,7 +235,7 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
-            src: "/hotel-rennschuh-booking-journey.webp",
+            src: "/hotel-muster-booking-journey.webp",
             alt: "The redesigned booking journey",
           },
         },

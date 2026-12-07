@@ -216,7 +216,7 @@ Non-focusable hosts — reachable **only** by hovering a mouse:
 | `span` "Mumbai · 14:32" | "Where I'm from" | which clock is where he is from |
 | `span` "New York · 05:02" | `data-cursor-label-fn="zone-time"` -> "Morning there" / "Still asleep there" / "Everyone's asleep" | time-of-day interpretation for that zone |
 | `span` "Houston · 04:02" | same | same |
-| `span` "Previously @Hotel Rennschuh GmbH" | "Good people" | editorial note on a past employer |
+| `span` "Previously @Hotel Muster" | "Good people" | editorial note on a past employer |
 | `span` "· · ·" (empty journal) | "Nothing yet" | explains the placeholder glyph |
 | `span` "© ... / all rights reserved / human generated work / created in Germany" | "Still going" / "Not really" / "Mostly" / "Ja, wirklich" | jokes, low value |
 
@@ -244,8 +244,8 @@ Measured at a 320 CSS px viewport.
 |---|---|---|---|---|
 | `/` | baseline | 327 | 320 | **yes, 7 px** |
 | `/` | text 200% (`html{font-size:32px}`) | 442 | 320 | **yes, 122 px** |
-| `/work/hotel-rennschuh` | baseline | 327 | 320 | **yes, 7 px** |
-| `/work/hotel-rennschuh` | text 200% | 442 | 320 | **yes, 122 px** |
+| `/work/hotel-muster` | baseline | 327 | 320 | **yes, 7 px** |
+| `/work/hotel-muster` | text 200% | 442 | 320 | **yes, 122 px** |
 
 ### Baseline 7 px overflow
 

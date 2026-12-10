@@ -7,8 +7,8 @@ live-postcards-desktop                     100   100   100  100  0.60    0.000  
 live-postcards-mobile                      97    100   100  100  2.51    0.000   54     2.05    1914
 live-root-desktop                          78    100   100  100  0.88    0.000   423    1.85    1600
 live-root-mobile                           70    100   100  100  2.55    0.000   847    7.66    3391
-live-work-hotel-rennschuh-desktop          99    98    100  100  0.71    0.000   73     0.82    885
-live-work-hotel-rennschuh-mobile           88    98    100  100  3.51    0.000   79     4.16    1282
+live-work-hotel-muster-desktop          99    98    100  100  0.71    0.000   73     0.82    885
+live-work-hotel-muster-mobile           88    98    100  100  3.51    0.000   79     4.16    1282
 local-about-desktop                        96    100   100  100  0.91    0.000   152    0.87    1313
 local-about-mobile                         73    100   100  100  4.47    0.000   348    4.54    2970
 local-chat-desktop                         99    100   100  100  0.83    0.000   20     0.59    629
@@ -21,8 +21,8 @@ local-postcards-desktop                    100   100   100  100  0.74    0.000  
 local-postcards-mobile                     85    100   100  100  3.61    0.000   233    2.77    2158
 local-root-desktop                         65    100   100  100  1.03    0.000   1334   2.12    3267
 local-root-mobile                          80    100   100  100  4.08    0.000   237    4.29    2997
-local-work-hotel-rennschuh-desktop         86    98    100  100  0.95    0.000   299    1.14    1596
-local-work-hotel-rennschuh-mobile          75    98    100  100  4.31    0.000   329    4.15    3094
+local-work-hotel-muster-desktop         86    98    100  100  0.95    0.000   299    1.14    1596
+local-work-hotel-muster-mobile          75    98    100  100  4.31    0.000   329    4.15    3094
 local-work-leadflo-desktop                 61    98    100  100  1.72    0.000   1323   1.74    2781
 local-work-leadflo-mobile                  56    98    100  100  4.49    0.000   1394   4.31    5408
 local-work-nileshai-desktop                99    98    100  100  0.92    0.000   0      0.71    502

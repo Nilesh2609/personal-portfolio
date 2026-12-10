@@ -1,10 +1,10 @@
 # experience.md
 
-## Hotel Rennschuh GmbH — Werkstudent, Product Designer
-**Location:** Göttingen, Germany
+## Family-run 4-star hotel (name withheld; shown as "Hotel Muster") — Werkstudent, Product Designer
+**Location:** Germany
 **Duration:** July 2025 – March 2026 (9 months)
 
-A 4-star business and leisure hotel in Göttingen with 100+ rooms and
+A 4-star business and leisure hotel in Germany with 100+ rooms and
 conference facilities.
 
 ### Key Contributions

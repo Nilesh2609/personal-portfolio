@@ -30,14 +30,14 @@ rendered element (skipping `display:none` / `visibility:hidden` / zero-box) and 
 | `/postcards` | 320 | 320 | 327 | **+7px** | 4 | 1 | 1 | **OVERFLOW +7px** |
 | `/journal` | 320 | 320 | 327 | **+7px** | 4 | 1 | 1 | **OVERFLOW +7px** |
 | `/chat` | 320 | 320 | 327 | **+7px** | 4 | 1 | 4 | **OVERFLOW +7px** |
-| `/work/hotel-rennschuh` | 320 | 320 | 327 | **+7px** | 4 | 1 | 7 | **OVERFLOW +7px** |
+| `/work/hotel-muster` | 320 | 320 | 327 | **+7px** | 4 | 1 | 7 | **OVERFLOW +7px** |
 | `/work/leadflo` | 320 | 320 | 327 | **+7px** | 4 | 1 | 7 | **OVERFLOW +7px** |
 | `/work/tam-calculator` | 320 | 320 | 327 | **+7px** | 4 | 1 | 7 | **OVERFLOW +7px** |
 | `/work/nileshai` | 320 | 320 | 327 | **+7px** | 4 | 1 | 7 | **OVERFLOW +7px** |
 | `/work/partypop` | 320 | 320 | 327 | **+7px** | 4 | 1 | 7 | **OVERFLOW +7px** |
 | `/de` | 320 | 320 | 393 | **+73px** | 6 | 1 | 2 | **OVERFLOW +73px** |
 | `/de/about` | 320 | 320 | 393 | **+73px** | 6 | 1 | 2 | **OVERFLOW +73px** |
-| `/de/work/hotel-rennschuh` | 320 | 320 | 393 | **+73px** | 6 | 1 | 10 | **OVERFLOW +73px** |
+| `/de/work/hotel-muster` | 320 | 320 | 393 | **+73px** | 6 | 1 | 10 | **OVERFLOW +73px** |
 | `/this-page-does-not-exist` | 320 | 320 | 320 | 0 | 0 | 0 | 0 | clean |
 | `/` | 375 | 375 | 375 | 0 | 0 | 1 | 0 | clean |
 | `/about` | 375 | 375 | 375 | 0 | 0 | 1 | 0 | clean |
@@ -45,14 +45,14 @@ rendered element (skipping `display:none` / `visibility:hidden` / zero-box) and 
 | `/postcards` | 375 | 375 | 375 | 0 | 0 | 1 | 0 | clean |
 | `/journal` | 375 | 375 | 375 | 0 | 0 | 1 | 0 | clean |
 | `/chat` | 375 | 375 | 375 | 0 | 0 | 1 | 3 | clean |
-| `/work/hotel-rennschuh` | 375 | 375 | 375 | 0 | 0 | 1 | 0 | clean |
+| `/work/hotel-muster` | 375 | 375 | 375 | 0 | 0 | 1 | 0 | clean |
 | `/work/leadflo` | 375 | 375 | 375 | 0 | 0 | 1 | 0 | clean |
 | `/work/tam-calculator` | 375 | 375 | 375 | 0 | 0 | 1 | 0 | clean |
 | `/work/nileshai` | 375 | 375 | 375 | 0 | 0 | 1 | 0 | clean |
 | `/work/partypop` | 375 | 375 | 375 | 0 | 0 | 1 | 0 | clean |
 | `/de` | 375 | 375 | 393 | **+18px** | 3 | 1 | 1 | **OVERFLOW +18px** |
 | `/de/about` | 375 | 375 | 393 | **+18px** | 3 | 1 | 1 | **OVERFLOW +18px** |
-| `/de/work/hotel-rennschuh` | 375 | 375 | 393 | **+18px** | 3 | 1 | 6 | **OVERFLOW +18px** |
+| `/de/work/hotel-muster` | 375 | 375 | 393 | **+18px** | 3 | 1 | 6 | **OVERFLOW +18px** |
 | `/this-page-does-not-exist` | 375 | 375 | 375 | 0 | 0 | 0 | 0 | clean |
 | `/` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/about` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
@@ -60,14 +60,14 @@ rendered element (skipping `display:none` / `visibility:hidden` / zero-box) and 
 | `/postcards` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/journal` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/chat` | 390 | 390 | 390 | 0 | 0 | 1 | 3 | clean |
-| `/work/hotel-rennschuh` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
+| `/work/hotel-muster` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/work/leadflo` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/work/tam-calculator` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/work/nileshai` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/work/partypop` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/de` | 390 | 390 | 393 | **+3px** | 3 | 1 | 0 | **OVERFLOW +3px** |
 | `/de/about` | 390 | 390 | 393 | **+3px** | 3 | 1 | 0 | **OVERFLOW +3px** |
-| `/de/work/hotel-rennschuh` | 390 | 390 | 393 | **+3px** | 3 | 1 | 5 | **OVERFLOW +3px** |
+| `/de/work/hotel-muster` | 390 | 390 | 393 | **+3px** | 3 | 1 | 5 | **OVERFLOW +3px** |
 | `/this-page-does-not-exist` | 390 | 390 | 390 | 0 | 0 | 0 | 0 | clean |
 | `/` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
 | `/about` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
@@ -75,14 +75,14 @@ rendered element (skipping `display:none` / `visibility:hidden` / zero-box) and 
 | `/postcards` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
 | `/journal` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
 | `/chat` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
-| `/work/hotel-rennschuh` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
+| `/work/hotel-muster` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
 | `/work/leadflo` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
 | `/work/tam-calculator` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
 | `/work/nileshai` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
 | `/work/partypop` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
 | `/de` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
 | `/de/about` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
-| `/de/work/hotel-rennschuh` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
+| `/de/work/hotel-muster` | 768 | 768 | 768 | 0 | 0 | 1 | 0 | clean |
 | `/this-page-does-not-exist` | 768 | 768 | 768 | 0 | 0 | 0 | 0 | clean |
 | `/` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
 | `/about` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
@@ -90,14 +90,14 @@ rendered element (skipping `display:none` / `visibility:hidden` / zero-box) and 
 | `/postcards` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
 | `/journal` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
 | `/chat` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
-| `/work/hotel-rennschuh` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
+| `/work/hotel-muster` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
 | `/work/leadflo` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
 | `/work/tam-calculator` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
 | `/work/nileshai` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
 | `/work/partypop` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
 | `/de` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
 | `/de/about` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
-| `/de/work/hotel-rennschuh` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
+| `/de/work/hotel-muster` | 1024 | 1024 | 1024 | 0 | 0 | 1 | 0 | clean |
 | `/this-page-does-not-exist` | 1024 | 1024 | 1024 | 0 | 0 | 0 | 0 | clean |
 | `/` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/about` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
@@ -105,14 +105,14 @@ rendered element (skipping `display:none` / `visibility:hidden` / zero-box) and 
 | `/postcards` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/journal` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/chat` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
-| `/work/hotel-rennschuh` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
+| `/work/hotel-muster` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/work/leadflo` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/work/tam-calculator` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/work/nileshai` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/work/partypop` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/de` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/de/about` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
-| `/de/work/hotel-rennschuh` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
+| `/de/work/hotel-muster` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/this-page-does-not-exist` | 1280 | 1280 | 1280 | 0 | 0 | 0 | 0 | clean |
 | `/` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
 | `/about` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
@@ -120,14 +120,14 @@ rendered element (skipping `display:none` / `visibility:hidden` / zero-box) and 
 | `/postcards` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
 | `/journal` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
 | `/chat` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
-| `/work/hotel-rennschuh` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
+| `/work/hotel-muster` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
 | `/work/leadflo` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
 | `/work/tam-calculator` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
 | `/work/nileshai` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
 | `/work/partypop` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
 | `/de` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
 | `/de/about` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
-| `/de/work/hotel-rennschuh` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
+| `/de/work/hotel-muster` | 1440 | 1440 | 1440 | 0 | 0 | 1 | 0 | clean |
 | `/this-page-does-not-exist` | 1440 | 1440 | 1440 | 0 | 0 | 0 | 0 | clean |
 | `/` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
 | `/about` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
@@ -135,14 +135,14 @@ rendered element (skipping `display:none` / `visibility:hidden` / zero-box) and 
 | `/postcards` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
 | `/journal` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
 | `/chat` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
-| `/work/hotel-rennschuh` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
+| `/work/hotel-muster` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
 | `/work/leadflo` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
 | `/work/tam-calculator` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
 | `/work/nileshai` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
 | `/work/partypop` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
 | `/de` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
 | `/de/about` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
-| `/de/work/hotel-rennschuh` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
+| `/de/work/hotel-muster` | 1920 | 1920 | 1920 | 0 | 0 | 1 | 0 | clean |
 | `/this-page-does-not-exist` | 1920 | 1920 | 1920 | 0 | 0 | 0 | 0 | clean |
 
 ### Offending elements (class `layout`) — Chromium — every route x 320 / 375 / 390 / 768 / 1024 / 1280 / 1440 / 1920
@@ -173,10 +173,10 @@ rendered element (skipping `display:none` / `visibility:hidden` / zero-box) and 
 | `/chat` | 320 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 327 | 7px | static | `<button type="button" data-cursor-label="For the group chat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-sea` |
 | `/chat` | 320 | `svg` | `—` | 310 | 327 | 7px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
 | `/chat` | 320 | `button` | `text-ink -mr-2.5 inline-flex size-11 items-center justify-center` | 282 | 326 | 6px | static | `<button type="button" aria-haspopup="dialog" aria-expanded="false" data-state="closed" data-slot="sheet-trigger" aria-label="Menu" class="te` |
-| `/work/hotel-rennschuh` | 320 | `span` | `self-start` | 40 | 327 | 7px | static | `<span class="self-start"><button type="button" data-cursor-label="For the group chat" class="inline-flex items-center py-1 text-[color:var(-` |
-| `/work/hotel-rennschuh` | 320 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 327 | 7px | static | `<button type="button" data-cursor-label="For the group chat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-sea` |
-| `/work/hotel-rennschuh` | 320 | `svg` | `—` | 310 | 327 | 7px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
-| `/work/hotel-rennschuh` | 320 | `button` | `text-ink -mr-2.5 inline-flex size-11 items-center justify-center` | 282 | 326 | 6px | static | `<button type="button" aria-haspopup="dialog" aria-expanded="false" data-state="closed" data-slot="sheet-trigger" aria-label="Menu" class="te` |
+| `/work/hotel-muster` | 320 | `span` | `self-start` | 40 | 327 | 7px | static | `<span class="self-start"><button type="button" data-cursor-label="For the group chat" class="inline-flex items-center py-1 text-[color:var(-` |
+| `/work/hotel-muster` | 320 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 327 | 7px | static | `<button type="button" data-cursor-label="For the group chat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-sea` |
+| `/work/hotel-muster` | 320 | `svg` | `—` | 310 | 327 | 7px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
+| `/work/hotel-muster` | 320 | `button` | `text-ink -mr-2.5 inline-flex size-11 items-center justify-center` | 282 | 326 | 6px | static | `<button type="button" aria-haspopup="dialog" aria-expanded="false" data-state="closed" data-slot="sheet-trigger" aria-label="Menu" class="te` |
 | `/work/leadflo` | 320 | `span` | `self-start` | 40 | 327 | 7px | static | `<span class="self-start"><button type="button" data-cursor-label="For the group chat" class="inline-flex items-center py-1 text-[color:var(-` |
 | `/work/leadflo` | 320 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 327 | 7px | static | `<button type="button" data-cursor-label="For the group chat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-sea` |
 | `/work/leadflo` | 320 | `svg` | `—` | 310 | 327 | 7px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
@@ -203,29 +203,29 @@ rendered element (skipping `display:none` / `visibility:hidden` / zero-box) and 
 | `/de/about` | 320 | `svg` | `—` | 376 | 393 | 73px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
 | `/de/about` | 320 | `span` | `inline-block overflow-visible leading-none` | 65 | 368 | 48px | static | `<span class="inline-block overflow-visible leading-none"><span class="sr-only">Link zu diesem Portfolio kopieren</span><svg viewBox="0 12 40` |
 | `/de/about` | 320 | `svg` | `—` | 65 | 368 | 48px | static | `<svg viewBox="0 12 404 40" aria-hidden="true" style="display:block;width:calc(252.9px * var(--bl-scale, 1) * var(--brush-scale, 1));height:a` |
-| `/de/work/hotel-rennschuh` | 320 | `span` | `self-start` | 40 | 393 | 73px | static | `<span class="self-start"><button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(` |
-| `/de/work/hotel-rennschuh` | 320 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 393 | 73px | static | `<button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-se` |
-| `/de/work/hotel-rennschuh` | 320 | `svg` | `—` | 376 | 393 | 73px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
-| `/de/work/hotel-rennschuh` | 320 | `span` | `inline-block overflow-visible leading-none` | 65 | 368 | 48px | static | `<span class="inline-block overflow-visible leading-none"><span class="sr-only">Link zu diesem Portfolio kopieren</span><svg viewBox="0 12 40` |
-| `/de/work/hotel-rennschuh` | 320 | `svg` | `—` | 65 | 368 | 48px | static | `<svg viewBox="0 12 404 40" aria-hidden="true" style="display:block;width:calc(252.9px * var(--bl-scale, 1) * var(--brush-scale, 1));height:a` |
+| `/de/work/hotel-muster` | 320 | `span` | `self-start` | 40 | 393 | 73px | static | `<span class="self-start"><button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(` |
+| `/de/work/hotel-muster` | 320 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 393 | 73px | static | `<button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-se` |
+| `/de/work/hotel-muster` | 320 | `svg` | `—` | 376 | 393 | 73px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
+| `/de/work/hotel-muster` | 320 | `span` | `inline-block overflow-visible leading-none` | 65 | 368 | 48px | static | `<span class="inline-block overflow-visible leading-none"><span class="sr-only">Link zu diesem Portfolio kopieren</span><svg viewBox="0 12 40` |
+| `/de/work/hotel-muster` | 320 | `svg` | `—` | 65 | 368 | 48px | static | `<svg viewBox="0 12 404 40" aria-hidden="true" style="display:block;width:calc(252.9px * var(--bl-scale, 1) * var(--brush-scale, 1));height:a` |
 | `/de` | 375 | `span` | `self-start` | 40 | 393 | 18px | static | `<span class="self-start"><button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(` |
 | `/de` | 375 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 393 | 18px | static | `<button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-se` |
 | `/de` | 375 | `svg` | `—` | 376 | 393 | 18px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
 | `/de/about` | 375 | `span` | `self-start` | 40 | 393 | 18px | static | `<span class="self-start"><button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(` |
 | `/de/about` | 375 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 393 | 18px | static | `<button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-se` |
 | `/de/about` | 375 | `svg` | `—` | 376 | 393 | 18px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
-| `/de/work/hotel-rennschuh` | 375 | `span` | `self-start` | 40 | 393 | 18px | static | `<span class="self-start"><button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(` |
-| `/de/work/hotel-rennschuh` | 375 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 393 | 18px | static | `<button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-se` |
-| `/de/work/hotel-rennschuh` | 375 | `svg` | `—` | 376 | 393 | 18px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
+| `/de/work/hotel-muster` | 375 | `span` | `self-start` | 40 | 393 | 18px | static | `<span class="self-start"><button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(` |
+| `/de/work/hotel-muster` | 375 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 393 | 18px | static | `<button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-se` |
+| `/de/work/hotel-muster` | 375 | `svg` | `—` | 376 | 393 | 18px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
 | `/de` | 390 | `span` | `self-start` | 40 | 393 | 3px | static | `<span class="self-start"><button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(` |
 | `/de` | 390 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 393 | 3px | static | `<button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-se` |
 | `/de` | 390 | `svg` | `—` | 376 | 393 | 3px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
 | `/de/about` | 390 | `span` | `self-start` | 40 | 393 | 3px | static | `<span class="self-start"><button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(` |
 | `/de/about` | 390 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 393 | 3px | static | `<button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-se` |
 | `/de/about` | 390 | `svg` | `—` | 376 | 393 | 3px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
-| `/de/work/hotel-rennschuh` | 390 | `span` | `self-start` | 40 | 393 | 3px | static | `<span class="self-start"><button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(` |
-| `/de/work/hotel-rennschuh` | 390 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 393 | 3px | static | `<button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-se` |
-| `/de/work/hotel-rennschuh` | 390 | `svg` | `—` | 376 | 393 | 3px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
+| `/de/work/hotel-muster` | 390 | `span` | `self-start` | 40 | 393 | 3px | static | `<span class="self-start"><button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(` |
+| `/de/work/hotel-muster` | 390 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 393 | 3px | static | `<button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-se` |
+| `/de/work/hotel-muster` | 390 | `svg` | `—` | 376 | 393 | 3px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
 
 ## Chromium — landscape phone 844x390
 
@@ -248,7 +248,7 @@ rendered element (skipping `display:none` / `visibility:hidden` / zero-box) and 
 | Route | Width | innerWidth | doc scrollWidth | Overflow | layout | cursor | svg | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | `/` | 2560 | 2560 | 2560 | 0 | 0 | 1 | 0 | clean |
-| `/work/hotel-rennschuh` | 2560 | 2560 | 2560 | 0 | 0 | 1 | 0 | clean |
+| `/work/hotel-muster` | 2560 | 2560 | 2560 | 0 | 0 | 1 | 0 | clean |
 
 ## WebKit — every route x 390 / 1280
 
@@ -260,14 +260,14 @@ rendered element (skipping `display:none` / `visibility:hidden` / zero-box) and 
 | `/postcards` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/journal` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/chat` | 390 | 390 | 390 | 0 | 0 | 1 | 3 | clean |
-| `/work/hotel-rennschuh` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
+| `/work/hotel-muster` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/work/leadflo` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/work/tam-calculator` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/work/nileshai` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/work/partypop` | 390 | 390 | 390 | 0 | 0 | 1 | 0 | clean |
 | `/de` | 390 | 390 | 393 | **+3px** | 3 | 1 | 0 | **OVERFLOW +3px** |
 | `/de/about` | 390 | 390 | 393 | **+3px** | 3 | 1 | 0 | **OVERFLOW +3px** |
-| `/de/work/hotel-rennschuh` | 390 | 390 | 393 | **+3px** | 3 | 1 | 5 | **OVERFLOW +3px** |
+| `/de/work/hotel-muster` | 390 | 390 | 393 | **+3px** | 3 | 1 | 5 | **OVERFLOW +3px** |
 | `/this-page-does-not-exist` | 390 | 390 | 390 | 0 | 0 | 0 | 0 | clean |
 | `/` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/about` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
@@ -275,14 +275,14 @@ rendered element (skipping `display:none` / `visibility:hidden` / zero-box) and 
 | `/postcards` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/journal` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/chat` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
-| `/work/hotel-rennschuh` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
+| `/work/hotel-muster` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/work/leadflo` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/work/tam-calculator` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/work/nileshai` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/work/partypop` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/de` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/de/about` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
-| `/de/work/hotel-rennschuh` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
+| `/de/work/hotel-muster` | 1280 | 1280 | 1280 | 0 | 0 | 1 | 0 | clean |
 | `/this-page-does-not-exist` | 1280 | 1280 | 1280 | 0 | 0 | 0 | 0 | clean |
 
 ### Offending elements (class `layout`) — WebKit — every route x 390 / 1280
@@ -295,9 +295,9 @@ rendered element (skipping `display:none` / `visibility:hidden` / zero-box) and 
 | `/de/about` | 390 | `span` | `self-start` | 40 | 393 | 3px | static | `<span class="self-start"><button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(` |
 | `/de/about` | 390 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 393 | 3px | static | `<button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-se` |
 | `/de/about` | 390 | `svg` | `—` | 376 | 393 | 3px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
-| `/de/work/hotel-rennschuh` | 390 | `span` | `self-start` | 40 | 393 | 3px | static | `<span class="self-start"><button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(` |
-| `/de/work/hotel-rennschuh` | 390 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 393 | 3px | static | `<button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-se` |
-| `/de/work/hotel-rennschuh` | 390 | `svg` | `—` | 376 | 393 | 3px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
+| `/de/work/hotel-muster` | 390 | `span` | `self-start` | 40 | 393 | 3px | static | `<span class="self-start"><button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(` |
+| `/de/work/hotel-muster` | 390 | `button` | `inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-seal))] whitespace-nowrap gap-2` | 40 | 393 | 3px | static | `<button type="button" data-cursor-label="Für den Gruppenchat" class="inline-flex items-center py-1 text-[color:var(--ink-mark,var(--color-se` |
+| `/de/work/hotel-muster` | 390 | `svg` | `—` | 376 | 393 | 3px | static | `<svg viewBox="0 0 26 60" aria-hidden="true" style="display:block;width:calc(17px * var(--bl-scale, 1));height:calc(28px * var(--bl-scale, 1)` |
 
 ## Summary
 
@@ -326,18 +326,18 @@ both mainstream viewports. At 768 and above every route is clean in both locales
 
 ```
 WIDE home: {"mainW":1700,"mainLeft":430,"footW":1700,"footLeft":430,"pageMax":"1700px"}
-WIDE work-hotel-rennschuh: {"mainW":1700,"mainLeft":430,"footW":1700,"footLeft":430,"pageMax":"1700px"}
+WIDE work-hotel-muster: {"mainW":1700,"mainLeft":430,"footW":1700,"footLeft":430,"pageMax":"1700px"}
 DARK 390 home: {"prefersDark":true,"bodyBg":"rgb(237, 229, 216)","bodyFg":"rgb(28, 25, 23)","htmlCS":"normal","metaCS":"none","controls":[],"cursorMounted":true}
 DARK 390 chat: {"prefersDark":true,"bodyBg":"rgb(237, 229, 216)","bodyFg":"rgb(28, 25, 23)","htmlCS":"normal","metaCS":"none","controls":[{"t":"input","type":"text","bg":"rgba(0, 0, 0, 0)","c":"rgb(246, 241, 232)","border":"rgba(28, 25, 23, 0.12)"}],"cursorMounted":true}
 DARK 390 about: {"prefersDark":true,"bodyBg":"rgb(237, 229, 216)","bodyFg":"rgb(28, 25, 23)","htmlCS":"normal","metaCS":"none","controls":[],"cursorMounted":true}
 DARK 1280 home: {"prefersDark":true,"bodyBg":"rgb(237, 229, 216)","bodyFg":"rgb(28, 25, 23)","htmlCS":"normal","metaCS":"none","controls":[],"cursorMounted":true}
 DARK 1280 chat: {"prefersDark":true,"bodyBg":"rgb(237, 229, 216)","bodyFg":"rgb(28, 25, 23)","htmlCS":"normal","metaCS":"none","controls":[{"t":"input","type":"text","bg":"rgba(0, 0, 0, 0)","c":"rgb(246, 241, 232)","border":"rgba(28, 25, 23, 0.12)"}],"cursorMounted":true}
 DARK 1280 about: {"prefersDark":true,"bodyBg":"rgb(237, 229, 216)","bodyFg":"rgb(28, 25, 23)","htmlCS":"normal","metaCS":"none","controls":[],"cursorMounted":true}
-PRINT work-hotel-rennschuh: {"header":"none/visible","nav":"flex/visible","footer":"block/visible","main":"block/visible","fixedCount":1,"fixed":[{"tag":"span","cls":"pointer-events-none fixed top-0 left-0 z-[60]"}],"stickyCount":2,"imgCount":7,"imgsLoaded":7,"lazyImgs":6,"svgCount":100,"filteredSvgGroups":46,"cursorAttr":true,"bodyH":10272,"bodyBg":"rgb(237, 229, 216)"}
+PRINT work-hotel-muster: {"header":"none/visible","nav":"flex/visible","footer":"block/visible","main":"block/visible","fixedCount":1,"fixed":[{"tag":"span","cls":"pointer-events-none fixed top-0 left-0 z-[60]"}],"stickyCount":2,"imgCount":7,"imgsLoaded":7,"lazyImgs":6,"svgCount":100,"filteredSvgGroups":46,"cursorAttr":true,"bodyH":10272,"bodyBg":"rgb(237, 229, 216)"}
 PRINT home: {"header":"none/visible","nav":"flex/visible","footer":"block/visible","main":"block/visible","fixedCount":1,"fixed":[{"tag":"span","cls":"pointer-events-none fixed top-0 left-0 z-[60]"}],"stickyCount":2,"imgCount":4,"imgsLoaded":4,"lazyImgs":3,"svgCount":82,"filteredSvgGroups":22,"cursorAttr":true,"bodyH":2001,"bodyBg":"rgb(237, 229, 216)"}
 WEBKIT-FEATURES: {"ua":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Safari/605.1.15","backdropUnprefixed":true,"backdropPrefixed":true,"stickySupport":true,"dvhSupport":true,"svgFilterDefs":15,"turbulence":19,"displacement":17,"brushSvgBoxes":[{"w":0,"h":0},{"w":0,"h":0},{"w":0,"h":0},{"w":0,"h":0},{"w":2,"h":24},{"w":269,"h":7}]}
 WEBKIT-HEADER-390: {"backdropFilter":"blur(8px)","webkitBackdropFilter":"blur(8px)","position":"sticky","top":"0px","bg":"lab(91.313797 1.1752 7.37668 / 0.95)"}
-WEBKIT-STICKY-RAIL 1440 /work/hotel-rennschuh: before={"pos":"sticky","top":32} afterScroll={"pos":"sticky","top":32,"scrollY":1500}
+WEBKIT-STICKY-RAIL 1440 /work/hotel-muster: before={"pos":"sticky","top":32} afterScroll={"pos":"sticky","top":32,"scrollY":1500}
 CHROMIUM-STICKY-RAIL 1440: before={"pos":"sticky","top":32} afterScroll={"pos":"sticky","top":32,"scrollY":1500}
 CHROMIUM-FEATURES: {"backdropUnprefixed":true,"dvhSupport":true}
 ```

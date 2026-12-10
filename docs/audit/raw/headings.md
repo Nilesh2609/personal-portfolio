@@ -12,7 +12,7 @@ Extracted from the live DOM at 1280x800. For brush-rendered SVG headings the `.s
 | en `/postcards` | 1, 2 | ok |
 | en `/journal` | 1, 2 | ok |
 | en `/chat` | 1, 1, 2 | **2 h1s** |
-| en `/work/hotel-rennschuh` | 1, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 2 | **skips h1 -> h3** |
+| en `/work/hotel-muster` | 1, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 2 | **skips h1 -> h3** |
 | en `/work/leadflo` | 1, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 2 | **skips h1 -> h3** |
 | en `/work/tam-calculator` | 1, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 3, 3, 3, 3, 2, 3, 3, 3, 3, 2 | **skips h1 -> h3** |
 | en `/work/nileshai` | 1, 3, 3, 3, 3, 3, 2, 2, 2 | **skips h1 -> h3** |
@@ -22,7 +22,7 @@ Extracted from the live DOM at 1280x800. For brush-rendered SVG headings the `.s
 | de `/experiments` | 1, 2 | ok |
 | de `/journal` | 1, 2 | ok |
 | de `/chat` | 1, 1, 2 | **2 h1s** |
-| de `/work/hotel-rennschuh` | 1, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 2 | **skips h1 -> h3** |
+| de `/work/hotel-muster` | 1, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 2 | **skips h1 -> h3** |
 | de `/work/leadflo` | 1, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 2 | **skips h1 -> h3** |
 | de `/work/tam-calculator` | 1, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 3, 3, 3, 3, 2, 3, 3, 3, 3, 2 | **skips h1 -> h3** |
 | de `/work/nileshai` | 1, 3, 3, 3, 3, 3, 2, 2, 2 | **skips h1 -> h3** |
@@ -48,12 +48,12 @@ All five work routes, in both languages, jump **h1 -> h3**:
 
 | route | first three levels | the h3 that follows the h1 |
 |---|---|---|
-| en `/work/hotel-rennschuh` | h1, h3, h3 | "ProductHotel Website" |
+| en `/work/hotel-muster` | h1, h3, h3 | "ProductHotel Website" |
 | en `/work/leadflo` | h1, h3, h3 | "ProductLeadFlo" |
 | en `/work/tam-calculator` | h1, h3, h3 | "ProductTAM Calculator" |
 | en `/work/nileshai` | h1, h3, h3 | "Side projectnileshai" |
 | en `/work/partypop` | h1, h3, h3 | "Side projectpartypop" |
-| de `/work/hotel-rennschuh` | h1, h3, h3 | "ProduktHotelwebsite" |
+| de `/work/hotel-muster` | h1, h3, h3 | "ProduktHotelwebsite" |
 | de `/work/leadflo` | h1, h3, h3 | "ProduktLeadFlo" |
 | de `/work/tam-calculator` | h1, h3, h3 | "ProduktTAM Calculator" |
 | de `/work/nileshai` | h1, h3, h3 | "Nebenprojektnileshai" |
@@ -95,7 +95,7 @@ The same component is why `/` has no section headings at all, and why the "On th
 - `h1` (level 1) — chatbot
 - `h2` (level 2) — Driven by passion for designing a better future
 
-### `/work/hotel-rennschuh`
+### `/work/hotel-muster`
 
 - `h1` (level 1) — Strengthening local businesses through better digital experiences
 - `h3` (level 3) — ProductHotel Website
@@ -104,7 +104,7 @@ The same component is why `/` has no section headings at all, and why the "On th
 - `h3` (level 3) — SolutionDesigned around guests.
 - `h3` (level 3) — ResultFewer steps. Clearer choices.
 - `h3` (level 3) — Impact
-- `h2` (level 2) — Hotel Rennschuh had more to offer than its website showed.
+- `h2` (level 2) — Hotel Muster had more to offer than its website showed.
 - `h2` (level 2) — Guests were taking longer to decide.
 - `h2` (level 2) — Redesign the booking journey around how guests decide.
 - `h2` (level 2) — Start with the market. Then look closer at the people.
@@ -212,7 +212,7 @@ The same component is why `/` has no section headings at all, and why the "On th
 - `h1` (level 1) — Chatbot
 - `h2` (level 2) — Mit Leidenschaft für eine bessere Zukunft gestalten.
 
-### `/work/hotel-rennschuh`
+### `/work/hotel-muster`
 
 - `h1` (level 1) — Lokale Unternehmen durch bessere digitale Erlebnisse stärken
 - `h3` (level 3) — ProduktHotelwebsite
@@ -221,7 +221,7 @@ The same component is why `/` has no section headings at all, and why the "On th
 - `h3` (level 3) — LösungRund um die Gäste gestaltet.
 - `h3` (level 3) — ErgebnisWeniger Schritte. Klarere Entscheidungen.
 - `h3` (level 3) — Wirkung
-- `h2` (level 2) — Das Hotel Rennschuh hatte mehr zu bieten, als seine Website zeigte.
+- `h2` (level 2) — Das Hotel Muster hatte mehr zu bieten, als seine Website zeigte.
 - `h2` (level 2) — Gäste brauchten länger, um sich zu entscheiden.
 - `h2` (level 2) — Die Buchungsstrecke daran ausrichten, wie Gäste entscheiden.
 - `h2` (level 2) — Erst den Markt verstehen. Dann genauer auf die Menschen schauen.

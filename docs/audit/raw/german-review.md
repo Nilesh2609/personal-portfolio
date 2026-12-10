@@ -104,7 +104,7 @@ These render as the table-of-contents entries and section titles on **every side
 
 **Verdict: the German copy uses `du` throughout, and it is 100 % consistent.** A grep for
 `Sie / Ihnen / Ihre / Ihr` across every DE file returns only third-person-plural pronouns
-(`hotel-rennschuh/de.ts:180,236`, `leadflo/de.ts:169,280`,
+(`hotel-muster/de.ts:180,236`, `leadflo/de.ts:169,280`,
 `tam-calculator/de.ts:104,175,239`, `de.ts:257`), never an address form. There is **not a single
 Sie-form to fix.** This is the strongest single result in the audit.
 
@@ -123,7 +123,7 @@ German regardless. That is the standard pattern and not an inconsistency.
 | `de.ts:214` | `signatureHint: "Auf der Karte unterschrieben"` — the English is an instruction (`Sign on the card`), the German is a past participle, i.e. a statement. Mood error. → `"Auf der Karte unterschreiben"` |
 | `de.ts:208` | `name: "Unterschrieben"` as the label of a *name input*. Past participle used as a field label. → `"Unterschrift"` |
 | `cursor/de.ts:44` | `partypop: "Plan eine Party"` — bare-stem imperative reads as the noun `Plan`. → `"Plane eine Party"` |
-| `cursor/de.ts:45` | `"hotel-rennschuh": "Buch ein Zimmer"` — reads as the noun `Buch` (book). → `"Buche ein Zimmer"` |
+| `cursor/de.ts:45` | `"hotel-muster": "Buch ein Zimmer"` — reads as the noun `Buch` (book). → `"Buche ein Zimmer"` |
 | `nileshai/de.ts:35` | `"Wechsel den Operator-Modus"` — the preferred imperative is `Wechsle`. Minor. |
 
 ---
@@ -145,7 +145,7 @@ pass list is in section 9.
 | 80 | `von Hand gemacht` | **wrong** | The English is `human generated work` — the claim is *human, not AI*. `von Hand gemacht` means *artisanal, handcrafted*, which is a different claim and mildly odd for software. It also sits one scroll below a banner announcing that the words were machine-assisted. | **`von Menschenhand`** — keeps the poetry and restores the human-vs-AI sense. |
 | 81 | `erstellt in Deutschland` | awkward | `erstellen` is Amtsdeutsch (you *erstellst* a form, an invoice, a report). Flat next to the rest of the footer. | `in Deutschland entstanden` |
 | 92 | `… in Hotellerie, B2B-SaaS und E-Commerce gebaut …` | **wrong** | **Missing article**: German requires `in der Hotellerie`. | `… in der Hotellerie, im B2B-SaaS-Bereich und im E-Commerce gebaut …` |
-| 94 | `Wohnhaft in Göttingen, …` | awkward | `wohnhaft` is registration-office German. It appears on Meldebescheinigungen, not portfolios. | `Zu Hause in Göttingen, …` |
+| 94 | `Wohnhaft in Musterstadt, …` | awkward | `wohnhaft` is registration-office German. It appears on Meldebescheinigungen, not portfolios. | `Zu Hause in Musterstadt, …` |
 | 94 | `… einem M.Sc. in UX Management & Design der PFH.` | awkward | Bare genitive after a compound title is ambiguous. | `… einem M.Sc. in UX Management & Design von der PFH.` |
 | 94 | `Offen für Rollen in Produkt, UX und Design Engineering` | awkward | `Rollen` is an anglicism; German job ads say `Positionen` or `Stellen`. `in Produkt` also needs a noun. This sentence is the single most load-bearing one for a German recruiter (work permit + relocation) and should be the cleanest on the site. | `Offen für Positionen im Produkt-, UX- und Design-Engineering-Bereich` |
 | 131 | `Wissen zuletzt aktualisiert · 15. Mai` | awkward | Word-for-word calque of `Last Knowledge updated`. German has a fixed idiom for this. | `Wissensstand · 15. Mai` |
@@ -177,7 +177,7 @@ pass list is in section 9.
 | 64 | `Guter Tag war das` | **wrong** | Word-order calque of *Good day, that*. German does not front an adjective-noun phrase this way; it reads broken, not casual. | `War ein guter Tag` |
 | 70 | `Da gewesen, oder bald` | awkward | Fragment calque of *Been, or going*. The two halves do not share a structure in German. | `War da, oder will hin` |
 
-### 3.3 `lib/projects/hotel-rennschuh/de.ts`
+### 3.3 `lib/projects/hotel-muster/de.ts`
 
 The strongest of the three case studies. Most of it reads as written-in-German.
 
@@ -255,8 +255,8 @@ German sets the Gedankenstrich as an **en dash (–)** with spaces. The corpus u
 
 | Character | Count | Where |
 |---|---|---|
-| `—` em dash | 25 | `de.ts` ×12, `hotel-rennschuh/de.ts` ×7, `tam-calculator/de.ts` ×3, `leadflo/de.ts` ×2, `partypop/de.ts` ×1 |
-| `–` en dash | 2 | `de.ts:7` (the WIP banner), `hotel-rennschuh/de.ts:92` |
+| `—` em dash | 25 | `de.ts` ×12, `hotel-muster/de.ts` ×7, `tam-calculator/de.ts` ×3, `leadflo/de.ts` ×2, `partypop/de.ts` ×1 |
+| `–` en dash | 2 | `de.ts:7` (the WIP banner), `hotel-muster/de.ts:92` |
 
 This is inherited from the English copy, where the em dash is correct. For German it should be
 normalised to `–` throughout — or left as `—` deliberately as a house style, but **not both**.
@@ -287,7 +287,7 @@ Every ß/ss word in the corpus is correct: `Schließen`, `schließen`, `größte
 |---|---|---|
 | `de.ts:131` | `15. Mai` | **Correct** German date form (day, period, month). |
 | `de.ts:96` | `Aug. 2026` | Correct with the period. Spelling out `August 2026` would read better in a caption. |
-| `hotel-rennschuh/de.ts:89` | `5 → 3` | Fine. |
+| `hotel-muster/de.ts:89` | `5 → 3` | Fine. |
 | `tam-calculator/de.ts:79` | `4 → <1` | Fine. |
 | `leadflo/de.ts:83` | `100+` | Anglo-convention but widely used in German tech. Fine. |
 | — | — | **No number in the DE corpus is large enough to need a thousands separator**, so the `1.234,56` rule is never exercised. No errors, but also no evidence the rule is understood — worth watching if metrics are ever added. |
@@ -307,7 +307,7 @@ Details rows use `∙` (U+2219 bullet operator) while the footer and image credi
 |---|---|---|
 | product designer | `Produktdesigner` / `Product Designer` | `de.ts:6,10` vs `leadflo:44`, `tam:45,106` |
 | unified | `vereint` / `vereinheitlichen` / `zusammengeführt` / `verbunden` | `leadflo:20,32,78,179,187,194` vs `215` vs `65` vs `181` |
-| experience (product sense) | `Erfahrung` / `Erlebnis` | `tam` ×12 + `leadflo` ×2 use `Erfahrung`; `hotel-rennschuh` ×12 uses `Erlebnis`. **Two case studies on the same site use opposite words for the same concept.** `Erlebnis` is correct; `Erfahrung` is the calque. |
+| experience (product sense) | `Erfahrung` / `Erlebnis` | `tam` ×12 + `leadflo` ×2 use `Erfahrung`; `hotel-muster` ×12 uses `Erlebnis`. **Two case studies on the same site use opposite words for the same concept.** `Erlebnis` is correct; `Erfahrung` is the calque. |
 | handoff | `Übergabe` / `Handoff` | `leadflo:11` vs `leadflo:52`, `tam:312` |
 | 0→1 | `0 to 1` / `0 → 1` / `0→1` | `leadflo:23`, `tam:24` vs `tam:12` vs `de.ts:92` — *inherited from the English files, which have the same three-way split* |
 | board-ready | `board-tauglich` / `Board-reif` | `tam:39,156,311` vs `tam:91` |
@@ -325,7 +325,7 @@ German choice), `Fallstudie`, `Designsystem`, `Erkenntnis` (insight), `Überblic
 `Erfahrung` renders *experience* 14 times across `tam-calculator/de.ts` (88, 105, 128, 168, 191,
 202, 221, 239, 253, 270, 310 and others) and `leadflo/de.ts` (128, 272). In German
 `Erfahrung` = personal experience or professional seniority. The product/UX sense is `Erlebnis`,
-which `hotel-rennschuh/de.ts` uses correctly throughout. Constructions like
+which `hotel-muster/de.ts` uses correctly throughout. Constructions like
 `eine verbundene Erfahrung` and `Getrennte Produkterfahrungen` do not exist in German and are
 the most audible translationese in the whole corpus. **This single term accounts for roughly a
 fifth of all the awkwardness in the case studies.** Fixing it is a find-and-replace plus a
@@ -354,7 +354,7 @@ handful of recasts.
 
 | Project | EN chars | DE chars | Δ |
 |---|---|---|---|
-| hotel-rennschuh | 11 932 | 12 467 | +4.5 % |
+| hotel-muster | 11 932 | 12 467 | +4.5 % |
 | leadflo | 12 064 | 13 007 | +7.8 % |
 | tam-calculator | 16 443 | 17 104 | +4.0 % |
 | nileshai | 3 000 | 3 296 | +9.9 % |
@@ -373,7 +373,7 @@ failure is partypop's page, which is not shorter — it is simply not translated
 Not (a), and not (c).
 
 **Why not (c), ship EN-only.** The German is already good. Three of the four translated case
-studies read as written-in-German for long stretches — `Das Hotel Rennschuh hatte mehr zu bieten,
+studies read as written-in-German for long stretches — `Das Hotel Muster hatte mehr zu bieten,
 als seine Website zeigte.`, `Die größten Bremsen standen nicht immer in der Dokumentation.`,
 `Ich habe nur aufgehört, der Engpass zu sein.` — and the `du` register is flawlessly consistent
 across ~600 strings. Throwing that away would discard real work, and for a candidate whose pitch
@@ -401,7 +401,7 @@ signal than having an imperfect one.
 **What the German hiring manager actually experiences today.** They land on `/de`. Red strip
 apologising for the text. Hero: `Produktdesigner & Design Engineer`, then
 `auf der Suche nach dem Nächsten` — which reads, for a beat, as *looking for my neighbour*.
-They open Hotel Rennschuh: genuinely good German for 1 200 words, spoiled by one pull quote
+They open Hotel Muster: genuinely good German for 1 200 words, spoiled by one pull quote
 promising guests will book `mit Zuversicht`. They click back and the link says
 `zurück zur Arbeit` — *get back to work*. They open LeadFlo: the hero headline offers a
 `vereinter Kampagnen-Arbeitsbereich`, a *united* workspace, like a treaty. They open partypop
@@ -448,9 +448,9 @@ Ordered by damage per second of exposure.
 | 4 | `leadflo/de.ts:20` | `… durch einen vereinten Kampagnen-Arbeitsbereich …` | `… in einem zusammengeführten Kampagnen-Arbeitsbereich …` | Largest type on the LeadFlo page. |
 | 5 | `de.ts:192,194,196` | `The idea` / `How it works` / `What I took from it` | `Die Idee` / `So funktioniert es` / `Was ich mitgenommen habe` | English in the contents rail of every side project. |
 | 6 | `de.ts:6` | `Produktdesigner, der die Sache auch zu Ende baut.` | `Produktdesigner, der es nicht beim Entwurf lässt.` | This is the `<meta description>` — the Google snippet. |
-| 7 | `de.ts:94` | `Wohnhaft in Göttingen …` / `Offen für Rollen in Produkt …` | `Zu Hause in Göttingen …` / `Offen für Positionen im Produkt-, UX- und Design-Engineering-Bereich` | The hiring paragraph. Work permit + relocation is the most-read sentence on the site for a German recruiter. |
+| 7 | `de.ts:94` | `Wohnhaft in Musterstadt …` / `Offen für Rollen in Produkt …` | `Zu Hause in Musterstadt …` / `Offen für Positionen im Produkt-, UX- und Design-Engineering-Bereich` | The hiring paragraph. Work permit + relocation is the most-read sentence on the site for a German recruiter. |
 | 8 | `de.ts:80` | `von Hand gemacht` | `von Menschenhand` | Footer, every page. Mistranslation that contradicts the banner. |
-| 9 | `hotel-rennschuh/de.ts:186` | `… und mit Zuversicht zu buchen.` | `… und sicher zu buchen.` | Pull quote in the lead case study. False friend. |
+| 9 | `hotel-muster/de.ts:186` | `… und mit Zuversicht zu buchen.` | `… und sicher zu buchen.` | Pull quote in the lead case study. False friend. |
 | 10 | `tam-calculator/de.ts:61` | `Marktdimensionierung war langsam und schwer zu vertrauen.` | `… und den Zahlen war schwer zu trauen.` | Summary heading. Outright grammar error. |
 | 11 | `nileshai/de.ts:16` | `Ein Portfolio, das zurückredet` | `Ein Portfolio, das antwortet` | Page headline. Means *talks back insolently*. |
 | 12 | `de.ts:35,65` | `Mit Bot chatten` | `Mit dem Bot chatten` | Nav item + footer, every page. Missing article. |
@@ -511,14 +511,14 @@ Listed because it is most of the site, and because a rewrite should not touch it
   `:58` `Du hast das Papier gefunden`, `:69` `In Dauerschleife`, `:73–78` the whole items array.
 
 **Case-study prose that a native would sign off**
-- `hotel-rennschuh/de.ts:104` `Das Hotel Rennschuh hatte mehr zu bieten, als seine Website zeigte.`
-- `hotel-rennschuh/de.ts:114` `Gäste brauchten länger, um sich zu entscheiden.`
-- `hotel-rennschuh/de.ts:117` `Das Buchungserlebnis spiegelte nicht wider, wie Gäste tatsächlich einen Aufenthalt auswählen.`
-- `hotel-rennschuh/de.ts:167` `Erst den Markt verstehen. Dann genauer auf die Menschen schauen.`
-- `hotel-rennschuh/de.ts:236` `Gäste buchen nicht geradlinig. Sie vergleichen, prüfen Details und suchen nach Sicherheit, bevor sie sich festlegen.`
-- `hotel-rennschuh/de.ts:254` `Weniger Klicks bedeuten mehr als Tempo.`
-- `hotel-rennschuh/de.ts:270` `Auch die Menschen hinter der Rezeption zählen.`
-- `hotel-rennschuh/de.ts:44` `Ich habe Website und Buchungsstrecke daran ausgerichtet, wie Gäste Entscheidungen treffen.`
+- `hotel-muster/de.ts:104` `Das Hotel Muster hatte mehr zu bieten, als seine Website zeigte.`
+- `hotel-muster/de.ts:114` `Gäste brauchten länger, um sich zu entscheiden.`
+- `hotel-muster/de.ts:117` `Das Buchungserlebnis spiegelte nicht wider, wie Gäste tatsächlich einen Aufenthalt auswählen.`
+- `hotel-muster/de.ts:167` `Erst den Markt verstehen. Dann genauer auf die Menschen schauen.`
+- `hotel-muster/de.ts:236` `Gäste buchen nicht geradlinig. Sie vergleichen, prüfen Details und suchen nach Sicherheit, bevor sie sich festlegen.`
+- `hotel-muster/de.ts:254` `Weniger Klicks bedeuten mehr als Tempo.`
+- `hotel-muster/de.ts:270` `Auch die Menschen hinter der Rezeption zählen.`
+- `hotel-muster/de.ts:44` `Ich habe Website und Buchungsstrecke daran ausgerichtet, wie Gäste Entscheidungen treffen.`
 - `leadflo/de.ts:59` `Fünf Tools, eine Kampagne.`
 - `leadflo/de.ts:147` `… wo der Ablauf ins Stocken geriet`
 - `leadflo/de.ts:169` `Die größten Bremsen standen nicht immer in der Dokumentation.`

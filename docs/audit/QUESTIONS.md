@@ -9,8 +9,8 @@ Batches blocked by each question are marked.
 
 All of this is **already live**. I'm not asking whether it's good work — I'm asking whether you're allowed to show it.
 
-### 1a. Hotel Rennschuh
-Currently published: the client **named**, **linked** (`rennschuh.de`), a **before/after screenshot of their real website**, an internal **guest-segment artefact from a design review**, and booking-funnel figures.
+### 1a. Hotel Muster
+Currently published: the client **named**, **linked** (`the hotel's website`), a **before/after screenshot of their real website**, an internal **guest-segment artefact from a design review**, and booking-funnel figures.
 
 - Do you have permission from the owner to publish these? Written, or verbal?
 - The "before" screenshot shows their old site unflatteringly. Are they fine with that?
@@ -112,7 +112,7 @@ The review found ~100 of ~600 strings needing work. Some are not stylistic:
 | Every case-study page | `zurück zur Arbeit` | **`Zurück zur Arbeit!` is a fixed idiom: "stop slacking, get back to work."** |
 | Hero, second line | `auf der Suche nach dem Nächsten` | Capitalised `der Nächste` means **one's neighbour**, not "the next job" |
 | `<meta description>` | `…die Sache auch zu Ende baut` | Calque — German says *zu Ende bringen* |
-| The hiring paragraph | `Wohnhaft in Göttingen` / `Offen für Rollen` | Registration-office German; `Rollen` = physical rolls |
+| The hiring paragraph | `Wohnhaft in Musterstadt` / `Offen für Rollen` | Registration-office German; `Rollen` = physical rolls |
 | Whole page | `lib/projects/partypop/de.ts` | **Still entirely in English** under German headings |
 
 - [ ] Fix the ~25 a recruiter sees first (≈half a day), then ship
@@ -164,8 +164,8 @@ Four different labels currently:
 | Where | Says |
 |---|---|
 | Site profile | Product designer & design engineer |
-| Hotel Rennschuh details | UX Designer (Werkstudent) |
-| Hotel Rennschuh card | Working student |
+| Hotel Muster details | UX Designer (Werkstudent) |
+| Hotel Muster card | Working student |
 | Chatbot knowledge | Werkstudent, Product Designer |
 
 - Which is the headline title? (I'd keep **Product designer & design engineer** at the top and let the case study state the Werkstudent role in its own Details block — that's accurate without leading with it.)
@@ -173,7 +173,7 @@ Four different labels currently:
 **→**
 
 ### 5c. "Three years"
-Counting the roles in `content/experience.md`: GVJ **graphic** design 6mo · Webenetics 5mo · Nexsales 16mo · Hotel Rennschuh 9mo (Werkstudent, part-time) ≈ **2.5 years**, ~2 full-time, and only ~2.5 if graphic design counts as product design.
+Counting the roles in `content/experience.md`: GVJ **graphic** design 6mo · Webenetics 5mo · Nexsales 16mo · Hotel Muster 9mo (Werkstudent, part-time) ≈ **2.5 years**, ~2 full-time, and only ~2.5 if graphic design counts as product design.
 
 - [ ] Keep "3+ years" (counting GVJ)
 - [ ] Say "3 years across design roles" (accurate, still says three)
@@ -281,4 +281,4 @@ The About page shows **12 copyrighted book covers, film posters and album covers
 
 ## One I'm acting on already
 
-**The clock.** You said Berlin because more people recognise it than Göttingen — sound. But the cursor label reads **"Where I am"**, which is untrue. Since Göttingen is on `Europe/Berlin` anyway, I'll keep the city and relabel it as a time zone, leaving About saying Göttingen. No contradiction, no false claim, and it stays recognisable. Say if you'd rather it read "Göttingen" or "Germany".
+**The clock.** You said Berlin because more people recognise it than Musterstadt — sound. But the cursor label reads **"Where I am"**, which is untrue. Since Musterstadt is on `Europe/Berlin` anyway, I'll keep the city and relabel it as a time zone, leaving About saying Musterstadt. No contradiction, no false claim, and it stays recognisable. Say if you'd rather it read "Musterstadt" or "Germany".

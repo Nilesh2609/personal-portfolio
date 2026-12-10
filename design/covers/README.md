@@ -8,7 +8,7 @@ Keep content 16px inside the frame edge (the torn-paper filter bites ~5px).
 
 | File | Card | Where |
 | --- | --- | --- |
-| cover-hotel-rennschuh.png | Hotel Rennschuh | Home / work grid |
+| cover-hotel-muster.png | Hotel Muster | Home / work grid |
 | cover-leadflo.png | LeadFlo | Home / work grid |
 | cover-tam-calculator.png | TAM Calculator | Home / work grid |
 | cover-nileshai.png | nileshai | Home / work grid |

@@ -52,7 +52,7 @@ LDJSON_BLOCKS=0
 H1COUNT=2
 BYTES=107924
 
-===== http://localhost:3100/work/hotel-rennschuh =====
+===== http://localhost:3100/work/hotel-muster =====
 <title>Strengthening local businesses through better digital experiences</title>
 <html lang="en"
 <meta name="description" content="Product designer who ships the whole thing."
@@ -145,7 +145,7 @@ BYTES=103125
 OG=0  TW=0  CANON=0  ALT=0  LD=0
 H1COUNT=2  BYTES=109418
 
-===== http://localhost:3100/de/work/hotel-rennschuh =====
+===== http://localhost:3100/de/work/hotel-muster =====
 <title>Lokale Unternehmen durch bessere digitale Erlebnisse stärken</title>
 <html lang="de"
 <meta name="description" content="Produktdesigner, der die Sache auch zu Ende baut."

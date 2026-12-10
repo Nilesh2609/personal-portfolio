@@ -2,19 +2,19 @@ import type { CaseStudyEntry } from "@/lib/case-studies";
 
 export const entry: CaseStudyEntry = {
   card: {
-    slug: "hotel-rennschuh",
+    slug: "hotel-muster",
     kind: "case",
     meta: "Werkstudent",
-    title: "Hotel Rennschuh",
+    title: "Hotel Muster",
     oneLiner:
       "Ich habe Website und Buchungsstrecke eines lokalen Hotels neu gestaltet — dauerhaft mit einem NPS über 50.",
     highlight: "NPS über 50",
     tags: ["Modernisierung", "Digitale Präsenz", "Live"],
-    cover: "/cover-hotel-rennschuh.webp",
+    cover: "/cover-hotel-muster.webp",
     viewed: true,
   },
   page: {
-    slug: "hotel-rennschuh",
+    slug: "hotel-muster",
     overviewLabel: "Überblick",
     hero: {
       headline: "Lokale Unternehmen durch bessere digitale Erlebnisse stärken",
@@ -28,19 +28,14 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "3/2",
-        src: "/cover-hotel-rennschuh.webp",
-        alt: "Die neu gestaltete Website des Hotel Rennschuh",
-      },
-      link: {
-        label: "Live ansehen",
-        href: "https://www.rennschuh.de/",
-        mark: { text: "Live ansehen", width: 109, viewBoxWidth: 155 },
+        src: "/cover-hotel-muster.webp",
+        alt: "Die neu gestaltete Website des Hotels",
       },
     },
     product: {
       label: "Produkt",
       name: "Hotelwebsite",
-      body: "Ein 4-Sterne-Business- und Freizeithotel in Göttingen, mit über 100 Zimmern und Tagungsräumen. Ich habe Website und Buchungsstrecke daran ausgerichtet, wie Gäste Entscheidungen treffen — damit mehr Besucher direkt buchen.",
+      body: "Ein familiengeführtes 4-Sterne-Business- und Freizeithotel in Deutschland, mit über 100 Zimmern und Tagungsräumen. Ich habe Website und Buchungsstrecke daran ausgerichtet, wie Gäste Entscheidungen treffen — damit mehr Besucher direkt buchen.",
     },
     details: {
       label: "Details",
@@ -101,10 +96,10 @@ export const entry: CaseStudyEntry = {
     context: {
       label: "Kontext",
       heading:
-        "Das Hotel Rennschuh hatte mehr zu bieten, als seine Website zeigte.",
+        "Das Hotel Muster hatte mehr zu bieten, als seine Website zeigte.",
       emphasis: ["mehr zu bieten"],
       body: [
-        "Das Hotel in Göttingen empfängt Geschäfts- wie Freizeitreisende. Neben über 100 Zimmern hat es auch Tagungsräume zu füllen.",
+        "Das Hotel in einer deutschen Universitätsstadt empfängt Geschäfts- wie Freizeitreisende. Neben über 100 Zimmern hat es auch Tagungsräume zu füllen.",
         "Doch die Website machte es dem Hotel schwerer, sein Angebot zu vermitteln und aus Interesse Direktbuchungen zu machen.",
         "Ich kam als erster Designer des Hotels dazu und habe neun Monate mit dem Inhaber gearbeitet, begleitet von meinem Professor an der Hochschule, bevor das Design an die Entwicklung ging.",
       ],
@@ -127,7 +122,7 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "16/9",
-        src: "/hotel-rennschuh-old-site.webp",
+        src: "/hotel-muster-old-site.webp",
         alt: "Die Website des Hotels vor dem Redesign",
       },
     },
@@ -159,7 +154,7 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "16/9",
-        src: "/hotel-rennschuh-guest-segments.webp",
+        src: "/hotel-muster-guest-segments.webp",
         alt: "Gästesegmente aus einem frühen Design-Review",
       },
     },
@@ -195,7 +190,7 @@ export const entry: CaseStudyEntry = {
       media: {
         kind: "image",
         ratio: "16/9",
-        src: "/hotel-rennschuh-new-site.webp",
+        src: "/hotel-muster-new-site.webp",
         alt: "Die neu gestaltete Website und Buchungsstrecke",
       },
     },
@@ -213,7 +208,7 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
-            src: "/hotel-rennschuh-navigation.webp",
+            src: "/hotel-muster-navigation.webp",
             alt: "Das neue Navigationsmodell",
           },
         },
@@ -228,7 +223,7 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
-            src: "/hotel-rennschuh-visual-language.webp",
+            src: "/hotel-muster-visual-language.webp",
             alt: "Die neue Bildsprache",
           },
         },
@@ -243,7 +238,7 @@ export const entry: CaseStudyEntry = {
           media: {
             kind: "image",
             ratio: "16/9",
-            src: "/hotel-rennschuh-booking-journey.webp",
+            src: "/hotel-muster-booking-journey.webp",
             alt: "Die neu gestaltete Buchungsstrecke",
           },
         },

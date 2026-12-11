@@ -19,7 +19,7 @@ data analysis, new navigation model, end-to-end redesign of the booking
 journey.
 
 **Outcomes:**
-- NPS scores consistently above 50
+- Booking journey cut from five clicks to three
 
 **Status:** Handoff complete.
 **Link:** /work/hotel-rennschuh on this portfolio site

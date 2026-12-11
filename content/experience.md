@@ -11,7 +11,7 @@ conference facilities.
 - Rebuilt the end-to-end booking journey using Figma (design) and Replit
   (concept prototyping).
 - Turned market research, gap analysis, booking data, and hotel business goals into
-  a new navigation model — consistently achieving NPS scores above 50
+  a new navigation model, cutting the booking journey from five clicks to three
 - Coordinated with business owners, developers, and hotel staff to define
   clear requirements
 - Educated hotel owners and staff on UX and conversion tactics

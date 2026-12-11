@@ -91,7 +91,7 @@ export const entry: SideProjectEntry = {
         },
         {
           label: "Twenty questions after every change",
-          body: "A test script asks the same twenty questions after every edit, including the ones it must refuse. It's how I know an edit didn't break anything.",
+          body: "A test script asks the same twenty questions after every edit, including the ones it must refuse. It's how I know an edit didn't break anything. The prototype passed all 20 on 28 Oct 2026.",
         },
       ],
       media: [

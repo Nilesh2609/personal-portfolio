@@ -7,8 +7,8 @@ export const entry: CaseStudyEntry = {
     meta: "Working student",
     title: "Hotel Rennschuh",
     oneLiner:
-      "I redesigned a local hotel's website and booking journey that consistently delivered NPS >50.",
-    highlight: "NPS >50",
+      "I redesigned a local hotel's website and booking journey, cutting the path to a booking from five clicks to three.",
+    highlight: "from five clicks to three",
     tags: ["Modernization", "Digital Representation", "Live"],
     cover: "/cover-hotel-rennschuh.webp",
     viewed: true,
@@ -80,22 +80,22 @@ export const entry: CaseStudyEntry = {
       label: "Impact",
       items: [
         {
-          figure: "50+",
-          label: "Net Promoter Score",
-          caption:
-            "Guests expressed a strong willingness to recommend the hotel to others.",
-        },
-        {
           figure: "5 → 3",
           label: "Booking Clicks",
           caption:
-            "Guests described the new booking journey as easier, with fewer clicks needed to book a room.",
+            "The redesigned journey takes a guest from choosing a room to confirmation in three clicks instead of five.",
         },
         {
-          figure: "9/10",
-          label: "Testers reported greater confidence",
+          figure: "1st",
+          label: "Designer at the hotel",
           caption:
-            "Based on user testing sessions with 20+ guests and internal staff over one month.",
+            "I was the hotel's first designer, working directly with the owner and advised by my university professor.",
+        },
+        {
+          figure: "9 months",
+          label: "Research to handoff",
+          caption:
+            "From local market research and gap analysis to a full redesign handed over to developers.",
         },
       ],
     },

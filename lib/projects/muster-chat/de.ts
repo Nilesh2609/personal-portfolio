@@ -91,7 +91,7 @@ export const entry: SideProjectEntry = {
         },
         {
           label: "Zwanzig Fragen nach jeder Änderung",
-          body: "Ein Testskript stellt nach jeder Bearbeitung dieselben zwanzig Fragen, auch die, die er verweigern muss. So weiß ich, dass eine Änderung nichts kaputt gemacht hat.",
+          body: "Ein Testskript stellt nach jeder Bearbeitung dieselben zwanzig Fragen, auch die, die er verweigern muss. So weiß ich, dass eine Änderung nichts kaputt gemacht hat. Am 28.10.2026 bestand der Prototyp alle 20.",
         },
       ],
       media: [

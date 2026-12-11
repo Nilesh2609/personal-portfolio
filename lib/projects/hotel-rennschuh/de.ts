@@ -7,8 +7,8 @@ export const entry: CaseStudyEntry = {
     meta: "Werkstudent",
     title: "Hotel Rennschuh",
     oneLiner:
-      "Ich habe Website und Buchungsstrecke eines lokalen Hotels neu gestaltet — dauerhaft mit einem NPS über 50.",
-    highlight: "NPS über 50",
+      "Ich habe Website und Buchungsstrecke eines lokalen Hotels neu gestaltet — die Buchung braucht jetzt drei statt fünf Klicks.",
+    highlight: "drei statt fünf Klicks",
     tags: ["Modernisierung", "Digitale Präsenz", "Live"],
     cover: "/cover-hotel-rennschuh.webp",
     viewed: true,
@@ -79,22 +79,22 @@ export const entry: CaseStudyEntry = {
       label: "Wirkung",
       items: [
         {
-          figure: "50+",
-          label: "Net Promoter Score",
-          caption:
-            "Gäste zeigten eine hohe Bereitschaft, das Hotel weiterzuempfehlen.",
-        },
-        {
           figure: "5 → 3",
           label: "Klicks bis zur Buchung",
           caption:
-            "Gäste beschrieben die neue Buchungsstrecke als einfacher – mit weniger Klicks bis zum gebuchten Zimmer.",
+            "Die neue Buchungsstrecke führt Gäste in drei statt fünf Klicks von der Zimmerwahl zur Bestätigung.",
         },
         {
-          figure: "9/10",
-          label: "Tester fühlten sich sicherer",
+          figure: "1.",
+          label: "Designer im Hotel",
           caption:
-            "Aus Nutzertests mit über 20 Gästen und internen Mitarbeitenden über einen Monat.",
+            "Ich war der erste Designer des Hotels, direkt mit dem Inhaber und begleitet von meinem Professor.",
+        },
+        {
+          figure: "9 Monate",
+          label: "Von der Recherche zur Übergabe",
+          caption:
+            "Von Marktrecherche und Gap-Analyse bis zum kompletten Redesign, übergeben an die Entwickler.",
         },
       ],
     },

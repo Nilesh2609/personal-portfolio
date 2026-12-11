@@ -24,7 +24,7 @@ end-to-end booking journey.
   realistic
 
 **Outcome:**
-NPS scores consistently above 50. Project handed off to developers.
+Booking journey cut from five clicks to three. Project handed off to developers.
 Extended into master's thesis on GDPR compliance and tracking tools.
 
 **Link:** /work/hotel-rennschuh on this portfolio site

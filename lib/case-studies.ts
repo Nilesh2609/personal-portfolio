@@ -70,7 +70,7 @@ export type CaseStudyEntry = { card: CaseStudy; page: CaseStudyTemplate };
 export type SideProjectEntry = { card: CaseStudy; page: SideProjectPage };
 
 export const caseStudySlugs = [
-  "hotel-muster",
+  "hotel-rennschuh",
   "leadflo",
   "tam-calculator",
   "nileshai",
@@ -79,7 +79,7 @@ export const caseStudySlugs = [
 
 /** The work grid on the home page — Partypop is reached from Experiments only. */
 export const featuredSlugs = [
-  "hotel-muster",
+  "hotel-rennschuh",
   "leadflo",
   "tam-calculator",
   "nileshai",
@@ -107,7 +107,7 @@ export function getSideProject(
 /** The reading order onward. Partypop is not a target — it hands off to the first case study. */
 export function getNextCaseStudy(locale: Locale, slug: string): CaseStudy {
   const index = featuredSlugs.indexOf(slug as (typeof featuredSlugs)[number]);
-  // Pages off the grid skip the hotel website case study and start with the next one.
+  // Pages off the grid skip Hotel Rennschuh: the hotel prototypes must not lead back to the real hotel.
   const next =
     featuredSlugs[index === -1 ? 1 : (index + 1) % featuredSlugs.length];
   return caseStudies[locale].find((cs) => cs.slug === next)!;

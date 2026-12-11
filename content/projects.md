@@ -22,7 +22,7 @@ journey.
 - NPS scores consistently above 50
 
 **Status:** Handoff complete.
-**Link:** /work/hotel-muster on this portfolio site
+**Link:** /work/hotel-rennschuh on this portfolio site
 
 ---
 

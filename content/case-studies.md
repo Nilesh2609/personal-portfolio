@@ -27,7 +27,7 @@ end-to-end booking journey.
 NPS scores consistently above 50. Project handed off to developers.
 Extended into master's thesis on GDPR compliance and tracking tools.
 
-**Link:** /work/hotel-muster on this portfolio site
+**Link:** /work/hotel-rennschuh on this portfolio site
 
 ---
 

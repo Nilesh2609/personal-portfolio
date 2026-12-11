@@ -1,7 +1,7 @@
 import type { Locale } from "@/lib/i18n";
 import type { CaseStudyEntry, SideProjectEntry } from "@/lib/case-studies";
-import { entry as hotelMusterEn } from "@/lib/projects/hotel-muster/en";
-import { entry as hotelMusterDe } from "@/lib/projects/hotel-muster/de";
+import { entry as hotelRennschuhEn } from "@/lib/projects/hotel-rennschuh/en";
+import { entry as hotelRennschuhDe } from "@/lib/projects/hotel-rennschuh/de";
 import { entry as leadfloEn } from "@/lib/projects/leadflo/en";
 import { entry as leadfloDe } from "@/lib/projects/leadflo/de";
 import { entry as tamCalculatorEn } from "@/lib/projects/tam-calculator/en";
@@ -22,8 +22,8 @@ import { entry as musterChatDe } from "@/lib/projects/muster-chat/de";
  * adding its folder and its two lines here — no layout code changes.
  */
 export const caseStudyEntries: Record<Locale, CaseStudyEntry[]> = {
-  en: [hotelMusterEn, leadfloEn, tamCalculatorEn],
-  de: [hotelMusterDe, leadfloDe, tamCalculatorDe],
+  en: [hotelRennschuhEn, leadfloEn, tamCalculatorEn],
+  de: [hotelRennschuhDe, leadfloDe, tamCalculatorDe],
 };
 
 export const sideProjectEntries: Record<Locale, SideProjectEntry[]> = {
